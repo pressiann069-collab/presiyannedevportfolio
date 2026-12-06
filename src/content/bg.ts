@@ -1299,7 +1299,11 @@ export const bg: Dict = {
             meta: "SoftUni · Ян 2026",
             url: certificateLinks.contentMarketing,
           },
-          { name: "Основи на маркетинга", meta: "SoftUni · Ноем 2025" },
+          {
+            name: "Основи на маркетинга",
+            meta: "SoftUni · Ноем 2025",
+            url: certificateLinks.marketingBasics,
+          },
         ],
       },
       {
@@ -1337,7 +1341,7 @@ export const bg: Dict = {
             meta: "SoftUni · Апр 2026",
             url: certificateLinks.promptEngineering,
           },
-          { name: "Основи на AI", meta: "SoftUni · Ноем 2025" },
+          { name: "Основи на AI", meta: "SoftUni · Ноем 2025", url: certificateLinks.aiBasics },
         ],
       },
       {

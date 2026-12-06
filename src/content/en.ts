@@ -1284,7 +1284,11 @@ export const en: Dict = {
             meta: "SoftUni · Jan 2026",
             url: certificateLinks.contentMarketing,
           },
-          { name: "Marketing Basics", meta: "SoftUni · Nov 2025" },
+          {
+            name: "Marketing Basics",
+            meta: "SoftUni · Nov 2025",
+            url: certificateLinks.marketingBasics,
+          },
         ],
       },
       {
@@ -1318,7 +1322,7 @@ export const en: Dict = {
             meta: "SoftUni · Apr 2026",
             url: certificateLinks.promptEngineering,
           },
-          { name: "AI Basics", meta: "SoftUni · Nov 2025" },
+          { name: "AI Basics", meta: "SoftUni · Nov 2025", url: certificateLinks.aiBasics },
         ],
       },
       {
