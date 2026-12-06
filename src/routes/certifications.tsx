@@ -1,0 +1,69 @@
+import { EducationPrograms } from "@/components/EducationPrograms";
+import { createFileRoute } from "@tanstack/react-router";
+import { useLang } from "@/components/LanguageContext";
+import { ButtonLink, PageHeader, Reveal, Section } from "@/components/primitives";
+import { en } from "@/content/en";
+
+export const Route = createFileRoute("/certifications")({
+  head: () => ({
+    meta: [
+      { title: en.meta.certifications.title },
+      { name: "description", content: en.meta.certifications.description },
+      { property: "og:title", content: en.meta.certifications.title },
+      { property: "og:description", content: en.meta.certifications.description },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: Certifications,
+});
+
+function Certifications() {
+  const { t } = useLang();
+
+  return (
+    <>
+      <PageHeader title={t.certifications.title} intro={t.certifications.intro} />
+
+      <Section>
+        <div className="mb-12">
+          <EducationPrograms />
+        </div>
+        <div className="space-y-12">
+          {t.certifications.categories.map((cat, i) => (
+            <Reveal key={cat.title} delay={i * 40}>
+              <section>
+                <h2 className="label-mono text-primary">{cat.title}</h2>
+                <ul className="mt-4 divide-y divide-border/70 rounded-lg border border-border bg-surface">
+                  {cat.items.map((item) => (
+                    <li
+                      key={item.name}
+                      className="flex flex-wrap items-center justify-between gap-3 px-5 py-4"
+                    >
+                      <div>
+                        <p className="text-sm font-medium text-foreground">{item.name}</p>
+                        <p className="mt-0.5 text-xs text-muted-foreground">{item.meta}</p>
+                      </div>
+                      {item.url ? (
+                        <ButtonLink href={item.url} variant="ghost">
+                          {t.certifications.verify} →
+                        </ButtonLink>
+                      ) : null}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            </Reveal>
+          ))}
+        </div>
+
+        <div className="mt-12 flex flex-wrap gap-3">
+          <ButtonLink to="/case-studies" variant="ghost">
+            {t.cta.caseStudies}
+          </ButtonLink>
+          <ButtonLink to="/contact">{t.cta.contact}</ButtonLink>
+        </div>
+      </Section>
+    </>
+  );
+}

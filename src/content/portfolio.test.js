@@ -1,0 +1,59 @@
+import { describe, expect, test } from "vitest";
+import { portfolioProjects, filterPortfolio, portfolioCategories } from "./portfolio";
+import { programs } from "./education";
+import { en } from "./en";
+import { bg } from "./bg";
+
+describe("Portfolio integrity", () => {
+  test("professional qualification is in progress", () => {
+    expect(programs.find((p) => p.id === "digital-marketing")?.status).toBe("in-progress");
+  });
+  test("all four named programs remain in progress", () => {
+    expect(programs.map((p) => [p.id, p.status])).toEqual([
+      ["marketing-ba", "in-progress"],
+      ["digital-marketing", "in-progress"],
+      ["ai-content", "in-progress"],
+      ["ai-fundamentals", "in-progress"],
+    ]);
+  });
+  test("copywriting proposals remain speculative", () => {
+    expect(filterPortfolio("Copywriting").map((p) => [p.slug, p.speculative])).toEqual([
+      ["sofia-film-fest", true],
+      ["kamenitza", true],
+    ]);
+  });
+  test("Excel salary exclusions preserve the supplied concrete counts", () => {
+    expect(portfolioProjects.find((p) => p.slug === "excel-data-analysis-part-2")?.dataset).toEqual(
+      { rows: 32672, salaryEntries: 22036, missingSalaries: 10636, cohort: 4126 },
+    );
+  });
+  test("all five requested filters are available", () => {
+    expect(portfolioCategories).toEqual([
+      "Digital Marketing",
+      "Data Analytics",
+      "Copywriting",
+      "AI/Automation",
+      "Video Editing",
+    ]);
+    expect(filterPortfolio("Data Analytics").map((p) => p.slug)).toEqual([
+      "excel-data-analysis-part-1",
+      "excel-data-analysis-part-2",
+    ]);
+  });
+  test("current German proficiency is A2 in both languages", () => {
+    expect(en.cv.languages.find((l) => l.name === "German")?.level.split(" · ")[0]).toBe("A2");
+    expect(bg.cv.languages.find((l) => l.name === "Немски")?.level.split(" · ")[0]).toBe("A2");
+  });
+  test("six original case study URLs are preserved", () => {
+    const slugs = [
+      "meta-facebook-marketing-strategy",
+      "ga4-marketing-analytics",
+      "google-ads-praktiker",
+      "seo-glamira",
+      "email-marketing-brevo",
+      "content-marketing",
+    ];
+    expect(en.studies.map((s) => s.slug)).toEqual(slugs);
+    expect(bg.studies.map((s) => s.slug)).toEqual(slugs);
+  });
+});

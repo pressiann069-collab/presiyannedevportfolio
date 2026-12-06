@@ -1,0 +1,175 @@
+import type { Block } from "@/content/types";
+
+function Callout({ label, text }: { label: string; text: string }) {
+  return (
+    <div className="rounded-lg border border-border bg-surface p-5 sm:p-6">
+      <p className="label-mono text-primary">{label}</p>
+      <p className="mt-2 text-sm leading-relaxed text-foreground/90">{text}</p>
+    </div>
+  );
+}
+
+export function BlockRenderer({ blocks }: { blocks: Block[] }) {
+  return (
+    <div className="space-y-6">
+      {blocks.map((b, i) => {
+        switch (b.t) {
+          case "p":
+            return (
+              <p key={i} className="text-base leading-relaxed text-muted-foreground">
+                {b.text}
+              </p>
+            );
+          case "lead":
+            return (
+              <p key={i} className="text-lg leading-relaxed text-foreground sm:text-xl">
+                {b.text}
+              </p>
+            );
+          case "quote":
+            return (
+              <blockquote
+                key={i}
+                className="border-l-2 border-primary pl-5 text-lg italic leading-relaxed text-foreground"
+              >
+                {b.text}
+              </blockquote>
+            );
+          case "callout":
+            return <Callout key={i} label={b.label} text={b.text} />;
+          case "list":
+            return (
+              <ul key={i} className="space-y-2">
+                {b.items.map((it, j) => (
+                  <li key={j} className="flex gap-3 text-sm leading-relaxed text-muted-foreground">
+                    <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-primary" />
+                    {it}
+                  </li>
+                ))}
+              </ul>
+            );
+          case "stats":
+            return (
+              <div key={i} className="grid gap-4 sm:grid-cols-3">
+                {b.items.map((s, j) => (
+                  <div key={j} className="rounded-lg border border-border bg-surface p-5">
+                    <p className="font-display text-3xl font-semibold text-foreground">{s.value}</p>
+                    <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{s.label}</p>
+                  </div>
+                ))}
+              </div>
+            );
+          case "table":
+            return (
+              <div key={i} className="overflow-x-auto rounded-lg border border-border">
+                <table className="w-full min-w-[520px] border-collapse text-left text-sm">
+                  <thead>
+                    <tr className="bg-surface-2">
+                      {b.head.map((h, j) => (
+                        <th key={j} className="label-mono px-4 py-3 font-normal">
+                          {h}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {b.rows.map((row, j) => (
+                      <tr key={j} className="border-t border-border/70">
+                        {row.map((cell, k) => (
+                          <td
+                            key={k}
+                            className={
+                              k === 0
+                                ? "px-4 py-3 font-medium text-foreground"
+                                : "px-4 py-3 text-muted-foreground"
+                            }
+                          >
+                            {cell}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            );
+          case "cards":
+            return (
+              <div key={i} className="grid gap-4 sm:grid-cols-2">
+                {b.items.map((c, j) => (
+                  <div key={j} className="rounded-lg border border-border bg-surface p-5">
+                    {c.meta ? <p className="label-mono text-primary">{c.meta}</p> : null}
+                    <h4 className="mt-2 text-base font-semibold text-foreground">{c.title}</h4>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{c.body}</p>
+                  </div>
+                ))}
+              </div>
+            );
+          case "flow":
+            return (
+              <ol key={i} className="grid gap-3 sm:grid-cols-2">
+                {b.items.map((f, j) => (
+                  <li
+                    key={j}
+                    className="flex gap-3 rounded-lg border border-border bg-surface px-4 py-3"
+                  >
+                    <span className="label-mono pt-0.5 text-primary">
+                      {String(j + 1).padStart(2, "0")}
+                    </span>
+                    <span>
+                      <span className="block text-sm font-medium text-foreground">{f.title}</span>
+                      {f.body ? (
+                        <span className="mt-1 block text-xs text-muted-foreground">{f.body}</span>
+                      ) : null}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            );
+          case "twoCol":
+            return (
+              <div key={i} className="grid gap-4 sm:grid-cols-2">
+                {b.cols.map((col, j) => (
+                  <div key={j} className="rounded-lg border border-border bg-surface p-5">
+                    <h4 className="text-sm font-semibold text-foreground">{col.title}</h4>
+                    <ul className="mt-3 space-y-2">
+                      {col.items.map((it, k) => (
+                        <li
+                          key={k}
+                          className="flex gap-3 text-sm leading-relaxed text-muted-foreground"
+                        >
+                          <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-primary" />
+                          {it}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            );
+          case "keyValue":
+            return (
+              <div key={i} className="rounded-lg border border-border bg-surface p-5">
+                {b.title ? (
+                  <h4 className="text-sm font-semibold text-foreground">{b.title}</h4>
+                ) : null}
+                <dl className="mt-3 divide-y divide-border/70">
+                  {b.rows.map((r, j) => (
+                    <div
+                      key={j}
+                      className="grid gap-1 py-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] sm:gap-6"
+                    >
+                      <dt className="text-sm font-medium text-foreground">{r.k}</dt>
+                      <dd className="text-sm leading-relaxed text-muted-foreground">{r.v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            );
+          default:
+            return null;
+        }
+      })}
+    </div>
+  );
+}
