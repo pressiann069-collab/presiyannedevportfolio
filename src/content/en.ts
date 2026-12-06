@@ -1216,7 +1216,7 @@ export const en: Dict = {
       {
         role: "Economist",
         org: "Mother's Home Hospital",
-        period: "Jul 2026 – Present",
+        period: "Jul 2026 – Sep 2026",
         place: "Sofia, Bulgaria",
         hard: "HR administration & employee records · Recruitment & onboarding support · Payroll & leave administration · Polikont HR system",
         soft: "Attention to detail · Confidentiality · Reliability",
