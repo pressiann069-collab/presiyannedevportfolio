@@ -20,6 +20,8 @@ export type Section = {
 export type CaseStudy = {
   slug: string;
   num: string;
+  date: string;
+  theme: "digital" | "analytics";
   title: string;
   subtitle: string;
   oneLiner: string;
@@ -102,7 +104,12 @@ export type Dict = {
     closing: string;
     photoAlt: string;
   };
-  caseStudiesPage: { title: string; intro: string; note: string };
+  caseStudiesPage: {
+    title: string;
+    intro: string;
+    note: string;
+    themes: { digital: string; analytics: string };
+  };
   studies: CaseStudy[];
   projects: {
     title: string;

@@ -51,11 +51,11 @@ export const certificateLinks = {
 
 export const caseStudyOrder = [
   "meta-facebook-marketing-strategy",
-  "ga4-marketing-analytics",
   "google-ads-praktiker",
-  "seo-glamira",
   "email-marketing-brevo",
+  "seo-glamira",
   "content-marketing",
+  "ga4-marketing-analytics",
 ] as const;
 
 export type CaseStudySlug = (typeof caseStudyOrder)[number];

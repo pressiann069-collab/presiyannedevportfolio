@@ -47,11 +47,11 @@ describe("Portfolio integrity", () => {
   test("six original case study URLs are preserved", () => {
     const slugs = [
       "meta-facebook-marketing-strategy",
-      "ga4-marketing-analytics",
       "google-ads-praktiker",
-      "seo-glamira",
       "email-marketing-brevo",
+      "seo-glamira",
       "content-marketing",
+      "ga4-marketing-analytics",
     ];
     expect(en.studies.map((s) => s.slug)).toEqual(slugs);
     expect(bg.studies.map((s) => s.slug)).toEqual(slugs);

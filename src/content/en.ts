@@ -139,11 +139,14 @@ export const en: Dict = {
     intro:
       "Six marketing problems, worked through from business goal to measurement. Each page is a 60–90 second read; the full-length version stays in the PDF.",
     note: "Strategy and analysis work. Where figures appear, they are either real dataset values being analyzed or clearly labelled illustrative targets — never claimed results.",
+    themes: { digital: "Digital Marketing & Growth", analytics: "Analytics & Data" },
   },
   studies: [
     {
       slug: "meta-facebook-marketing-strategy",
       num: "01",
+      date: "Jul 2026",
+      theme: "digital",
       title: "Meta / Facebook Marketing — PN Digital Services",
       subtitle:
         "A full-funnel Meta Ads and content strategy built to generate qualified leads from two very different business segments.",
@@ -321,147 +324,10 @@ export const en: Dict = {
         "Launching the campaign isn't the finish line — performance is built through measurement, diagnosis, testing and iteration.",
     },
     {
-      slug: "ga4-marketing-analytics",
-      num: "02",
-      title: "Google Analytics 4 — Marketing Analytics",
-      subtitle:
-        "A GA4 dataset analyzed to separate fact from hypothesis and produce testable recommendations.",
-      oneLiner: "A GA4 dataset read for business value, not traffic volume.",
-      tags: ["GA4", "Key Events", "E-commerce", "CRO"],
-      projectType: "SoftUni Academic Project",
-      projectStatus:
-        "The dataset and the analysis are real and independently interpreted; the recommendations are proposed, untested next steps.",
-      role: "Marketing Analyst — data interpretation, hypotheses, recommendations",
-      tools: "GA4 Reports, Explorations, Traffic Acquisition, Ecommerce Reports, Funnel Analysis",
-      pdf: "portfolio",
-      sections: [
-        {
-          label: "The Challenge",
-          title: "Does the traffic actually produce business value?",
-          blocks: [
-            {
-              t: "lead",
-              text: "Can GA4 show whether acquired traffic leads to real business value, and at which stage users drop off before converting?",
-            },
-            {
-              t: "p",
-              text: "Different business models need different measurement frameworks: a lead-based service measures qualified leads, e-commerce measures purchases and revenue, a content platform measures engagement value.",
-            },
-          ],
-        },
-        {
-          label: "My Approach",
-          title: "Findings and hypotheses, kept apart",
-          blocks: [
-            {
-              t: "stats",
-              items: [
-                { value: "63.4%", label: "of sessions are Direct (66,532 of 105,010)" },
-                { value: "26.0%", label: "of views come from the homepage" },
-                { value: "20.0%", label: "of views reach /checkout" },
-              ],
-            },
-            {
-              t: "callout",
-              label: "Finding",
-              text: "Volume is concentrated, but GA4 has no recognizable source for most of it.",
-            },
-            {
-              t: "callout",
-              label: "Hypothesis",
-              text: "A high Direct share may include bookmarks, untagged links, in-app traffic or a campaign tagging problem — not only manually typed addresses.",
-            },
-          ],
-        },
-        {
-          label: "Strategy & Execution",
-          title: "Channel quality over channel size",
-          blocks: [
-            {
-              t: "table",
-              head: ["Source", "Sessions", "Purchases", "Conversion rate"],
-              rows: [
-                ["Google Organic", "1,200", "36", "3%"],
-                ["Google CPC", "800", "52", "6.5%"],
-                ["Facebook Paid", "1,000", "20", "2%"],
-                ["Direct", "400", "18", "4.5%"],
-              ],
-            },
-            {
-              t: "callout",
-              label: "Finding",
-              text: "Google CPC is strongest on the available sessions and purchases, but it cannot be called the most profitable channel — revenue and cost data are missing.",
-            },
-            {
-              t: "callout",
-              label: "Recommendation",
-              text: "Before increasing budget: check CAC, average order value, ROAS and margin. For Facebook Paid — segment the campaigns, review landing pages and A/B test the messaging.",
-            },
-            {
-              t: "twoCol",
-              cols: [
-                {
-                  title: "Finding — product & revenue",
-                  items: [
-                    "Google Pen White: 506 units ($880.4) down to 262 units ($489.2) between two periods",
-                    "A 48.22% decline in units and 44.43% in revenue",
-                    "The unknown-age segment is 799 of 1,578 first-time purchasers (50.63%) and 47.21% of revenue",
-                  ],
-                },
-                {
-                  title: "Hypothesis",
-                  items: [
-                    "Possible causes: seasonality, traffic shift, stock-outs — further analysis of marketing activity is required",
-                    "The high unknown share may relate to consent settings or Google Signals limits — a hypothesis, not a confirmed fact",
-                  ],
-                },
-              ],
-            },
-            {
-              t: "flow",
-              items: [
-                { title: "view_item", body: "Is the audience relevant?" },
-                { title: "add_to_cart", body: "Are the page and offer convincing?" },
-                { title: "begin_checkout", body: "Is there friction before checkout?" },
-                { title: "purchase", body: "Do users complete payment?" },
-              ],
-            },
-          ],
-        },
-        {
-          label: "Measurement Framework",
-          title: "Events that count as Key Events",
-          blocks: [
-            {
-              t: "table",
-              head: ["Event", "Type", "Key Event?"],
-              rows: [
-                ["page_view / scroll", "Diagnostic", "No"],
-                ["view_item / video_start", "Engagement", "No"],
-                ["add_to_cart", "Micro-conversion", "Conditionally"],
-                ["newsletter_signup", "Micro-conversion", "Yes"],
-                ["purchase", "Macro-conversion", "Yes"],
-              ],
-            },
-            {
-              t: "callout",
-              label: "Recommendation",
-              text: "Compare source/medium, landing pages, desktop vs mobile and each checkout step through funnel exploration — before increasing budget.",
-            },
-          ],
-        },
-      ],
-      takeaways: [
-        "Traffic volume is not business value — channels are judged on Key Events and revenue, not sessions.",
-        "Missing data lowers certainty; naming what is missing is part of the analysis.",
-        "A finding, a hypothesis and a recommendation are three different things and shouldn't be merged into one 'results' slide.",
-        "The useful output of analytics is a testable next step, not a dashboard.",
-      ],
-      closing: "The data tells the story. The strategy decides what comes next.",
-    },
-    {
       slug: "google-ads-praktiker",
-      num: "03",
+      num: "02",
+      date: "May 2026",
+      theme: "digital",
       title: "Google Ads — Praktiker.bg",
       subtitle:
         "A full-funnel Google Ads strategy developed for Praktiker.bg's home-improvement and garden categories.",
@@ -617,156 +483,10 @@ export const en: Dict = {
         "Campaign setup is only the beginning. Real performance comes from accurate tracking, relevant segmentation and decisions based on profitability.",
     },
     {
-      slug: "seo-glamira",
-      num: "04",
-      title: "SEO — Glamira.bg",
-      subtitle:
-        "An SEO strategy developed for Glamira.bg: semantic clusters, content architecture and authority building.",
-      oneLiner: "An SEO strategy that connects search intent to category and business value.",
-      tags: ["SEO", "Semantic analysis", "Information architecture", "Linkbuilding"],
-      projectType: "SoftUni Academic Project",
-      projectStatus:
-        "Semantic analysis, architecture and prioritization fully developed; no ranking or traffic outcomes are claimed.",
-      role: "SEO Strategist — keyword research, architecture, prioritization",
-      tools: "Google Search Console, Serpstat, Google Business Profile",
-      pdf: "portfolio",
-      sections: [
-        {
-          label: "The Challenge",
-          title: "Less dependence on paid acquisition",
-          blocks: [
-            {
-              t: "p",
-              text: "The project was framed as a business problem rather than a list of SEO tasks: how can Glamira increase qualified organic search, improve the user path and gradually reduce its dependence on paid traffic?",
-            },
-            {
-              t: "list",
-              items: [
-                "More qualified organic traffic",
-                "More product visits and sales",
-                "Stronger organic visibility",
-                "Clearer navigation and UX",
-                "Better long-term return",
-              ],
-            },
-          ],
-        },
-        {
-          label: "My Approach",
-          title: "Over 150 phrases, grouped by intent",
-          blocks: [
-            {
-              t: "p",
-              text: "Keywords were grouped by topic, search intent and the page that should own them. The goal isn't a maximum keyword count — it's a structure connecting demand to a product category and business value.",
-            },
-            {
-              t: "table",
-              head: ["Keyword cluster", "Intent", "Target page", "Priority"],
-              rows: [
-                ["Personalized jewellery", "Commercial", "/bizhuta/", "High"],
-                ["Men's jewellery", "Commercial", "/maje/", "High"],
-                ["Diamond earrings", "Transactional", "/diamanteni-obeci/", "High"],
-                ["Personalized gift", "Informational / Commercial", "Guide / category", "Medium"],
-              ],
-            },
-            {
-              t: "callout",
-              label: "Prioritization formula",
-              text: "Priority = business value × search intent × organic opportunity × implementation effort.",
-            },
-          ],
-        },
-        {
-          label: "Strategy & Execution",
-          title: "Architecture, content and authority",
-          blocks: [
-            {
-              t: "table",
-              head: ["Page", "Core topic", "Role"],
-              rows: [
-                ["/maje/", "Men's jewellery", "Category page for a specific audience segment"],
-                [
-                  "/diamanteni-obeci/",
-                  "Diamond earrings",
-                  "Strong product and transactional intent",
-                ],
-                ["/kolieta-nachalo/", "Necklaces", "Broader category routing to subcategories"],
-              ],
-            },
-            {
-              t: "keyValue",
-              title: "On-page roles",
-              rows: [
-                {
-                  k: "Title",
-                  v: "Places the core topic naturally and early, without keyword stacking",
-                },
-                {
-                  k: "Meta description",
-                  v: "Not a ranking factor, but shapes perceived relevance and CTR",
-                },
-                { k: "H1", v: "Confirms topic and intent immediately after the click" },
-              ],
-            },
-            {
-              t: "callout",
-              label: "Finding",
-              text: "Good SEO copy has to answer a user question and make the choice easier first. Keywords only have value when integrated naturally into a genuinely useful page.",
-            },
-            {
-              t: "twoCol",
-              cols: [
-                {
-                  title: "Linkbuilding criteria",
-                  items: [
-                    "Topical relevance",
-                    "A real audience",
-                    "Organic visibility",
-                    "Authority",
-                    "No spam practices",
-                  ],
-                },
-                {
-                  title: "Google Business Profile",
-                  items: [
-                    "Relevance — how well the profile matches the query",
-                    "Distance — proximity between user and business",
-                    "Prominence — authority, reviews and mentions",
-                    "NAP consistency across sources",
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-        {
-          label: "Measurement Framework",
-          title: "Search Console as a diagnostic, not a scoreboard",
-          blocks: [
-            {
-              t: "p",
-              text: "Impressions, clicks, CTR, average position and indexing are used to find opportunities and problems — not treated as end goals in themselves. Serpstat was used for competitive analysis (birse.bg as a comparable category competitor) to surface content gaps, not to copy a competitor's structure.",
-            },
-            {
-              t: "callout",
-              label: "Decision framework",
-              text: "Business potential → search intent → current visibility → required resource → expected effect.",
-            },
-          ],
-        },
-      ],
-      takeaways: [
-        "Every SEO optimization should support a specific business and user goal.",
-        "Data directs decisions, but the tool doesn't replace strategic judgment.",
-        "Durable organic visibility is built through consistent improvement, not a short traffic spike.",
-        "A competitor's gap is an opportunity to investigate, not a ready-made strategy to copy.",
-      ],
-      closing:
-        "SEO isn't ranking for keywords. It's understanding intent and building the most useful path from a search to a business result.",
-    },
-    {
       slug: "email-marketing-brevo",
-      num: "05",
+      num: "03",
+      date: "Mar 2026",
+      theme: "digital",
       title: "Email Marketing — Brevo",
       subtitle:
         "A lead generation and nurture system: offer, segmentation, automation and the metrics that judge it.",
@@ -931,8 +651,160 @@ export const en: Dict = {
         "Email works when it moves someone one defined step closer to a business conversation.",
     },
     {
+      slug: "seo-glamira",
+      num: "04",
+      date: "Feb 2026",
+      theme: "digital",
+      title: "SEO — Glamira.bg",
+      subtitle:
+        "An SEO strategy developed for Glamira.bg: semantic clusters, content architecture and authority building.",
+      oneLiner: "An SEO strategy that connects search intent to category and business value.",
+      tags: ["SEO", "Semantic analysis", "Information architecture", "Linkbuilding"],
+      projectType: "SoftUni Academic Project",
+      projectStatus:
+        "Semantic analysis, architecture and prioritization fully developed; no ranking or traffic outcomes are claimed.",
+      role: "SEO Strategist — keyword research, architecture, prioritization",
+      tools: "Google Search Console, Serpstat, Google Business Profile",
+      pdf: "portfolio",
+      sections: [
+        {
+          label: "The Challenge",
+          title: "Less dependence on paid acquisition",
+          blocks: [
+            {
+              t: "p",
+              text: "The project was framed as a business problem rather than a list of SEO tasks: how can Glamira increase qualified organic search, improve the user path and gradually reduce its dependence on paid traffic?",
+            },
+            {
+              t: "list",
+              items: [
+                "More qualified organic traffic",
+                "More product visits and sales",
+                "Stronger organic visibility",
+                "Clearer navigation and UX",
+                "Better long-term return",
+              ],
+            },
+          ],
+        },
+        {
+          label: "My Approach",
+          title: "Over 150 phrases, grouped by intent",
+          blocks: [
+            {
+              t: "p",
+              text: "Keywords were grouped by topic, search intent and the page that should own them. The goal isn't a maximum keyword count — it's a structure connecting demand to a product category and business value.",
+            },
+            {
+              t: "table",
+              head: ["Keyword cluster", "Intent", "Target page", "Priority"],
+              rows: [
+                ["Personalized jewellery", "Commercial", "/bizhuta/", "High"],
+                ["Men's jewellery", "Commercial", "/maje/", "High"],
+                ["Diamond earrings", "Transactional", "/diamanteni-obeci/", "High"],
+                ["Personalized gift", "Informational / Commercial", "Guide / category", "Medium"],
+              ],
+            },
+            {
+              t: "callout",
+              label: "Prioritization formula",
+              text: "Priority = business value × search intent × organic opportunity × implementation effort.",
+            },
+          ],
+        },
+        {
+          label: "Strategy & Execution",
+          title: "Architecture, content and authority",
+          blocks: [
+            {
+              t: "table",
+              head: ["Page", "Core topic", "Role"],
+              rows: [
+                ["/maje/", "Men's jewellery", "Category page for a specific audience segment"],
+                [
+                  "/diamanteni-obeci/",
+                  "Diamond earrings",
+                  "Strong product and transactional intent",
+                ],
+                ["/kolieta-nachalo/", "Necklaces", "Broader category routing to subcategories"],
+              ],
+            },
+            {
+              t: "keyValue",
+              title: "On-page roles",
+              rows: [
+                {
+                  k: "Title",
+                  v: "Places the core topic naturally and early, without keyword stacking",
+                },
+                {
+                  k: "Meta description",
+                  v: "Not a ranking factor, but shapes perceived relevance and CTR",
+                },
+                { k: "H1", v: "Confirms topic and intent immediately after the click" },
+              ],
+            },
+            {
+              t: "callout",
+              label: "Finding",
+              text: "Good SEO copy has to answer a user question and make the choice easier first. Keywords only have value when integrated naturally into a genuinely useful page.",
+            },
+            {
+              t: "twoCol",
+              cols: [
+                {
+                  title: "Linkbuilding criteria",
+                  items: [
+                    "Topical relevance",
+                    "A real audience",
+                    "Organic visibility",
+                    "Authority",
+                    "No spam practices",
+                  ],
+                },
+                {
+                  title: "Google Business Profile",
+                  items: [
+                    "Relevance — how well the profile matches the query",
+                    "Distance — proximity between user and business",
+                    "Prominence — authority, reviews and mentions",
+                    "NAP consistency across sources",
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Measurement Framework",
+          title: "Search Console as a diagnostic, not a scoreboard",
+          blocks: [
+            {
+              t: "p",
+              text: "Impressions, clicks, CTR, average position and indexing are used to find opportunities and problems — not treated as end goals in themselves. Serpstat was used for competitive analysis (birse.bg as a comparable category competitor) to surface content gaps, not to copy a competitor's structure.",
+            },
+            {
+              t: "callout",
+              label: "Decision framework",
+              text: "Business potential → search intent → current visibility → required resource → expected effect.",
+            },
+          ],
+        },
+      ],
+      takeaways: [
+        "Every SEO optimization should support a specific business and user goal.",
+        "Data directs decisions, but the tool doesn't replace strategic judgment.",
+        "Durable organic visibility is built through consistent improvement, not a short traffic spike.",
+        "A competitor's gap is an opportunity to investigate, not a ready-made strategy to copy.",
+      ],
+      closing:
+        "SEO isn't ranking for keywords. It's understanding intent and building the most useful path from a search to a business result.",
+    },
+    {
       slug: "content-marketing",
-      num: "06",
+      num: "05",
+      date: "Jan 2026",
+      theme: "digital",
       title: "Content Marketing — PN Digital Services",
       subtitle:
         "A content system built from persona and business goal to funnel, calendar and qualified-lead measurement.",
@@ -1068,6 +940,147 @@ export const en: Dict = {
       ],
       closing:
         "I don't create content to generate views. I build a system that connects the client's problem, the right message and a measurable next step.",
+    },
+    {
+      slug: "ga4-marketing-analytics",
+      num: "06",
+      date: "Jun 2026",
+      theme: "analytics",
+      title: "Google Analytics 4 — Marketing Analytics",
+      subtitle:
+        "A GA4 dataset analyzed to separate fact from hypothesis and produce testable recommendations.",
+      oneLiner: "A GA4 dataset read for business value, not traffic volume.",
+      tags: ["GA4", "Key Events", "E-commerce", "CRO"],
+      projectType: "SoftUni Academic Project",
+      projectStatus:
+        "The dataset and the analysis are real and independently interpreted; the recommendations are proposed, untested next steps.",
+      role: "Marketing Analyst — data interpretation, hypotheses, recommendations",
+      tools: "GA4 Reports, Explorations, Traffic Acquisition, Ecommerce Reports, Funnel Analysis",
+      pdf: "portfolio",
+      sections: [
+        {
+          label: "The Challenge",
+          title: "Does the traffic actually produce business value?",
+          blocks: [
+            {
+              t: "lead",
+              text: "Can GA4 show whether acquired traffic leads to real business value, and at which stage users drop off before converting?",
+            },
+            {
+              t: "p",
+              text: "Different business models need different measurement frameworks: a lead-based service measures qualified leads, e-commerce measures purchases and revenue, a content platform measures engagement value.",
+            },
+          ],
+        },
+        {
+          label: "My Approach",
+          title: "Findings and hypotheses, kept apart",
+          blocks: [
+            {
+              t: "stats",
+              items: [
+                { value: "63.4%", label: "of sessions are Direct (66,532 of 105,010)" },
+                { value: "26.0%", label: "of views come from the homepage" },
+                { value: "20.0%", label: "of views reach /checkout" },
+              ],
+            },
+            {
+              t: "callout",
+              label: "Finding",
+              text: "Volume is concentrated, but GA4 has no recognizable source for most of it.",
+            },
+            {
+              t: "callout",
+              label: "Hypothesis",
+              text: "A high Direct share may include bookmarks, untagged links, in-app traffic or a campaign tagging problem — not only manually typed addresses.",
+            },
+          ],
+        },
+        {
+          label: "Strategy & Execution",
+          title: "Channel quality over channel size",
+          blocks: [
+            {
+              t: "table",
+              head: ["Source", "Sessions", "Purchases", "Conversion rate"],
+              rows: [
+                ["Google Organic", "1,200", "36", "3%"],
+                ["Google CPC", "800", "52", "6.5%"],
+                ["Facebook Paid", "1,000", "20", "2%"],
+                ["Direct", "400", "18", "4.5%"],
+              ],
+            },
+            {
+              t: "callout",
+              label: "Finding",
+              text: "Google CPC is strongest on the available sessions and purchases, but it cannot be called the most profitable channel — revenue and cost data are missing.",
+            },
+            {
+              t: "callout",
+              label: "Recommendation",
+              text: "Before increasing budget: check CAC, average order value, ROAS and margin. For Facebook Paid — segment the campaigns, review landing pages and A/B test the messaging.",
+            },
+            {
+              t: "twoCol",
+              cols: [
+                {
+                  title: "Finding — product & revenue",
+                  items: [
+                    "Google Pen White: 506 units ($880.4) down to 262 units ($489.2) between two periods",
+                    "A 48.22% decline in units and 44.43% in revenue",
+                    "The unknown-age segment is 799 of 1,578 first-time purchasers (50.63%) and 47.21% of revenue",
+                  ],
+                },
+                {
+                  title: "Hypothesis",
+                  items: [
+                    "Possible causes: seasonality, traffic shift, stock-outs — further analysis of marketing activity is required",
+                    "The high unknown share may relate to consent settings or Google Signals limits — a hypothesis, not a confirmed fact",
+                  ],
+                },
+              ],
+            },
+            {
+              t: "flow",
+              items: [
+                { title: "view_item", body: "Is the audience relevant?" },
+                { title: "add_to_cart", body: "Are the page and offer convincing?" },
+                { title: "begin_checkout", body: "Is there friction before checkout?" },
+                { title: "purchase", body: "Do users complete payment?" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Measurement Framework",
+          title: "Events that count as Key Events",
+          blocks: [
+            {
+              t: "table",
+              head: ["Event", "Type", "Key Event?"],
+              rows: [
+                ["page_view / scroll", "Diagnostic", "No"],
+                ["view_item / video_start", "Engagement", "No"],
+                ["add_to_cart", "Micro-conversion", "Conditionally"],
+                ["newsletter_signup", "Micro-conversion", "Yes"],
+                ["purchase", "Macro-conversion", "Yes"],
+              ],
+            },
+            {
+              t: "callout",
+              label: "Recommendation",
+              text: "Compare source/medium, landing pages, desktop vs mobile and each checkout step through funnel exploration — before increasing budget.",
+            },
+          ],
+        },
+      ],
+      takeaways: [
+        "Traffic volume is not business value — channels are judged on Key Events and revenue, not sessions.",
+        "Missing data lowers certainty; naming what is missing is part of the analysis.",
+        "A finding, a hypothesis and a recommendation are three different things and shouldn't be merged into one 'results' slide.",
+        "The useful output of analytics is a testable next step, not a dashboard.",
+      ],
+      closing: "The data tells the story. The strategy decides what comes next.",
     },
   ],
   projects: {
