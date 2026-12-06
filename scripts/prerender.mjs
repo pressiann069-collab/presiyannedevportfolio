@@ -42,11 +42,16 @@ while (queue.length) {
       .filter((u) => u.origin === location.origin && u.pathname.startsWith(b))
       .filter((u) => !u.pathname.includes("/files/") && !/\.\w+$/.test(u.pathname))
       .map((u) => u.pathname.replace(/\/$/, "") || "/");
-    return { title: document.title, tags, links, html: document.getElementById("root").innerHTML };
+    return {
+      title: document.title,
+      tags,
+      links,
+      html: document.getElementById("root")?.innerHTML ?? "",
+    };
   }, base);
-  if (data.html.includes(">404<")) continue; // not a real page
+  if (!data.html || data.html.includes(">404<")) continue; // not a real page
   for (const l of data.links) {
-    const p = l === "/" ? base : l;
+    const p = l === "/" || l + "/" === base ? base : l;
     if (!seen.has(p)) queue.push(p);
   }
 
