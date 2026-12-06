@@ -21,6 +21,7 @@
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
@@ -50,6 +51,8 @@
   --popover-foreground: oklch(0.96 0.008 270);
   --primary: oklch(0.55 0.235 279);
   --primary-foreground: oklch(0.985 0.005 270);
+  /* Lighter accent for small text on the dark background (labels, numbers, badges) */
+  --primary-soft: oklch(0.8 0.12 282);
   --secondary: oklch(0.25 0.05 277);
   --secondary-foreground: oklch(0.96 0.008 270);
   --muted: oklch(0.24 0.045 277);

@@ -22,6 +22,8 @@ export type CaseStudy = {
   num: string;
   date: string;
   theme: "digital" | "analytics";
+  kind: "academic" | "concept";
+  scope: string;
   title: string;
   subtitle: string;
   oneLiner: string;
@@ -60,6 +62,8 @@ export type Dict = {
     next: string;
     viewAll: string;
     readCase: string;
+    approach: string;
+    projectsWork: string;
   };
   common: {
     projectType: string;
@@ -85,6 +89,13 @@ export type Dict = {
       items: { title: string; body: string }[];
     };
     projects: { label: string; title: string };
+    clients: {
+      label: string;
+      title: string;
+      body: string;
+      note: string;
+      items: { name: string; industry: string; scope: string; period: string }[];
+    };
     learning: { label: string; title: string; body: string; items: string[] };
     finalCta: { title: string; body: string };
   };
@@ -109,6 +120,8 @@ export type Dict = {
     intro: string;
     note: string;
     themes: { digital: string; analytics: string };
+    kinds: { academic: string; concept: string };
+    scopeLabel: string;
   };
   studies: CaseStudy[];
   projects: {
@@ -157,7 +170,10 @@ export type Dict = {
     intro: string;
     featuredTitle: string;
     verify: string;
-    categories: { title: string; items: { name: string; meta: string; url?: string }[] }[];
+    categories: {
+      title: string;
+      items: { name: string; meta: string; url?: string; note?: string }[];
+    }[];
   };
   contact: {
     title: string;

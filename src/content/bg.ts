@@ -23,6 +23,8 @@ export const bg: Dict = {
     next: "Следващ кейс",
     viewAll: "Всички сертификати",
     readCase: "Прочети кейса",
+    approach: "Повече за подхода ми →",
+    projectsWork: "Виж проектите и експериментите →",
   },
   common: {
     projectType: "Тип проект",
@@ -91,6 +93,26 @@ export const bg: Dict = {
       ],
     },
     projects: { label: "Инициатива", title: "Какво изграждам" },
+    clients: {
+      label: "Текуща работа с клиенти",
+      title: "Social Media Management & Content — 2 активни клиента",
+      body: "Освен кейс стъдитата, в момента управлявам социалните мрежи и създавам съдържание за две компании — планиране, създаване на съдържание и комуникация с аудиторията в техните канали.",
+      note: "Имената и детайлите на клиентите се добавят с тяхно съгласие.",
+      items: [
+        {
+          name: "[Клиент 1 — име на компанията]",
+          industry: "[Сфера]",
+          scope: "Управление на социални мрежи и съдържание",
+          period: "[Начален месец 2026] – настояще",
+        },
+        {
+          name: "[Клиент 2 — име на компанията]",
+          industry: "[Сфера]",
+          scope: "Управление на социални мрежи и съдържание",
+          period: "[Начален месец 2026] – настояще",
+        },
+      ],
+    },
     learning: {
       label: "Развитие",
       title: "Постоянно учене",
@@ -137,9 +159,11 @@ export const bg: Dict = {
   caseStudiesPage: {
     title: "Кейс стъдита",
     intro:
-      "Шест маркетинг проблема, преминати от бизнес цел до измерване. Всяка страница се чете за 60–90 секунди; пълната версия остава в PDF-а.",
+      "Шест маркетинг проблема, преминати от бизнес цел до измерване. Всички са учебни или концептуални проекти — не се твърдят клиентски резултати. Всяка страница се чете за 60–90 секунди; пълната версия е в PDF-а.",
     note: "Стратегическа и аналитична работа. Където има числа, те са или реални стойности от анализиран набор данни, или ясно обозначени примерни цели — никога твърдени резултати.",
     themes: { digital: "Дигитален маркетинг и растеж", analytics: "Анализи и данни" },
+    kinds: { academic: "Учебен кейс", concept: "Концептуална стратегия" },
+    scopeLabel: "Обхват",
   },
   studies: [
     {
@@ -147,6 +171,9 @@ export const bg: Dict = {
       num: "01",
       date: "Юли 2026",
       theme: "digital",
+      kind: "concept",
+      scope:
+        "2 аудиторни сегмента · 5 стъпки от офертата до търговския разговор · Lead Ads, Instant Forms, Messenger",
       title: "Meta / Facebook маркетинг — PN Digital Services",
       subtitle:
         "Пълнофунийна Meta Ads и контент стратегия, изградена да генерира квалифицирани лийдове от два много различни бизнес сегмента.",
@@ -325,6 +352,9 @@ export const bg: Dict = {
       num: "02",
       date: "Май 2026",
       theme: "digital",
+      kind: "academic",
+      scope:
+        "Фуния в 4 етапа: YouTube → Demand Gen → Search + Performance Max → задържане · 4 ремаркетинг аудитории · 3 PMax asset групи",
       title: "Google Ads — Praktiker.bg",
       subtitle:
         "Пълнофунийна Google Ads стратегия, разработена за категориите „дом“ и „градина“ на Praktiker.bg.",
@@ -484,6 +514,9 @@ export const bg: Dict = {
       num: "03",
       date: "Март 2026",
       theme: "digital",
+      kind: "concept",
+      scope:
+        "6 стъпки от абонамента до консултацията · 5 поведенчески сегмента (A–E) · A/B тест на темата",
       title: "Имейл маркетинг — Brevo",
       subtitle:
         "Система за лийд генерация и развитие: оферта, сегментиране, автоматизации и метриките, които ги оценяват.",
@@ -652,6 +685,9 @@ export const bg: Dict = {
       num: "04",
       date: "Февр 2026",
       theme: "digital",
+      kind: "academic",
+      scope:
+        "150+ ключови фрази, групирани по намерение · метаданни за 10 страници · 3 задания за SEO текстове · 3 оценени линк донора",
       title: "SEO — Glamira.bg",
       subtitle:
         "SEO стратегия за Glamira.bg: семантични клъстери, контент архитектура и изграждане на авторитет.",
@@ -807,6 +843,9 @@ export const bg: Dict = {
       num: "05",
       date: "Ян 2026",
       theme: "digital",
+      kind: "concept",
+      scope:
+        "Рамка в 7 стъпки от бизнес цел до резултат · 1 купувач-персона · 7-дневен календар за TikTok, Instagram, LinkedIn, имейл",
       title: "Контент маркетинг — PN Digital Services",
       subtitle:
         "Контент система, изградена от персона и бизнес цел до фуния, календар и измерване на квалифицирани лийдове.",
@@ -956,6 +995,9 @@ export const bg: Dict = {
       num: "06",
       date: "Юни 2026",
       theme: "analytics",
+      kind: "academic",
+      scope:
+        "GA4 демо данни с 105 010 сесии · 4 източника на трафик, сравнени по конверсия · e-commerce фуния от view_item до purchase",
       title: "Google Analytics 4 — маркетинг анализи",
       subtitle:
         "GA4 набор от данни, анализиран така, че фактът да е отделен от хипотезата, а изводите да са проверими.",
@@ -1096,7 +1138,7 @@ export const bg: Dict = {
   projects: {
     title: "Проекти",
     distinction:
-      "Кейс стъдитата показват как решавам конкретен маркетинг проблем. Проектите показват какво изграждам, поддържам или тествам.",
+      "Кейс стъдитата са стратегическа и аналитична работа: как подхождам към конкретен маркетинг проблем — от целта до измерването. Проектите са това, което изграждам, поддържам и тествам — копирайтинг, анализ на данни, AI процеси и видео.",
     items: [
       {
         title: "PN Digital Services",
@@ -1235,7 +1277,7 @@ export const bg: Dict = {
     ],
     certsTitle: "Сертификати",
     certsNote:
-      "Google Analytics, Google Ads, SEO, имейл маркетинг и AI автоматизация — всички от SoftUni, 2026.",
+      "Група курсове Marketing Fundamentals в SoftUni Digital (Content Marketing, SEO, Email Marketing, Google Ads, Facebook Marketing, Google Analytics), плюс курсове по AI и съдържание — 2025–2026.",
     languagesTitle: "Езици",
     languages: [
       { name: "Български", level: "Роден" },
@@ -1281,7 +1323,8 @@ export const bg: Dict = {
         items: [
           {
             name: "Marketing Fundamentals",
-            meta: "Споделена папка с индивидуални сертификати",
+            meta: "SoftUni Digital · Ян – Юли 2026",
+            note: "Включва: Content Marketing, SEO, Email Marketing, Google Ads, Facebook Marketing, Google Analytics",
             url: certificateLinks.marketingFolder,
           },
         ],
@@ -1300,32 +1343,10 @@ export const bg: Dict = {
             meta: "SoftUni Digital · Септ 2026",
             url: certificateLinks.contentCreator,
           },
-          { name: "Google Ads", meta: "SoftUni · Май 2026", url: certificateLinks.googleAds },
-          {
-            name: "Имейл маркетинг",
-            meta: "SoftUni · Март 2026",
-            url: certificateLinks.emailMarketing,
-          },
-          { name: "SEO", meta: "SoftUni · Февр 2026", url: certificateLinks.seo },
-          {
-            name: "Контент маркетинг",
-            meta: "SoftUni · Ян 2026",
-            url: certificateLinks.contentMarketing,
-          },
           {
             name: "Основи на маркетинга",
             meta: "SoftUni · Ноем 2025",
             url: certificateLinks.marketingBasics,
-          },
-        ],
-      },
-      {
-        title: "Анализи и данни",
-        items: [
-          {
-            name: "Google Analytics",
-            meta: "SoftUni · Юни 2026",
-            url: certificateLinks.googleAnalytics,
           },
         ],
       },
@@ -1440,7 +1461,7 @@ export const bg: Dict = {
     contact: {
       title: "Контакт — Пресиян Недев",
       description:
-        "Свържете се за маркетинг позиции, партньорства и фрийланс проекти. Имейл pressiann069@gmail.com или LinkedIn.",
+        "Свържете се за маркетинг позиции, партньорства и фрийланс проекти. Имейл pndigitalservices@gmail.com или LinkedIn.",
     },
   },
 };

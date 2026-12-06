@@ -15,8 +15,6 @@ export const Route = createFileRoute("/contact")({
       { property: "og:description", content: en.meta.contact.description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:image", content: site.portraitUrl },
-      { name: "twitter:image", content: site.portraitUrl },
     ],
   }),
   component: Contact,

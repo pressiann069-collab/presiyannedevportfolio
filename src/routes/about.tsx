@@ -14,8 +14,6 @@ export const Route = createFileRoute("/about")({
       { property: "og:description", content: en.meta.about.description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:image", content: site.portraitUrl },
-      { name: "twitter:image", content: site.portraitUrl },
     ],
   }),
   component: About,
@@ -56,14 +54,14 @@ function About() {
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
           {t.about.thinkBody}
         </p>
-        <ol className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <ol className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
           {t.about.process.map((step, i) => (
             <Reveal key={step} delay={i * 40}>
-              <li className="flex h-full items-center gap-3 rounded-lg border border-border bg-surface px-4 py-3">
-                <span className="font-mono text-[11px] text-primary">
+              <li className="flex h-full flex-col gap-3 rounded-lg border border-border bg-surface p-4">
+                <span className="font-mono text-xs text-primary-soft">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="text-sm text-foreground">{step}</span>
+                <span className="text-sm leading-snug font-medium text-foreground">{step}</span>
               </li>
             </Reveal>
           ))}

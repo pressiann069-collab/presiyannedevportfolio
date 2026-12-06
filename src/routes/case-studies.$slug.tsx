@@ -3,6 +3,7 @@ import { BlockRenderer } from "@/components/BlockRenderer";
 import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, Container, Eyebrow, Reveal, Section, Tag } from "@/components/primitives";
 import { en } from "@/content/en";
+import { KindBadge } from "@/components/CaseStudyCard";
 import { caseStudyOrder, caseStudyPdfUrl } from "@/content/site";
 
 export const Route = createFileRoute("/case-studies/$slug")({
@@ -49,7 +50,12 @@ function CaseStudyPage() {
           <Link to="/case-studies" className="label-mono hover:text-foreground">
             ← {t.nav.caseStudies}
           </Link>
-          <p className="label-mono mt-6 text-primary">{cs.num}</p>
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <p className="label-mono text-primary-soft">
+              {cs.num} · {cs.date}
+            </p>
+            <KindBadge kind={cs.kind} />
+          </div>
           <h1 className="mt-3 max-w-3xl text-3xl font-semibold sm:text-5xl">{cs.title}</h1>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground">
             {cs.subtitle}
@@ -126,7 +132,7 @@ function CaseStudyPage() {
           params={{ slug: next.slug }}
           className="group mt-14 block rounded-lg border border-border bg-surface p-6 transition-colors hover:border-primary/60"
         >
-          <span className="label-mono text-primary">{t.cta.next}</span>
+          <span className="label-mono text-primary-soft">{t.cta.next}</span>
           <span className="mt-2 block text-lg font-semibold group-hover:text-foreground">
             {next.title}
           </span>

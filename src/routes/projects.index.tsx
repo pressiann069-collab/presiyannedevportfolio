@@ -147,7 +147,7 @@ function Projects() {
             .map((p, i) => (
               <Reveal key={p.title} delay={i * 50}>
                 <article className="rounded-lg border border-border bg-surface p-6">
-                  <p className="label-mono text-primary">{p.kind}</p>
+                  <p className="label-mono text-primary-soft">{p.kind}</p>
                   <h2 className="mt-2 text-lg font-semibold">{p.title}</h2>
                   <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
                     {p.body}

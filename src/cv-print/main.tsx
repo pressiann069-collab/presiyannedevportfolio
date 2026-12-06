@@ -61,7 +61,7 @@ function CV() {
           </p>
           <p className="contact">
             <a href={site.url}>{host(site.url)}</a> · <a href={site.linkedin}>LinkedIn</a> ·{" "}
-            <a href={site.github}>GitHub</a> · <a href={site.youtube}>YouTube</a>
+            <a href={site.youtube}>YouTube</a>
           </p>
         </div>
         <img src={site.portraitUrl} alt="" className="photo" />
@@ -159,7 +159,11 @@ function CV() {
             {cat.items.map((it, i) => (
               <span key={it.name}>
                 {it.url ? <a href={it.url}>{it.name}</a> : it.name}
-                <span className="muted"> ({it.meta.split(" · ").slice(-1)[0]})</span>
+                <span className="muted">
+                  {" "}
+                  ({it.meta.split(" · ").slice(-1)[0]}
+                  {it.note ? ` — ${it.note}` : ""})
+                </span>
                 {i < cat.items.length - 1 ? ", " : ""}
               </span>
             ))}

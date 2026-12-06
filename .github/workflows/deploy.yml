@@ -32,7 +32,8 @@ jobs:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/
       # The CV PDFs are generated from the built site, so they always match its content.
       - run: npm install --no-save playwright@1.63.0 && npx playwright install --with-deps chromium
-      - run: npm run build:cv
+      # Static HTML per page: real 200 responses and per-page SEO / Open Graph tags.
+      - run: npm run build:cv && npm run prerender
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/
       - uses: actions/upload-pages-artifact@v3

@@ -33,7 +33,7 @@ function Certifications() {
           {t.certifications.categories.map((cat, i) => (
             <Reveal key={cat.title} delay={i * 40}>
               <section>
-                <h2 className="label-mono text-primary">{cat.title}</h2>
+                <h2 className="label-mono text-primary-soft">{cat.title}</h2>
                 <ul className="mt-4 divide-y divide-border/70 rounded-lg border border-border bg-surface">
                   {cat.items.map((item) => (
                     <li
@@ -43,6 +43,9 @@ function Certifications() {
                       <div>
                         <p className="text-sm font-medium text-foreground">{item.name}</p>
                         <p className="mt-0.5 text-xs text-muted-foreground">{item.meta}</p>
+                        {item.note ? (
+                          <p className="mt-1 text-xs text-muted-foreground">{item.note}</p>
+                        ) : null}
                       </div>
                       {item.url ? (
                         <ButtonLink href={item.url} variant="ghost">

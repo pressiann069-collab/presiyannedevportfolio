@@ -1,7 +1,6 @@
 import type { IconType } from "react-icons";
 import {
   FaFacebookF,
-  FaGithub,
   FaInstagram,
   FaLinkedinIn,
   FaTiktok,
@@ -25,7 +24,6 @@ const socials: Social[] = [
   { name: "Facebook", href: site.facebook, Icon: FaFacebookF, hover: "hover:bg-[#1877f2]" },
   { name: "X", href: site.x, Icon: FaXTwitter, hover: "hover:bg-black" },
   { name: "YouTube", href: site.youtube, Icon: FaYoutube, hover: "hover:bg-[#ff0000]" },
-  { name: "GitHub", href: site.github, Icon: FaGithub, hover: "hover:bg-[#333]" },
 ];
 
 export function SocialLinks({

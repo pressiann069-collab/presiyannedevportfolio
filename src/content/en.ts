@@ -23,6 +23,8 @@ export const en: Dict = {
     next: "Next Case Study",
     viewAll: "View All Certifications",
     readCase: "Read case study",
+    approach: "More about my approach →",
+    projectsWork: "Explore projects & experiments →",
   },
   common: {
     projectType: "Project Type",
@@ -91,6 +93,26 @@ export const en: Dict = {
       ],
     },
     projects: { label: "Initiative", title: "What I'm Building" },
+    clients: {
+      label: "Current client work",
+      title: "Social Media Management & Content — 2 active clients",
+      body: "Alongside the case studies, I currently manage social media and create content for two companies — planning, content production and community management on their channels.",
+      note: "Client names and details are added with each client's permission.",
+      items: [
+        {
+          name: "[Client 1 — company name]",
+          industry: "[Industry]",
+          scope: "Social media management & content",
+          period: "[Start month 2026] – Present",
+        },
+        {
+          name: "[Client 2 — company name]",
+          industry: "[Industry]",
+          scope: "Social media management & content",
+          period: "[Start month 2026] – Present",
+        },
+      ],
+    },
     learning: {
       label: "Momentum",
       title: "Always Learning",
@@ -137,9 +159,11 @@ export const en: Dict = {
   caseStudiesPage: {
     title: "Case Studies",
     intro:
-      "Six marketing problems, worked through from business goal to measurement. Each page is a 60–90 second read; the full-length version stays in the PDF.",
+      "Six marketing problems, worked through from business goal to measurement. All are academic or concept work — no client results are claimed. Each page is a 60–90 second read; the full version is in the PDF.",
     note: "Strategy and analysis work. Where figures appear, they are either real dataset values being analyzed or clearly labelled illustrative targets — never claimed results.",
     themes: { digital: "Digital Marketing & Growth", analytics: "Analytics & Data" },
+    kinds: { academic: "Academic case study", concept: "Concept strategy" },
+    scopeLabel: "Scope",
   },
   studies: [
     {
@@ -147,6 +171,9 @@ export const en: Dict = {
       num: "01",
       date: "Jul 2026",
       theme: "digital",
+      kind: "concept",
+      scope:
+        "2 audience segments · 5-step path from offer to sales conversation · Lead Ads, Instant Forms, Messenger",
       title: "Meta / Facebook Marketing — PN Digital Services",
       subtitle:
         "A full-funnel Meta Ads and content strategy built to generate qualified leads from two very different business segments.",
@@ -328,6 +355,9 @@ export const en: Dict = {
       num: "02",
       date: "May 2026",
       theme: "digital",
+      kind: "academic",
+      scope:
+        "4-stage funnel: YouTube → Demand Gen → Search + Performance Max → retention · 4 remarketing audiences · 3 PMax asset groups",
       title: "Google Ads — Praktiker.bg",
       subtitle:
         "A full-funnel Google Ads strategy developed for Praktiker.bg's home-improvement and garden categories.",
@@ -487,6 +517,9 @@ export const en: Dict = {
       num: "03",
       date: "Mar 2026",
       theme: "digital",
+      kind: "concept",
+      scope:
+        "6-step journey from sign-up to consultation · 5 behavioural segments (A–E) · A/B subject-line test",
       title: "Email Marketing — Brevo",
       subtitle:
         "A lead generation and nurture system: offer, segmentation, automation and the metrics that judge it.",
@@ -655,6 +688,9 @@ export const en: Dict = {
       num: "04",
       date: "Feb 2026",
       theme: "digital",
+      kind: "academic",
+      scope:
+        "150+ keyword phrases clustered by intent · metadata for 10 pages · 3 SEO text briefs · 3 link donors evaluated",
       title: "SEO — Glamira.bg",
       subtitle:
         "An SEO strategy developed for Glamira.bg: semantic clusters, content architecture and authority building.",
@@ -805,6 +841,9 @@ export const en: Dict = {
       num: "05",
       date: "Jan 2026",
       theme: "digital",
+      kind: "concept",
+      scope:
+        "7-step framework from business goal to result · 1 buyer persona · 7-day content calendar across TikTok, Instagram, LinkedIn, email",
       title: "Content Marketing — PN Digital Services",
       subtitle:
         "A content system built from persona and business goal to funnel, calendar and qualified-lead measurement.",
@@ -946,6 +985,9 @@ export const en: Dict = {
       num: "06",
       date: "Jun 2026",
       theme: "analytics",
+      kind: "academic",
+      scope:
+        "GA4 demo dataset of 105,010 sessions · 4 traffic sources compared on conversion · e-commerce funnel from view_item to purchase",
       title: "Google Analytics 4 — Marketing Analytics",
       subtitle:
         "A GA4 dataset analyzed to separate fact from hypothesis and produce testable recommendations.",
@@ -1086,7 +1128,7 @@ export const en: Dict = {
   projects: {
     title: "Projects",
     distinction:
-      "Case studies show how I solve a specific marketing problem. Projects show what I build, operate, or experiment with.",
+      "Case studies are strategy and analysis work: how I approach a specific marketing problem, from goal to measurement. Projects are what I build, run and experiment with — copywriting, data analysis, AI workflows and video.",
     items: [
       {
         title: "PN Digital Services",
@@ -1220,7 +1262,7 @@ export const en: Dict = {
     ],
     certsTitle: "Certifications",
     certsNote:
-      "Google Analytics, Google Ads, SEO, Email Marketing and AI Automation — all SoftUni, 2026.",
+      "Marketing Fundamentals course group at SoftUni Digital (Content Marketing, SEO, Email Marketing, Google Ads, Facebook Marketing, Google Analytics), plus AI and content courses — 2025–2026.",
     languagesTitle: "Languages",
     languages: [
       { name: "Bulgarian", level: "Native" },
@@ -1266,7 +1308,8 @@ export const en: Dict = {
         items: [
           {
             name: "Marketing Fundamentals",
-            meta: "Shared folder of constituent course certificates",
+            meta: "SoftUni Digital · Jan – Jul 2026",
+            note: "Includes: Content Marketing, SEO, Email Marketing, Google Ads, Facebook Marketing, Google Analytics",
             url: certificateLinks.marketingFolder,
           },
         ],
@@ -1285,32 +1328,10 @@ export const en: Dict = {
             meta: "SoftUni Digital · Sep 2026",
             url: certificateLinks.contentCreator,
           },
-          { name: "Google Ads", meta: "SoftUni · May 2026", url: certificateLinks.googleAds },
-          {
-            name: "Email Marketing",
-            meta: "SoftUni · Mar 2026",
-            url: certificateLinks.emailMarketing,
-          },
-          { name: "SEO", meta: "SoftUni · Feb 2026", url: certificateLinks.seo },
-          {
-            name: "Content Marketing",
-            meta: "SoftUni · Jan 2026",
-            url: certificateLinks.contentMarketing,
-          },
           {
             name: "Marketing Basics",
             meta: "SoftUni · Nov 2025",
             url: certificateLinks.marketingBasics,
-          },
-        ],
-      },
-      {
-        title: "Analytics & Data",
-        items: [
-          {
-            name: "Google Analytics",
-            meta: "SoftUni · Jun 2026",
-            url: certificateLinks.googleAnalytics,
           },
         ],
       },
@@ -1421,7 +1442,7 @@ export const en: Dict = {
     contact: {
       title: "Contact — Presiyan Nedev",
       description:
-        "Get in touch about marketing roles, collaborations and freelance projects. Email pressiann069@gmail.com or connect on LinkedIn.",
+        "Get in touch about marketing roles, collaborations and freelance projects. Email pndigitalservices@gmail.com or connect on LinkedIn.",
     },
   },
 };

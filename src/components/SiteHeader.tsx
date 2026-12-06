@@ -16,12 +16,12 @@ export function SiteHeader() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // "Presiyan Nedev" on the left links home, so there is no separate Home item.
   const links = [
-    { to: "/", label: t.nav.home },
-    { to: "/certifications", label: t.nav.certifications },
-    { to: "/about", label: t.nav.about },
     { to: "/case-studies", label: t.nav.caseStudies },
     { to: "/projects", label: t.nav.projects },
+    { to: "/certifications", label: t.nav.certifications },
+    { to: "/about", label: t.nav.about },
     { to: "/cv", label: t.nav.cv },
     { to: "/contact", label: t.nav.contact },
   ];
@@ -34,7 +34,11 @@ export function SiteHeader() {
       )}
     >
       <Container className="flex h-16 items-center justify-between">
-        <Link to="/" className="font-display text-sm font-semibold tracking-tight">
+        <Link
+          to="/"
+          title={t.nav.home}
+          className="font-display text-sm font-semibold tracking-tight"
+        >
           Presiyan Nedev
         </Link>
 

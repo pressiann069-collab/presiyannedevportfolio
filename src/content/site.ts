@@ -4,9 +4,8 @@ const file = (name: string) => `${import.meta.env.BASE_URL}files/${name}`;
 export const site = {
   name: "Presiyan Nedev",
   url: "https://pressiann069-collab.github.io/presiyannedevportfolio/",
-  email: "pressiann069@gmail.com",
+  email: "pndigitalservices@gmail.com",
   linkedin: "https://www.linkedin.com/in/presiyan-nedev-683a16273/",
-  github: "https://github.com/pressiann069-collab",
   instagram: "https://www.instagram.com/_press.nedev_/",
   tiktok: "https://www.tiktok.com/@presiyanmarketing",
   facebook: "https://www.facebook.com/profile.php?id=61575284576119",
@@ -16,6 +15,8 @@ export const site = {
   phone: "+359 882 738 305",
   portfolioUrl: file("Presiyan-Nedev-Marketing-Portfolio-2026.pdf"),
   portraitUrl: file("presiyan-nedev.png"),
+  // Absolute URL: social networks need it to show the share preview.
+  ogImage: "https://pressiann069-collab.github.io/presiyannedevportfolio/files/og-image.png",
 };
 
 // The CV PDFs are generated from the site content on every deploy (scripts/build-cv.mjs).
@@ -49,11 +50,6 @@ export const certificateLinks = {
   aiEducation: "https://ai.softuni.bg/Certificates/Details/18386/290b45f4",
   marketingFolder:
     "https://drive.google.com/drive/folders/1ZFFGmZWDnK1baMjzBfPVH0s8MTSMD1WA?usp=sharing",
-  googleAnalytics: "https://digital.softuni.bg/Certificates/Details/78762/79d5e1b3",
-  googleAds: "https://digital.softuni.bg/Certificates/Details/78271/715af435",
-  emailMarketing: "https://digital.softuni.bg/Certificates/Details/78138/6e865a23",
-  seo: "https://digital.softuni.bg/Certificates/Details/77160/d5ed6378",
-  contentMarketing: "https://digital.softuni.bg/Certificates/Details/76179/a08c4d54",
   aiAutomation: "https://ai.softuni.bg/Certificates/Details/16960/35caaef1",
   promptEngineering: "https://ai.softuni.bg/Certificates/Details/16187/6546f3dd",
 };

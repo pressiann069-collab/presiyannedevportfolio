@@ -9,6 +9,7 @@ import {
 import { LanguageProvider } from "@/components/LanguageContext";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { site } from "@/content/site";
 
 function NotFoundComponent() {
   return (
@@ -73,6 +74,16 @@ export const Route = createRootRoute({
       { name: "author", content: "Presiyan Nedev" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Presiyan Nedev" },
+      { property: "og:locale", content: "en_US" },
+      { property: "og:locale:alternate", content: "bg_BG" },
+      { property: "og:image", content: site.ogImage },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      {
+        property: "og:image:alt",
+        content: "Presiyan Nedev — Junior Digital Marketing & Analytics Specialist",
+      },
+      { name: "twitter:image", content: site.ogImage },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),

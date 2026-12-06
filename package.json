@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",
-    "build:cv": "node scripts/build-cv.mjs"
+    "build:cv": "node scripts/build-cv.mjs",
+    "prerender": "node scripts/prerender.mjs"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.5.1",

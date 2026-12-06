@@ -3,7 +3,7 @@ import type { Block } from "@/content/types";
 function Callout({ label, text }: { label: string; text: string }) {
   return (
     <div className="rounded-lg border border-border bg-surface p-5 sm:p-6">
-      <p className="label-mono text-primary">{label}</p>
+      <p className="label-mono text-primary-soft">{label}</p>
       <p className="mt-2 text-sm leading-relaxed text-foreground/90">{text}</p>
     </div>
   );
@@ -98,7 +98,7 @@ export function BlockRenderer({ blocks }: { blocks: Block[] }) {
               <div key={i} className="grid gap-4 sm:grid-cols-2">
                 {b.items.map((c, j) => (
                   <div key={j} className="rounded-lg border border-border bg-surface p-5">
-                    {c.meta ? <p className="label-mono text-primary">{c.meta}</p> : null}
+                    {c.meta ? <p className="label-mono text-primary-soft">{c.meta}</p> : null}
                     <h4 className="mt-2 text-base font-semibold text-foreground">{c.title}</h4>
                     <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{c.body}</p>
                   </div>
@@ -113,7 +113,7 @@ export function BlockRenderer({ blocks }: { blocks: Block[] }) {
                     key={j}
                     className="flex gap-3 rounded-lg border border-border bg-surface px-4 py-3"
                   >
-                    <span className="label-mono pt-0.5 text-primary">
+                    <span className="label-mono pt-0.5 text-primary-soft">
                       {String(j + 1).padStart(2, "0")}
                     </span>
                     <span>

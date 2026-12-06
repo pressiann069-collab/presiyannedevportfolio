@@ -16,7 +16,7 @@ export function EducationPrograms() {
             <div className="flex flex-wrap items-center gap-2">
               <h3 className="text-base font-semibold">{isBg ? p.bg : p.en}</h3>
               {p.status === "in-progress" && (
-                <span className="rounded-full border border-primary/40 bg-primary/10 px-2.5 py-0.5 font-mono text-[10px] tracking-wider text-primary uppercase">
+                <span className="rounded-full border border-primary-soft/40 bg-primary/15 px-2.5 py-0.5 font-mono text-[10px] tracking-wider text-primary-soft uppercase">
                   {isBg ? "В процес" : "In progress"}
                 </span>
               )}
