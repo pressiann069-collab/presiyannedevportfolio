@@ -1347,8 +1347,16 @@ export const bg: Dict = {
       {
         title: "Бизнес и стратегия",
         items: [
-          { name: "Основи на бизнеса", meta: "Finance Academy · Март 2026" },
-          { name: "Основи на инвестирането", meta: "Finance Academy · Ян 2026" },
+          {
+            name: "Основи на бизнеса",
+            meta: "Finance Academy · Март 2026",
+            url: certificateLinks.businessBasics,
+          },
+          {
+            name: "Основи на инвестирането",
+            meta: "Finance Academy · Ян 2026",
+            url: certificateLinks.investingBasics,
+          },
         ],
       },
       {

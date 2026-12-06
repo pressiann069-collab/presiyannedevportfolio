@@ -1328,8 +1328,16 @@ export const en: Dict = {
       {
         title: "Business & Strategy",
         items: [
-          { name: "Business Basics", meta: "Finance Academy · Mar 2026" },
-          { name: "Investing Basics", meta: "Finance Academy · Jan 2026" },
+          {
+            name: "Business Basics",
+            meta: "Finance Academy · Mar 2026",
+            url: certificateLinks.businessBasics,
+          },
+          {
+            name: "Investing Basics",
+            meta: "Finance Academy · Jan 2026",
+            url: certificateLinks.investingBasics,
+          },
         ],
       },
       {

@@ -29,6 +29,8 @@ export const certificateLinks = {
   aiDataAnalysis: "https://ai.softuni.bg/Certificates/Details/18571/93f3cf0f",
   aiBasics: "https://ai.softuni.bg/Certificates/Details/10692/601dd216",
   marketingBasics: "https://digital.softuni.bg/Certificates/Details/74296/47986351",
+  businessBasics: "https://financeacademy.bg/Certificates/Details/18123/ef9fb3f6",
+  investingBasics: "https://financeacademy.bg/Certificates/Details/16535/22704176",
   capcut: "https://digital.softuni.bg/Certificates/Details/80536/ad4595e9",
   copywriting: "https://digital.softuni.bg/Certificates/Details/80497/3d6c09d6",
   contentCreator: "https://digital.softuni.bg/Certificates/Details/80076/97a5cb16",
