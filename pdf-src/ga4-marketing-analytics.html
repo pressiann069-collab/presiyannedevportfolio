@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="style.css">
+<title>GA4 Marketing Analytics Case Study — Presiyan Nedev</title>
+</head><body>
+
+<div class="cover">
+  <div>
+    <span class="eyebrow">Marketing Analytics Case Study</span>
+    <h1>Google<br><span>Analytics 4</span></h1>
+    <p class="lead">Analysis of user behaviour, marketing channels, Key Events, e-commerce results and optimisation opportunities.</p>
+    <div class="tags"><span>Traffic acquisition</span><span>Key Events</span><span>E-commerce</span><span>Funnel analysis</span><span>CRO</span></div>
+  </div>
+  <div>
+    <div class="meta">
+      <div><b>Project type</b>Practical GA4 analysis based on business cases and Google Analytics demo data</div>
+      <div><b>Role</b>Marketing Analyst</div>
+      <div><b>Tools</b>GA4 Reports, Explorations, Traffic Acquisition, Ecommerce Reports, Funnel Analysis</div>
+      <div><b>Year</b>2026</div>
+    </div>
+    <p class="author">Presiyan Nedev</p>
+  </div>
+</div>
+
+<div class="page">
+
+<section>
+  <span class="eyebrow">Project overview</span>
+  <h2>How GA4 helps connect behaviour to business results</h2>
+  <div class="grid g2">
+    <div class="card"><span class="label">Focus</span>User behaviour, channel quality, Key Events, e-commerce results and conversion optimisation.</div>
+    <div class="card"><span class="label">My contribution</span>Data interpretation, business analysis, forming hypotheses and marketing recommendations.</div>
+  </div>
+  <div class="callout"><span class="label">Central question</span>How can GA4 show whether acquired traffic leads to real business value — and at which stage users drop off before converting?</div>
+  <p>I don't use Google Analytics just to report traffic. I use the data to uncover problems, separate facts from hypotheses and propose specific tests that can improve conversions, revenue, customer experience and the efficiency of the marketing budget.</p>
+  <h3>My analytical process</h3>
+  <div class="steps"><span>1 Business goal</span><span>2 Relevant data</span><span>3 User behaviour</span><span>4 Problem</span><span>5 Hypothesis</span><span>6 Test</span><span>7 Business impact</span></div>
+  <h3>Skills and tools used</h3>
+  <div class="grid g2">
+    <ul style="margin:0"><li>Traffic acquisition &amp; channel grouping</li><li>Pages and screens</li><li>Ecommerce purchases &amp; monetisation</li><li>Events and Key Events</li></ul>
+    <ul style="margin:0"><li>Metrics &amp; dimensions</li><li>Free-form explorations</li><li>Funnel analysis</li><li>Conversion rate optimisation (CRO)</li></ul>
+  </div>
+</section>
+
+<section class="break">
+  <span class="eyebrow">Measurement strategy</span>
+  <h2>Different business models need a different measurement framework</h2>
+  <table>
+    <tr><th>Business model</th><th>Primary business goal</th><th>Useful Key Event</th><th>Supporting metrics</th></tr>
+    <tr><td>Lead-based service</td><td>Qualified leads</td><td>Consultation / inspection request</td><td>Key Event rate, qualified lead rate</td></tr>
+    <tr><td>E-commerce</td><td>Completed sales</td><td>purchase</td><td>Revenue, purchase conversion rate, AOV</td></tr>
+    <tr><td>Content platform</td><td>Engagement / audience value</td><td>newsletter_signup or another valuable event</td><td>Engaged sessions, engagement time</td></tr>
+  </table>
+  <h3>Case: lead-based service business (remonts.bg)</h3>
+  <div class="callout"><span class="label">Finding</span>Micro-conversion — booking a free consultation / inspection: marketing channel → visit → booked inspection → qualified lead → quote → client. Conversion rate (session/user Key Event rate) measures the share of users or sessions that completed this Key Event; the exact definition depends on the chosen denominator.</div>
+  <div class="callout"><span class="label">Hypothesis</span>A high conversion rate alone doesn't mean a successful campaign — it has to be read together with lead quality and the number of clients actually closed.</div>
+  <div class="grid g2">
+    <div class="card"><span class="label">Metric vs. dimension</span>A dimension describes a category of data (e.g. source/medium), and a metric is a measurable value (e.g. sessions). They are read together — revenue by source/medium, users by country.</div>
+    <div class="card"><span class="label">Why this matters</span>An online shop measures success by purchase; a news site tracks engaged sessions instead. The first step is always: which action here truly means business value?</div>
+  </div>
+</section>
+
+<section class="break">
+  <span class="eyebrow">Acquisition &amp; channel quality</span>
+  <h2>Where traffic comes from and what it does after it arrives</h2>
+  <div class="grid g2">
+    <div class="card"><span class="label">Pages and screens</span>Reports → Engagement → Pages and screens. I look at page path, views, active users, average engagement time, event count, Key Events and revenue.</div>
+    <div class="card"><span class="label">Traffic acquisition</span>Reports → Acquisition → Traffic acquisition. I look at session default channel group, source/medium, sessions, engaged sessions, Key Events and revenue.</div>
+  </div>
+  <div class="grid g2">
+    <figure class="small" style="margin:0"><img src="assets/ga4-p4-000.png"><figcaption>Pages and screens report — page path breakdown</figcaption></figure>
+    <figure class="small" style="margin:0"><img src="assets/ga4-p4-002.png"><figcaption>Traffic acquisition report — session default channel group</figcaption></figure>
+  </div>
+  <div class="stats" style="grid-template-columns:repeat(3,1fr)">
+    <div><b>63.4%</b><span>of sessions are Direct</span></div>
+    <div><b>26.0%</b><span>of views come from the home page</span></div>
+    <div><b>20.0%</b><span>of views reach /checkout</span></div>
+  </div>
+  <div class="callout"><span class="label">Finding</span>Direct makes up 63.4% of all sessions (66,532 of 105,010), and the home page "/" generates 26% of all views (90,215 of 346,799) — volume is concentrated, but GA4 has no recognisable source for most of it.</div>
+  <div class="callout"><span class="label">Hypothesis</span>A high share of Direct may include bookmarks, untagged links, apps or a campaign-tagging problem — not only manually typed addresses.</div>
+</section>
+
+<section class="break">
+  <span class="eyebrow">Channel performance analysis</span>
+  <h2>Which channel actually works — not just which brings the most traffic</h2>
+  <table>
+    <tr><th>Source</th><th>Sessions</th><th>Purchases</th><th>Conversion rate</th></tr>
+    <tr><td>Google Organic</td><td>1,200</td><td>36</td><td>3%</td></tr>
+    <tr><td>Google CPC</td><td>800</td><td>52</td><td>6.5%</td></tr>
+    <tr><td>Facebook Paid</td><td>1,000</td><td>20</td><td>2%</td></tr>
+    <tr><td>Direct</td><td>400</td><td>18</td><td>4.5%</td></tr>
+  </table>
+  <div class="grid g2">
+    <div class="card"><span class="label">Strongest observed channel</span><b>Google CPC</b><ul><li>52 purchases</li><li>6.5% conversion rate</li><li>Limitation: no revenue or marketing cost data</li></ul></div>
+    <div class="card"><span class="label">Lowest observed conversion</span><b>Facebook Paid</b><ul><li>20 purchases</li><li>2% conversion rate</li><li>Possible issues: audience, message–landing page mismatch, funnel position, offer</li></ul></div>
+  </div>
+  <div class="callout"><span class="label">Finding</span>Google CPC is the strongest based on the available sessions and purchases, but this data can't show it is the most profitable channel — revenue and marketing cost are missing.</div>
+  <div class="callout"><span class="label">Recommended action</span>Before increasing the budget: check CAC, average order value, ROAS and margin. For Facebook Paid — segment the campaigns, review landing pages, add retargeting and A/B test the messaging.</div>
+</section>
+
+<section class="break">
+  <span class="eyebrow">Events &amp; Key Events</span>
+  <h2>Which actions truly mean business value</h2>
+  <p>Case: an online watch shop. Not every event GA4 collects deserves Key Event status — I separate diagnostic/engagement events from business-outcome events.</p>
+  <table>
+    <tr><th>Event</th><th>Type</th><th>Business meaning</th><th>Key Event?</th></tr>
+    <tr><td>page_view</td><td>Diagnostic</td><td>The page loaded — doesn't guarantee interest</td><td>No</td></tr>
+    <tr><td>view_item</td><td>Engagement</td><td>Product interest, weaker than add_to_cart</td><td>No</td></tr>
+    <tr><td>scroll</td><td>Diagnostic</td><td>Page viewed, no valuable action</td><td>No</td></tr>
+    <tr><td>video_start</td><td>Engagement</td><td>Interest, but not a purchase</td><td>No</td></tr>
+    <tr><td>add_to_cart</td><td>Micro-conversion</td><td>Purchase intent, a strong signal for the product page</td><td>Yes*</td></tr>
+    <tr><td>newsletter_signup</td><td>Micro-conversion</td><td>First-party data, remarketing and lead nurturing</td><td>Yes</td></tr>
+    <tr><td>purchase</td><td>Macro-conversion</td><td>The main business result — directly tied to revenue</td><td>Yes</td></tr>
+  </table>
+  <p class="muted">* add_to_cart is a strong purchase-intent signal and can be marked as a Key Event depending on the analytics strategy, but it shouldn't be equated with a completed purchase — a significant share of carts are abandoned. purchase remains the main macro-conversion for most online shops; for other models (B2B, lead-based services) the goal may differ.</p>
+  <div class="callout"><span class="label">Finding</span>Diagnostic/engagement events (page_view, view_item, scroll, video_start) show behaviour, not a business result. Micro- and macro-conversions (add_to_cart, newsletter_signup, purchase) are closer to real business value because they connect directly to revenue or lead generation.</div>
+</section>
+
+<section class="break">
+  <span class="eyebrow">Product &amp; revenue performance</span>
+  <h2>From total revenue to a specific product insight</h2>
+  <div class="grid g2">
+    <div class="card"><span class="label">Purchase revenue — last year</span><b style="font-size:18pt;color:var(--accent)">$2.1M</b><br>total purchase revenue for the period.</div>
+    <div class="card"><span class="label">Why this isn't enough</span>It shows volume, not performance — it needs comparison with a previous period, marketing spend, number of purchases, average purchase revenue and seasonality.</div>
+  </div>
+  <h3>Google Pen White — comparing two periods</h3>
+  <table>
+    <tr><th>Period</th><th>Units sold</th><th>Revenue</th></tr>
+    <tr><td>Apr 12 – May 12, 2025</td><td>506</td><td>$880.40</td></tr>
+    <tr><td>May 12 – Jun 12, 2025</td><td>262</td><td>$489.20</td></tr>
+    <tr><td><b>Change</b></td><td>−48.22%</td><td>−44.43%</td></tr>
+  </table>
+  <p class="muted">Calculated against the first (larger) period. Note: against the smaller period the same numbers read as growth of 93.13% and 79.97% — the choice of base matters.</p>
+  <figure><img src="assets/ga4-p7-000.png"><figcaption>Ecommerce purchases report comparing item performance across two periods</figcaption></figure>
+  <div class="grid g2">
+    <div class="card"><span class="label">What we know / possible causes</span><ul><li>Sales and revenue drop noticeably between the periods</li><li>Seasonality, a change in traffic, stock running out</li></ul></div>
+    <div class="card"><span class="label">What we can't conclude / next analysis</span><ul><li>The exact cause from this table alone</li><li>Needs an analysis of traffic and marketing activity for the same product</li></ul></div>
+  </div>
+</section>
+
+<section class="break">
+  <span class="eyebrow">Customer segmentation</span>
+  <h2>First-time purchasers in GA4 Explorations (1–31 Dec 2025)</h2>
+  <p>1,578 first-time purchasers in the period, with total purchase revenue of $320,890.46. Age groups are 18–24, 25–34, 35–44, 45–54 and unknown; gender is male, female and unknown.</p>
+  <div class="grid g2">
+    <figure class="small" style="margin:0"><img src="assets/ga4-p8-000.png"><figcaption>Explore — breakdown by age group</figcaption></figure>
+    <figure class="small" style="margin:0"><img src="assets/ga4-p8-002.png"><figcaption>Explore — breakdown by gender within the unknown-age segment</figcaption></figure>
+  </div>
+  <div class="callout"><span class="label">Finding</span>The unknown-age segment accounts for 799 buyers — a confirmed 50.63% of all first-time purchasers — and $151,505.98 in revenue (47.21% of the total).</div>
+  <div class="callout"><span class="label">Finding</span>Within this unknown-age segment, 623 of 799 buyers (~78%) also have no recognised gender (76 female, 100 male). The data suggests that a large part of the demographic gaps is concentrated in the same group of users, for whom both age and gender are missing.</div>
+  <div class="callout"><span class="label">Hypothesis</span>The high unknown share may be linked to limitations in consent settings, Google Signals or insufficient signal volume — this is a hypothesis, not a confirmed fact.</div>
+  <div class="callout"><span class="label">Measurement</span>I would compare the unknown share over a longer period and after improving the consent mechanism, before allocating budget based on these segments.</div>
+  <div class="callout dark"><span class="label" style="color:#a5a3ff">⚠ Data limitation</span>Demographic data shouldn't be used on its own to allocate budget when roughly half of the users are in the unknown category.</div>
+</section>
+
+<section class="break">
+  <span class="eyebrow">Conversion funnel diagnosis</span>
+  <h2>Where exactly users drop off between browsing and buying</h2>
+  <p>Case: an online women's clothing shop with good traffic from Instagram, Facebook, TikTok and Google Ads, but lower-than-expected sales.</p>
+  <div class="callout"><span class="label">Overall KPI</span>Conversion rate — covers the whole process below; it isn't a separate step.</div>
+  <table>
+    <tr><th>view_item</th><th>add_to_cart</th><th>begin_checkout</th><th>purchase</th></tr>
+    <tr><td>Are we attracting a relevant audience to the right products?</td><td>Are the product page, price and offer convincing?</td><td>Is there friction before starting checkout?</td><td>Do users complete the payment?</td></tr>
+  </table>
+  <p class="muted">Simplified cart abandonment rate = (users who added a product to the cart but didn't purchase) / (users who added a product to the cart). A more accurate analysis needs to account for the analysed period, users vs. sessions, later purchases, different devices and correct event tracking.</p>
+  <div class="callout"><span class="label">Hypothesis</span>Possible reasons for drop-off: a complicated checkout, too much required information, mandatory registration, unexpected delivery cost or a lack of trust.</div>
+  <div class="callout"><span class="label">Recommended action</span>I would compare source/medium and default channel group, landing pages, desktop vs. mobile and the checkout steps through a funnel exploration — before directly increasing the ad budget.</div>
+</section>
+
+<section class="break">
+  <span class="eyebrow">Optimisation hypotheses</span>
+  <h2>From observation to a specific test</h2>
+  <div class="card" style="margin-bottom:3mm">
+    <h4>1. A shorter form for booking an inspection</h4>
+    <p><b>Observation:</b> Booking a free inspection requires a fairly large amount of information.<br>
+    <b>Hypothesis:</b> A shorter form with fewer fields reduces friction and will limit drop-offs.<br>
+    <b>Test:</b> A/B test: shortened form (name, phone, address) vs. the current version.<br>
+    <b>Primary metric:</b> Form completion rate.<br>
+    <b>Guardrail metric:</b> Qualified lead rate and downstream close rate — more completed forms don't automatically mean more quality clients.</p>
+  </div>
+  <div class="card" style="margin-bottom:3mm">
+    <h4>2. Testimonials and "before and after" photos</h4>
+    <p><b>Observation:</b> The service is paid for before the client has seen the final result.<br>
+    <b>Hypothesis:</b> More real reviews will increase trust and reduce hesitation before an enquiry.<br>
+    <b>Test:</b> Landing page with testimonials added vs. a version without them.<br>
+    <b>Primary metric:</b> Consultation conversion rate (form start rate and form completion rate as supporting metrics).<br>
+    <b>Guardrail metric:</b> Qualified lead rate.</p>
+  </div>
+  <div class="card" style="margin-bottom:3mm">
+    <h4>3. Targeting and landing page for Facebook Paid</h4>
+    <p><b>Observation:</b> Facebook Paid has the lowest conversion rate (2%) of the analysed channels.<br>
+    <b>Hypothesis:</b> A mismatch between the audience/ad and the landing page reduces actual purchases.<br>
+    <b>Test:</b> Campaign segmentation + retargeting + A/B testing of the messaging.<br>
+    <b>Primary metric:</b> Purchase conversion rate; CAC and ROAS if cost data becomes available.<br>
+    <b>Guardrail metric:</b> Average order value or revenue per user.</p>
+  </div>
+  <div class="card">
+    <h4>4. Simplifying the checkout</h4>
+    <p><b>Observation:</b> Good traffic, but lower-than-expected sales.<br>
+    <b>Hypothesis:</b> A complicated checkout (lots of information, mandatory registration) makes users leave.<br>
+    <b>Test:</b> Guest checkout option + mobile optimisation, tested through a funnel exploration.<br>
+    <b>Primary metric:</b> begin_checkout → purchase completion rate, split by mobile vs. desktop.<br>
+    <b>Guardrail metric:</b> Checkout errors, abandonment by step and revenue per user — metrics that may need additional configuration.</p>
+  </div>
+</section>
+
+<section class="break">
+  <span class="eyebrow">Key findings</span>
+  <h2>Summary of the analysis</h2>
+  <ul>
+    <li><b>Traffic volume is not business value.</b> Channels should be evaluated by Key Events, revenue and efficiency, not just by sessions.</li>
+    <li><b>Missing data changes the confidence of the decision.</b> A high unknown share or missing cost data should limit how firm the recommendation is.</li>
+    <li><b>A recommendation is a hypothesis, not a result.</b> Every change needs a success metric and a guardrail metric defined in advance.</li>
+    <li><b>Different business models need different Key Events.</b> A lead-based service, e-commerce and a content platform don't measure success the same way.</li>
+    <li><b>The funnel shows where users actually drop off.</b> From view_item to purchase — each step separately, not the overall conversion rate.</li>
+    <li><b>The end goal is business impact.</b> Better customer experience, revenue and marketing-budget efficiency.</li>
+  </ul>
+  <div class="callout dark"><span class="label" style="color:#a5a3ff">⚠ Project limitations</span>
+    <ul style="margin:0">
+      <li>The analysis uses GA4 demo data and example business cases, not data from a real client.</li>
+      <li>No access to real advertising costs, CRM lead quality or product margins.</li>
+      <li>Some recommendations require additional event configuration or external data.</li>
+      <li>The proposals are analytical hypotheses, not reported results from tests already run.</li>
+      <li>The data shows what happens, but doesn't always prove why it happens.</li>
+    </ul>
+  </div>
+  <span class="eyebrow" style="margin-top:6mm">What I learned</span>
+  <p>I learned that the value of Google Analytics isn't in the number of reports available, but in the ability to choose the right data for the specific business problem. A metric only has value when I know what business action stands behind it and how my decision can improve the user experience, sales or budget efficiency.</p>
+  <p class="quote">"My goal is not simply to report what happened, but to understand why it may have happened, what the data cannot yet prove, and what the business should test next."</p>
+  <p class="disclaimer">English version of the original Bulgarian case study. GA4 screenshots are from the original work and show the Bulgarian interface. Based on GA4 demo data and example business cases — no client results are claimed.</p>
+</section>
+
+</div>
+</body></html>
