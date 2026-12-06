@@ -1231,6 +1231,16 @@ export const en: Dict = {
       {
         title: "New Earned Certificates",
         items: [
+          {
+            name: "Content Management",
+            meta: "SoftUni Digital · 2026",
+            url: certificateLinks.contentManagement,
+          },
+          {
+            name: "AI for Data Analysis",
+            meta: "SoftUni AI · 2026",
+            url: certificateLinks.aiDataAnalysis,
+          },
           { name: "CapCut", meta: "SoftUni Digital · Nov 2026", url: certificateLinks.capcut },
           {
             name: "Copywriting Secrets",

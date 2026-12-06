@@ -1246,6 +1246,16 @@ export const bg: Dict = {
       {
         title: "Нови придобити сертификати",
         items: [
+          {
+            name: "Content Management",
+            meta: "SoftUni Digital · 2026",
+            url: certificateLinks.contentManagement,
+          },
+          {
+            name: "AI for Data Analysis",
+            meta: "SoftUni AI · 2026",
+            url: certificateLinks.aiDataAnalysis,
+          },
           { name: "CapCut", meta: "SoftUni Digital · Ноем 2026", url: certificateLinks.capcut },
           {
             name: "Copywriting Secrets",

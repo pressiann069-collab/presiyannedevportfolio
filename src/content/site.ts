@@ -25,6 +25,8 @@ export const caseStudyPdfUrl = (slug: string, lang: "en" | "bg") => {
 };
 
 export const certificateLinks = {
+  contentManagement: "https://digital.softuni.bg/certificates/details/81115/2e561115",
+  aiDataAnalysis: "https://ai.softuni.bg/Certificates/Details/18571/93f3cf0f",
   capcut: "https://digital.softuni.bg/Certificates/Details/80536/ad4595e9",
   copywriting: "https://digital.softuni.bg/Certificates/Details/80497/3d6c09d6",
   contentCreator: "https://digital.softuni.bg/Certificates/Details/80076/97a5cb16",
