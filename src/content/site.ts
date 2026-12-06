@@ -6,7 +6,7 @@ export const site = {
   email: "pressiann069@gmail.com",
   linkedin: "https://www.linkedin.com/in/presiyan-nedev-683a16273/",
   github: "https://github.com/pressiann069-collab",
-  instagram: "https://tr.ee/H0E7s4Jw_U",
+  instagram: "https://www.instagram.com/_press.nedev_/",
   tiktok: "https://www.tiktok.com/@presiyanmarketing",
   facebook: "https://www.facebook.com/profile.php?id=61575284576119",
   x: "https://x.com/nedevpressian",
