@@ -1261,28 +1261,6 @@ export const bg: Dict = {
             meta: "SoftUni AI · Окт 2026",
             url: certificateLinks.aiEducation,
           },
-          { name: "CapCut", meta: "SoftUni Digital · Септ 2026", url: certificateLinks.capcut },
-          {
-            name: "Copywriting Secrets",
-            meta: "SoftUni Digital · Септ 2026",
-            url: certificateLinks.copywriting,
-          },
-          {
-            name: "Workshop: AI Content Creator",
-            meta: "SoftUni Digital · Септ 2026",
-            url: certificateLinks.contentCreator,
-          },
-          {
-            name: "AI for Images, Video and Audio",
-            meta: "SoftUni AI · Септ 2026",
-            url: certificateLinks.aiMedia,
-          },
-          { name: "AI Apps Basics", meta: "SoftUni AI · Авг 2026", url: certificateLinks.aiApps },
-          {
-            name: "AI Privacy, Security and Regulations",
-            meta: "SoftUni AI · Юни 2026",
-            url: certificateLinks.aiPrivacy,
-          },
         ],
       },
       {
@@ -1298,13 +1276,24 @@ export const bg: Dict = {
       {
         title: "Дигитален маркетинг и растеж",
         items: [
+          { name: "CapCut", meta: "SoftUni Digital · Септ 2026", url: certificateLinks.capcut },
+          {
+            name: "Copywriting Secrets",
+            meta: "SoftUni Digital · Септ 2026",
+            url: certificateLinks.copywriting,
+          },
+          {
+            name: "Workshop: AI Content Creator",
+            meta: "SoftUni Digital · Септ 2026",
+            url: certificateLinks.contentCreator,
+          },
           { name: "Google Ads", meta: "SoftUni · Май 2026", url: certificateLinks.googleAds },
-          { name: "SEO", meta: "SoftUni · Февр 2026", url: certificateLinks.seo },
           {
             name: "Имейл маркетинг",
             meta: "SoftUni · Март 2026",
             url: certificateLinks.emailMarketing,
           },
+          { name: "SEO", meta: "SoftUni · Февр 2026", url: certificateLinks.seo },
           {
             name: "Контент маркетинг",
             meta: "SoftUni · Ян 2026",
@@ -1327,17 +1316,28 @@ export const bg: Dict = {
         title: "AI и автоматизации",
         items: [
           {
+            name: "AI for Images, Video and Audio",
+            meta: "SoftUni AI · Септ 2026",
+            url: certificateLinks.aiMedia,
+          },
+          { name: "AI Apps Basics", meta: "SoftUni AI · Авг 2026", url: certificateLinks.aiApps },
+          {
             name: "AI автоматизация",
             meta: "SoftUni · Юни 2026",
             url: certificateLinks.aiAutomation,
           },
+          {
+            name: "AI Privacy, Security and Regulations",
+            meta: "SoftUni AI · Юни 2026",
+            url: certificateLinks.aiPrivacy,
+          },
+          { name: "AI Mastery", meta: "Coursiv · Май 2026" },
           {
             name: "Prompt Engineering",
             meta: "SoftUni · Апр 2026",
             url: certificateLinks.promptEngineering,
           },
           { name: "Основи на AI", meta: "SoftUni · Ноем 2025" },
-          { name: "AI Mastery", meta: "Coursiv · Май 2026" },
         ],
       },
       {

@@ -1246,28 +1246,6 @@ export const en: Dict = {
             meta: "SoftUni AI · Oct 2026",
             url: certificateLinks.aiEducation,
           },
-          { name: "CapCut", meta: "SoftUni Digital · Sep 2026", url: certificateLinks.capcut },
-          {
-            name: "Copywriting Secrets",
-            meta: "SoftUni Digital · Sep 2026",
-            url: certificateLinks.copywriting,
-          },
-          {
-            name: "Workshop: AI Content Creator",
-            meta: "SoftUni Digital · Sep 2026",
-            url: certificateLinks.contentCreator,
-          },
-          {
-            name: "AI for Images, Video and Audio",
-            meta: "SoftUni AI · Sep 2026",
-            url: certificateLinks.aiMedia,
-          },
-          { name: "AI Apps Basics", meta: "SoftUni AI · Aug 2026", url: certificateLinks.aiApps },
-          {
-            name: "AI Privacy, Security and Regulations",
-            meta: "SoftUni AI · Jun 2026",
-            url: certificateLinks.aiPrivacy,
-          },
         ],
       },
       {
@@ -1283,13 +1261,24 @@ export const en: Dict = {
       {
         title: "Digital Marketing & Growth",
         items: [
+          { name: "CapCut", meta: "SoftUni Digital · Sep 2026", url: certificateLinks.capcut },
+          {
+            name: "Copywriting Secrets",
+            meta: "SoftUni Digital · Sep 2026",
+            url: certificateLinks.copywriting,
+          },
+          {
+            name: "Workshop: AI Content Creator",
+            meta: "SoftUni Digital · Sep 2026",
+            url: certificateLinks.contentCreator,
+          },
           { name: "Google Ads", meta: "SoftUni · May 2026", url: certificateLinks.googleAds },
-          { name: "SEO", meta: "SoftUni · Feb 2026", url: certificateLinks.seo },
           {
             name: "Email Marketing",
             meta: "SoftUni · Mar 2026",
             url: certificateLinks.emailMarketing,
           },
+          { name: "SEO", meta: "SoftUni · Feb 2026", url: certificateLinks.seo },
           {
             name: "Content Marketing",
             meta: "SoftUni · Jan 2026",
@@ -1311,14 +1300,25 @@ export const en: Dict = {
       {
         title: "AI & Automation",
         items: [
+          {
+            name: "AI for Images, Video and Audio",
+            meta: "SoftUni AI · Sep 2026",
+            url: certificateLinks.aiMedia,
+          },
+          { name: "AI Apps Basics", meta: "SoftUni AI · Aug 2026", url: certificateLinks.aiApps },
           { name: "AI Automation", meta: "SoftUni · Jun 2026", url: certificateLinks.aiAutomation },
+          {
+            name: "AI Privacy, Security and Regulations",
+            meta: "SoftUni AI · Jun 2026",
+            url: certificateLinks.aiPrivacy,
+          },
+          { name: "AI Mastery", meta: "Coursiv · May 2026" },
           {
             name: "Prompt Engineering",
             meta: "SoftUni · Apr 2026",
             url: certificateLinks.promptEngineering,
           },
           { name: "AI Basics", meta: "SoftUni · Nov 2025" },
-          { name: "AI Mastery", meta: "Coursiv · May 2026" },
         ],
       },
       {
