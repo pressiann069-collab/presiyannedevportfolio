@@ -1364,7 +1364,7 @@ export const bg: Dict = {
         items: [
           { name: "Английски C1", meta: "Езиков център Ezikopedia" },
           {
-            name: "Немски A1 (Menschen System) — предходен сертификат",
+            name: "Немски A2 (Menschen System)",
             meta: "Езиков център Ezikopedia",
           },
         ],

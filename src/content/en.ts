@@ -1345,7 +1345,7 @@ export const en: Dict = {
         items: [
           { name: "English C1", meta: "Ezikopedia Language Center" },
           {
-            name: "German A1 (Menschen System) — prior certificate",
+            name: "German A2 (Menschen System)",
             meta: "Ezikopedia Language Center",
           },
         ],
