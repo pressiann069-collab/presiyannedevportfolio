@@ -7,7 +7,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/presiyan-nedev-683a16273/",
   github: "https://github.com/pressiann069-collab",
   instagram: "https://tr.ee/H0E7s4Jw_U",
-  tiktok: "https://tr.ee/yLB-0OpzyN",
+  tiktok: "https://www.tiktok.com/@presiyanmarketing",
   facebook: "https://tr.ee/QUqLS0kI5P",
   x: "https://tr.ee/TpRspJxBv6",
   youtube: "https://www.youtube.com/@presiyannedevmarketing",
