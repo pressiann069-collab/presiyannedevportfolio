@@ -9,7 +9,7 @@ export const site = {
   instagram: "https://tr.ee/H0E7s4Jw_U",
   tiktok: "https://www.tiktok.com/@presiyanmarketing",
   facebook: "https://tr.ee/QUqLS0kI5P",
-  x: "https://tr.ee/TpRspJxBv6",
+  x: "https://x.com/nedevpressian",
   youtube: "https://www.youtube.com/@presiyannedevmarketing",
   location: "Sofia, Bulgaria",
   phone: "+359 882 738 305",
