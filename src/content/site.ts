@@ -5,7 +5,7 @@ export const site = {
   name: "Presiyan Nedev",
   email: "pressiann069@gmail.com",
   linkedin: "https://www.linkedin.com/in/presiyan-nedev-683a16273/",
-  github: "", // e.g. "https://github.com/your-username" — shown in footer & contact when set
+  github: "https://github.com/pressiann069-collab",
   location: "Sofia, Bulgaria",
   phone: "+359 882 738 305",
   cvUrl: file("Presiyan-Nedev-CV.pdf"),
