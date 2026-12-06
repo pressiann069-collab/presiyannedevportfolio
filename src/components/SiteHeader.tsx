@@ -18,6 +18,7 @@ export function SiteHeader() {
 
   const links = [
     { to: "/", label: t.nav.home },
+    { to: "/certifications", label: t.nav.certifications },
     { to: "/about", label: t.nav.about },
     { to: "/case-studies", label: t.nav.caseStudies },
     { to: "/projects", label: t.nav.projects },
