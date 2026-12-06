@@ -34,7 +34,7 @@ export const Route = createFileRoute("/case-studies/$slug")({
 
 function CaseStudyPage() {
   const { slug } = Route.useLoaderData();
-  const { t } = useLang();
+  const { t, lang } = useLang();
 
   const index = t.studies.findIndex((s) => s.slug === slug);
   const cs = t.studies[index];
@@ -115,7 +115,7 @@ function CaseStudyPage() {
         </div>
 
         <div className="mt-10 flex flex-wrap items-center gap-3">
-          <ButtonLink href={caseStudyPdfUrl(slug)} variant="ghost">
+          <ButtonLink href={caseStudyPdfUrl(slug, lang)} variant="ghost">
             {t.cta.viewFull} (PDF)
           </ButtonLink>
           <ButtonLink to="/contact">{t.cta.contact}</ButtonLink>

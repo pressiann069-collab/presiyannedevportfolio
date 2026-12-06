@@ -13,18 +13,16 @@ export const site = {
   portraitUrl: file("presiyan-nedev.png"),
 };
 
-// Case studies with their own PDF in public/files/case-studies/<slug>.pdf.
-// Any study not listed here falls back to the combined portfolio PDF.
-const caseStudyPdfs = new Set([
-  "meta-facebook-marketing-strategy",
-  "ga4-marketing-analytics",
-  "google-ads-praktiker",
-  "seo-glamira",
-  "content-marketing",
-]);
+declare const __CASE_STUDY_PDFS__: { en: string[]; bg: string[] };
 
-export const caseStudyPdfUrl = (slug: string) =>
-  caseStudyPdfs.has(slug) ? file(`case-studies/${slug}.pdf`) : site.portfolioUrl;
+// PDFs live in public/files/case-studies/{en,bg}/<slug>.pdf and are detected at build time.
+// The visitor's language is preferred; otherwise the other language is used.
+export const caseStudyPdfUrl = (slug: string, lang: "en" | "bg") => {
+  const other = lang === "en" ? "bg" : "en";
+  if (__CASE_STUDY_PDFS__[lang].includes(slug)) return file(`case-studies/${lang}/${slug}.pdf`);
+  if (__CASE_STUDY_PDFS__[other].includes(slug)) return file(`case-studies/${other}/${slug}.pdf`);
+  return site.portfolioUrl;
+};
 
 export const certificateLinks = {
   capcut: "https://digital.softuni.bg/Certificates/Details/80536/ad4595e9",
