@@ -3,7 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, Container, Eyebrow, Reveal, Section, Tag } from "@/components/primitives";
 import { en } from "@/content/en";
-import { site } from "@/content/site";
+import { cvUrl, site } from "@/content/site";
 import { SocialLinks } from "@/components/SocialLinks";
 
 export const Route = createFileRoute("/cv")({
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/cv")({
 });
 
 function CV() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const c = t.cv;
 
   return (
@@ -34,7 +34,7 @@ function CV() {
             {c.location} · {site.email} · {site.phone}
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
-            <ButtonLink href={site.cvUrl}>{t.cta.cv}</ButtonLink>
+            <ButtonLink href={cvUrl(lang)}>{t.cta.cv}</ButtonLink>
             <SocialLinks />
           </div>
         </Container>

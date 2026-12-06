@@ -3,6 +3,7 @@ const file = (name: string) => `${import.meta.env.BASE_URL}files/${name}`;
 
 export const site = {
   name: "Presiyan Nedev",
+  url: "https://pressiann069-collab.github.io/presiyannedevportfolio/",
   email: "pressiann069@gmail.com",
   linkedin: "https://www.linkedin.com/in/presiyan-nedev-683a16273/",
   github: "https://github.com/pressiann069-collab",
@@ -13,10 +14,13 @@ export const site = {
   youtube: "https://www.youtube.com/@presiyannedevmarketing",
   location: "Sofia, Bulgaria",
   phone: "+359 882 738 305",
-  cvUrl: file("Presiyan-Nedev-CV.pdf"),
   portfolioUrl: file("Presiyan-Nedev-Marketing-Portfolio-2026.pdf"),
   portraitUrl: file("presiyan-nedev.png"),
 };
+
+// The CV PDFs are generated from the site content on every deploy (scripts/build-cv.mjs).
+export const cvUrl = (lang: "en" | "bg") =>
+  file(lang === "bg" ? "Presiyan-Nedev-CV-BG.pdf" : "Presiyan-Nedev-CV.pdf");
 
 declare const __CASE_STUDY_PDFS__: { en: string[]; bg: string[] };
 

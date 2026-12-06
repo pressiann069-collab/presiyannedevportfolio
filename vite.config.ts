@@ -18,5 +18,7 @@ export default defineConfig({
   },
   resolve: { tsconfigPaths: true },
   base: process.env["BASE_PATH"] || "/",
+  // cv-print.html is the printable CV that scripts/build-cv.mjs turns into PDFs.
+  build: { rollupOptions: { input: { main: "index.html", cv: "cv-print.html" } } },
   plugins: [tanstackRouter({ target: "react", autoCodeSplitting: true }), react(), tailwindcss()],
 });

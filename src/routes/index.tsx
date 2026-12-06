@@ -3,7 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, Container, Eyebrow, Reveal, Section, Tag } from "@/components/primitives";
 import { en } from "@/content/en";
-import { site } from "@/content/site";
+import { cvUrl, site } from "@/content/site";
 import { SocialLinks } from "@/components/SocialLinks";
 
 export const Route = createFileRoute("/")({
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/")({
 });
 
 function Home() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const featured = t.studies.slice(0, 3);
 
   return (
@@ -48,7 +48,7 @@ function Home() {
           </div>
           <div className="mt-10 flex flex-wrap gap-3">
             <ButtonLink to="/case-studies">{t.cta.caseStudies}</ButtonLink>
-            <ButtonLink href={site.cvUrl} variant="ghost">
+            <ButtonLink href={cvUrl(lang)} variant="ghost">
               {t.cta.cv}
             </ButtonLink>
           </div>
