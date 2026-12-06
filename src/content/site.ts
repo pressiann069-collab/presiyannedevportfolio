@@ -8,7 +8,7 @@ export const site = {
   github: "https://github.com/pressiann069-collab",
   instagram: "https://tr.ee/H0E7s4Jw_U",
   tiktok: "https://www.tiktok.com/@presiyanmarketing",
-  facebook: "https://tr.ee/QUqLS0kI5P",
+  facebook: "https://www.facebook.com/profile.php?id=61575284576119",
   x: "https://x.com/nedevpressian",
   youtube: "https://www.youtube.com/@presiyannedevmarketing",
   location: "Sofia, Bulgaria",
