@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useLang } from "@/components/LanguageContext";
 import { Container } from "@/components/primitives";
 import { site } from "@/content/site";
+import { SocialLinks } from "@/components/SocialLinks";
 
 export function SiteFooter() {
   const { t } = useLang();
@@ -18,37 +19,22 @@ export function SiteFooter() {
           </p>
         </div>
 
-        <div className="flex flex-wrap gap-x-8 gap-y-2 text-xs text-muted-foreground">
-          <Link to="/case-studies" className="hover:text-foreground">
-            {t.nav.caseStudies}
-          </Link>
-          <Link to="/certifications" className="hover:text-foreground">
-            {t.nav.certifications}
-          </Link>
-          <Link to="/cv" className="hover:text-foreground">
-            {t.nav.cv}
-          </Link>
-          <a href={`mailto:${site.email}`} className="hover:text-foreground">
-            {site.email}
-          </a>
-          <a
-            href={site.linkedin}
-            target="_blank"
-            rel="noreferrer"
-            className="hover:text-foreground"
-          >
-            LinkedIn
-          </a>
-          {site.github ? (
-            <a
-              href={site.github}
-              target="_blank"
-              rel="noreferrer"
-              className="hover:text-foreground"
-            >
-              GitHub
+        <div className="flex flex-col gap-4 sm:items-end">
+          <div className="flex flex-wrap gap-x-8 gap-y-2 text-xs text-muted-foreground">
+            <Link to="/case-studies" className="hover:text-foreground">
+              {t.nav.caseStudies}
+            </Link>
+            <Link to="/certifications" className="hover:text-foreground">
+              {t.nav.certifications}
+            </Link>
+            <Link to="/cv" className="hover:text-foreground">
+              {t.nav.cv}
+            </Link>
+            <a href={`mailto:${site.email}`} className="hover:text-foreground">
+              {site.email}
             </a>
-          ) : null}
+          </div>
+          <SocialLinks size="sm" />
         </div>
       </Container>
     </footer>

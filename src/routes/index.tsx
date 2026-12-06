@@ -4,6 +4,7 @@ import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, Container, Eyebrow, Reveal, Section, Tag } from "@/components/primitives";
 import { en } from "@/content/en";
 import { site } from "@/content/site";
+import { SocialLinks } from "@/components/SocialLinks";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -205,10 +206,8 @@ function Home() {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <ButtonLink to="/contact">{t.cta.letsWork}</ButtonLink>
-            <ButtonLink href={site.linkedin} variant="ghost">
-              LinkedIn
-            </ButtonLink>
           </div>
+          <SocialLinks className="mt-6" />
         </div>
       </Section>
     </>

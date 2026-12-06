@@ -4,6 +4,7 @@ import { useLang } from "@/components/LanguageContext";
 import { PageHeader, Section, buttonPrimary } from "@/components/primitives";
 import { en } from "@/content/en";
 import { site } from "@/content/site";
+import { SocialLinks } from "@/components/SocialLinks";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -124,30 +125,9 @@ function Contact() {
                     {site.email}
                   </a>
                 </li>
-                <li>
-                  <a
-                    href={site.linkedin}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-muted-foreground hover:text-foreground"
-                  >
-                    LinkedIn
-                  </a>
-                </li>
-                {site.github ? (
-                  <li>
-                    <a
-                      href={site.github}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-muted-foreground hover:text-foreground"
-                    >
-                      GitHub
-                    </a>
-                  </li>
-                ) : null}
                 <li className="text-muted-foreground">{site.location}</li>
               </ul>
+              <SocialLinks className="mt-5" />
             </div>
           </aside>
         </div>

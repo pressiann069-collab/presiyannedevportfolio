@@ -4,6 +4,7 @@ import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, Container, Eyebrow, Reveal, Section, Tag } from "@/components/primitives";
 import { en } from "@/content/en";
 import { site } from "@/content/site";
+import { SocialLinks } from "@/components/SocialLinks";
 
 export const Route = createFileRoute("/cv")({
   head: () => ({
@@ -32,11 +33,9 @@ function CV() {
           <p className="mt-3 text-sm text-muted-foreground">
             {c.location} · {site.email} · {site.phone}
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-8 flex flex-wrap items-center gap-4">
             <ButtonLink href={site.cvUrl}>{t.cta.cv}</ButtonLink>
-            <ButtonLink href={site.linkedin} variant="ghost">
-              LinkedIn
-            </ButtonLink>
+            <SocialLinks />
           </div>
         </Container>
       </header>
