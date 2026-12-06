@@ -3,7 +3,7 @@ import { BlockRenderer } from "@/components/BlockRenderer";
 import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, Container, Eyebrow, Reveal, Section, Tag } from "@/components/primitives";
 import { en } from "@/content/en";
-import { caseStudyOrder, pdfUrl } from "@/content/site";
+import { caseStudyOrder, caseStudyPdfUrl } from "@/content/site";
 
 export const Route = createFileRoute("/case-studies/$slug")({
   loader: ({ params }) => {
@@ -115,7 +115,7 @@ function CaseStudyPage() {
         </div>
 
         <div className="mt-10 flex flex-wrap items-center gap-3">
-          <ButtonLink href={pdfUrl(cs.pdf)} variant="ghost">
+          <ButtonLink href={caseStudyPdfUrl(slug)} variant="ghost">
             {t.cta.viewFull} (PDF)
           </ButtonLink>
           <ButtonLink to="/contact">{t.cta.contact}</ButtonLink>

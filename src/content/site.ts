@@ -10,12 +10,21 @@ export const site = {
   phone: "+359 882 738 305",
   cvUrl: file("Presiyan-Nedev-CV.pdf"),
   portfolioUrl: file("Presiyan-Nedev-Marketing-Portfolio-2026.pdf"),
-  metaCaseUrl: file("PN-Digital-Services-Meta-Ads-Case-Study.pdf"),
   portraitUrl: file("presiyan-nedev.png"),
 };
 
-export const pdfUrl = (kind: "portfolio" | "meta") =>
-  kind === "meta" ? site.metaCaseUrl : site.portfolioUrl;
+// Case studies with their own PDF in public/files/case-studies/<slug>.pdf.
+// Any study not listed here falls back to the combined portfolio PDF.
+const caseStudyPdfs = new Set([
+  "meta-facebook-marketing-strategy",
+  "ga4-marketing-analytics",
+  "google-ads-praktiker",
+  "seo-glamira",
+  "content-marketing",
+]);
+
+export const caseStudyPdfUrl = (slug: string) =>
+  caseStudyPdfs.has(slug) ? file(`case-studies/${slug}.pdf`) : site.portfolioUrl;
 
 export const certificateLinks = {
   capcut: "https://digital.softuni.bg/Certificates/Details/80536/ad4595e9",
