@@ -42,9 +42,9 @@ function About() {
             <img
               src={site.portraitUrl}
               alt={t.about.photoAlt}
-              className="w-full max-w-[260px] rounded-xl border border-border object-cover"
+              className="w-full max-w-[260px] aspect-square rounded-full object-cover"
               width={520}
-              height={650}
+              height={520}
             />
           </div>
         </div>

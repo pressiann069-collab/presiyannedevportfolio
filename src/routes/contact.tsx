@@ -109,9 +109,9 @@ function Contact() {
             <img
               src={site.portraitUrl}
               alt={t.contact.photoAlt}
-              className="w-full max-w-[280px] rounded-xl border border-border object-cover"
+              className="w-full max-w-[280px] aspect-square rounded-full object-cover"
               width={520}
-              height={650}
+              height={520}
             />
             <div className="mt-6">
               <p className="label-mono">{t.contact.directTitle}</p>
