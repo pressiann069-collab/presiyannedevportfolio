@@ -13,13 +13,22 @@ export function EducationPrograms() {
       <div className="mt-6 divide-y divide-border">
         {programs.map((p) => (
           <article key={p.id} className="py-5">
-            <h3 className="text-base font-semibold">{isBg ? p.bg : p.en}</h3>
+            <div className="flex flex-wrap items-center gap-2">
+              <h3 className="text-base font-semibold">{isBg ? p.bg : p.en}</h3>
+              {p.status === "in-progress" && (
+                <span className="rounded-full border border-primary/40 bg-primary/10 px-2.5 py-0.5 font-mono text-[10px] tracking-wider text-primary uppercase">
+                  {isBg ? "В процес" : "In progress"}
+                </span>
+              )}
+            </div>
             <p className="mt-1 text-sm text-muted-foreground">
               {p.org} · {isBg ? p.periodBg : p.period}
             </p>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-              {isBg ? p.noteBg : p.note}
-            </p>
+            {p.note && (
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {isBg ? p.noteBg : p.note}
+              </p>
+            )}
             {"url" in p && (
               <div className="mt-3 flex flex-wrap gap-3">
                 <ButtonLink href={p.url} variant="ghost">
