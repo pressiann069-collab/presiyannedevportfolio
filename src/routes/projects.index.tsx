@@ -23,7 +23,7 @@ export const Route = createFileRoute("/projects/")({
 });
 
 // One page for all work. Sections and items are ordered newest first.
-const filters = ["all", "case-studies", "video", "copywriting", "data"] as const;
+const filters = ["all", "case-studies", "video", "copywriting", "ai", "data"] as const;
 type Filter = (typeof filters)[number];
 
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -45,6 +45,7 @@ function Projects() {
         "case-studies": "Кейс стъдита",
         video: "Видео",
         copywriting: "Копирайтинг",
+        ai: "Проекти с AI",
         data: "Анализ на данни",
       }
     : {
@@ -52,6 +53,7 @@ function Projects() {
         "case-studies": "Case Studies",
         video: "Video",
         copywriting: "Copywriting",
+        ai: "AI Projects",
         data: "Data Analysis",
       };
 
@@ -65,6 +67,11 @@ function Projects() {
       id: "copywriting" as const,
       category: "Copywriting",
       title: isBg ? "Копирайтинг и креативни кампании" : "Copywriting & Creative Campaigns",
+    },
+    {
+      id: "ai" as const,
+      category: "AI/Automation",
+      title: isBg ? "Проекти с AI" : "AI Projects",
     },
     {
       id: "data" as const,

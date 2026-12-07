@@ -11,6 +11,7 @@ import { capcutVideoCase } from "./videoCase";
 import { file } from "./site";
 import type { StudyPage } from "./studies/solBor";
 import { solBorStudy } from "./studies/solBor";
+import { aiAutomationStudy, aiPrivacyStudy, promptEngineeringStudy } from "./studies/aiProjects";
 
 /** Text shown on the Projects page card. */
 export type CardCopy = {
@@ -180,6 +181,77 @@ export const portfolioProjects: PortfolioProject[] = [
         "Курсово портфолио от 5 страници. Само за пълнолетни лица на законна възраст за консумация; без таргетиране на непълнолетни или насърчаване на прекомерна консумация. Преди акцентирано представяне на бранд концепцията е необходим преглед на правилата за реклама на алкохол.",
       cta: "Виж PDF на концепцията",
     },
+  },
+  {
+    slug: "ai-automation-workflows",
+    date: "2026-06",
+    category: "AI/Automation",
+    speculative: false,
+    metaDescription:
+      "AI Automation course project: an email-to-Sheets workflow with ChatGPT/Claude connectors and Gmail drafts, Gemini in Gmail, a Zapier SEO chatbot, an n8n agent and a Bolt.new app, all with human review.",
+    en: {
+      title: "AI Automation — Agents, Connectors, Zapier, n8n & No-Code",
+      summary:
+        "Six hands-on automations: an email-to-Google-Sheets workflow with ChatGPT/Claude connectors that saves replies as Gmail drafts, Gemini in Gmail, a Zapier SEO chatbot, an n8n agent and a no-code LinkedIn post generator.",
+      type: "AI Automation course project · SoftUni · June 2026 · Demo data, not a client engagement.",
+      cta: "View Project",
+    },
+    bg: {
+      title: "AI Automation — агенти, конектори, Zapier, n8n и софтуер без код",
+      summary:
+        "Шест практически автоматизации: от имейл до Google Sheets с ChatGPT/Claude конектори и отговори като Gmail чернови, Gemini в Gmail, SEO чатбот в Zapier, n8n агент и генератор на LinkedIn постове без код.",
+      type: "Курсов проект AI Automation · SoftUni · юни 2026 · Демо данни, не е клиентски проект.",
+      cta: "Виж проекта",
+    },
+    study: aiAutomationStudy,
+  },
+  {
+    slug: "ai-privacy-regulations-talentmatch",
+    date: "2026-06",
+    category: "AI/Automation",
+    speculative: true,
+    pdf: file("projects/ai-privacy-regulations-project.pdf"),
+    metaDescription:
+      "EU AI Act, GDPR and ethics assessment of a hypothetical CV-screening AI (TalentMatch AI) plus a bias analysis of an image model: risk class, DPIA, legal risk register and human oversight.",
+    en: {
+      title: "AI Privacy & Regulations — TalentMatch AI Risk Assessment",
+      summary:
+        "An EU AI Act, GDPR and ethics assessment of a CV-screening system: high-risk classification, personal data and DPIA, a legal risk register, human oversight, plus a bias analysis of an image model.",
+      type: "AI Privacy, Security and Regulations course project · SoftUni AI · June 2026 · Hypothetical system; not legal advice.",
+      cta: "View Case Study",
+    },
+    bg: {
+      title: "AI поверителност и регулации — оценка на риска за TalentMatch AI",
+      summary:
+        "Оценка по EU AI Act, GDPR и етика на система за подбор по CV: висок риск, лични данни и DPIA, регистър на правните рискове, човешки надзор и анализ на пристрастен модел за изображения.",
+      type: "Курсов проект AI Privacy, Security and Regulations · SoftUni AI · юни 2026 · Хипотетична система; не е правен съвет.",
+      cta: "Виж кейс стъдито",
+    },
+    study: aiPrivacyStudy,
+  },
+  {
+    slug: "prompt-engineering-case-studies",
+    date: "2026-04",
+    category: "AI/Automation",
+    speculative: false,
+    pdf: file("projects/prompt-engineering-portfolio.pdf"),
+    metaDescription:
+      "Prompt Engineering portfolio: 11 case studies with the prompt, reasoning, critique and improvement plan, covering multimodal prompts, chaining, personas, ethical copywriting, data and AI-built websites.",
+    en: {
+      title: "Prompt Engineering — 11 Case Studies in Structured Prompting",
+      summary:
+        "Eleven prompts, each with an objective, the actual prompt, the reasoning, an honest critique and an improvement plan: multimodal, chaining, interview simulation, ethical copywriting, tokenisation and an AI-built website.",
+      type: "Prompt Engineering course project · SoftUni · April 2026 · 35-page portfolio.",
+      cta: "View Case Study",
+    },
+    bg: {
+      title: "Prompt Engineering — 11 кейса за структурирани промптове",
+      summary:
+        "Единадесет промпта, всеки с цел, реалния промпт, логиката, честна критика и план за подобрение: мултимодални, вериги, симулация на интервю, етичен копирайтинг, токенизация и сайт, генериран с AI.",
+      type: "Курсов проект Prompt Engineering · SoftUni · април 2026 · Портфолио от 35 страници.",
+      cta: "Виж кейс стъдито",
+    },
+    study: promptEngineeringStudy,
   },
   {
     slug: "sol-bor-ai-data-analysis",

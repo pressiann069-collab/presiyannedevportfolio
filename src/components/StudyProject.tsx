@@ -23,15 +23,17 @@ export function StudyProject({
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
             {c.subtitle}
           </p>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2">
-            {c.headline.map((h) => (
-              <div key={h.value} className="rounded-lg border border-border bg-surface p-5">
-                <p className="font-display text-4xl font-semibold text-foreground">{h.value}</p>
-                <p className="mt-2 text-sm text-muted-foreground">{h.label}</p>
-              </div>
-            ))}
-          </div>
-          <dl className="mt-6 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+          {c.headline.length ? (
+            <div className="mt-8 grid gap-4 sm:grid-cols-2">
+              {c.headline.map((h) => (
+                <div key={h.value} className="rounded-lg border border-border bg-surface p-5">
+                  <p className="font-display text-4xl font-semibold text-foreground">{h.value}</p>
+                  <p className="mt-2 text-sm text-muted-foreground">{h.label}</p>
+                </div>
+              ))}
+            </div>
+          ) : null}
+          <dl className="mt-8 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
             {c.meta.map(([k, v]) => (
               <div key={k} className="bg-surface p-4">
                 <dt className="label-mono text-primary-soft">{k}</dt>
@@ -44,11 +46,18 @@ export function StudyProject({
               <Tag key={t}>{t}</Tag>
             ))}
           </div>
-          {pdf ? (
-            <div className="mt-8">
-              <ButtonLink href={pdf} variant="ghost">
-                {c.pdfLabel}
-              </ButtonLink>
+          {pdf || c.links?.length ? (
+            <div className="mt-8 flex flex-wrap gap-3">
+              {pdf ? (
+                <ButtonLink href={pdf} variant="ghost">
+                  {c.pdfLabel}
+                </ButtonLink>
+              ) : null}
+              {c.links?.map(([l, u]) => (
+                <ButtonLink key={u} href={u} variant="ghost">
+                  {l} ↗
+                </ButtonLink>
+              ))}
             </div>
           ) : null}
         </Container>

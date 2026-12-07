@@ -12,6 +12,8 @@ export type StudyPage = {
   meta: [string, string][];
   tags: string[];
   headline: { value: string; label: string }[];
+  /** Extra header links, e.g. a live app: [label, url]. */
+  links?: [string, string][];
   sections: Section[];
   closingTitle: string;
   closing: string;
