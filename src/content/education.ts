@@ -32,8 +32,9 @@ export const programs = [
     org: "SoftUni Digital",
     period: "Oct 2026",
     periodBg: "Окт 2026",
-    note: "CapCut, TikTok Marketing, Canva with AI. CapCut individual certificate completed.",
-    noteBg: "CapCut, TikTok Marketing, Canva с AI. Индивидуалният сертификат по CapCut е придобит.",
+    note: "Three-course module: CapCut, TikTok Marketing, Canva with AI. CapCut and TikTok Marketing certificates earned.",
+    noteBg:
+      "Модул от три курса: CapCut, TikTok Marketing, Canva с AI. Сертификатите по CapCut и TikTok Marketing са придобити.",
     url: "https://digital.softuni.bg/modules/66/ai-content-creation-for-social-media-oktomvri-2026/168",
     certificate: certificateLinks.capcut,
   },
