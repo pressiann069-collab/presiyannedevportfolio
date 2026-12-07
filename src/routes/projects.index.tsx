@@ -22,9 +22,16 @@ export const Route = createFileRoute("/projects/")({
   component: Projects,
 });
 
-// One page for all work: case studies, campaigns and analyses.
+// One page for all work. Sections and items are ordered newest first.
 const filters = ["all", "case-studies", "video", "copywriting", "data"] as const;
 type Filter = (typeof filters)[number];
+
+const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+/** "Jul 2026" -> "2026-07" so dates sort as text. */
+function monthKey(date: string) {
+  const [m = "", y = ""] = date.split(" ");
+  return `${y}-${String(months.indexOf(m) + 1).padStart(2, "0")}`;
+}
 
 function Projects() {
   const { t, lang } = useLang();
@@ -66,6 +73,25 @@ function Projects() {
     },
   ];
 
+  const newestStudy =
+    en.studies
+      .map((cs) => monthKey(cs.date))
+      .sort()
+      .at(-1) ?? "";
+  const sections = [
+    { id: "case-studies" as const, newest: newestStudy },
+    ...groups.map((g) => ({
+      id: g.id,
+      newest:
+        portfolioProjects
+          .filter((p) => p.category === g.category)
+          .map((p) => p.date)
+          .sort()
+          .at(-1) ?? "",
+    })),
+  ].sort((a, b) => b.newest.localeCompare(a.newest));
+  const ordered: Filter[] = ["all", ...sections.map((x) => x.id)];
+
   return (
     <>
       <PageHeader title={t.projects.title} intro={t.projects.distinction} />
@@ -76,7 +102,7 @@ function Projects() {
           role="group"
           aria-label={isBg ? "Категория проекти" : "Project Category"}
         >
-          {filters.map((f) => (
+          {ordered.map((f) => (
             <Button
               key={f}
               variant={filter === f ? "default" : "outline"}
@@ -91,79 +117,83 @@ function Projects() {
 
         {filter === "all" && <ClientWork className="mb-16" />}
 
-        {show("case-studies") && (
-          <section id="case-studies" className="mb-16 scroll-mt-24">
-            <h2 className="text-2xl font-semibold">{label["case-studies"]}</h2>
-            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-              {t.caseStudiesPage.note}
-            </p>
-            <div className="mt-8 space-y-10">
-              {(["digital", "analytics"] as const).map((theme) => (
-                <div key={theme}>
-                  <h3 className="label-mono text-primary-soft">
-                    {t.caseStudiesPage.themes[theme]}
-                  </h3>
-                  <div className="mt-4 space-y-4">
-                    {t.studies
-                      .filter((cs) => cs.theme === theme)
-                      .map((cs, i) => (
-                        <Reveal key={cs.slug} delay={i * 50}>
-                          <CaseStudyCard cs={cs} />
-                        </Reveal>
-                      ))}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {groups
-          .filter((g) => show(g.id))
-          .map((g) => (
-            <section key={g.id} id={g.id} className="mb-16 scroll-mt-24">
-              <h2 className="text-2xl font-semibold">{g.title}</h2>
-              <div className="mt-6 grid gap-4 md:grid-cols-2">
-                {portfolioProjects
-                  .filter((p) => p.category === g.category)
-                  .map((project) => {
-                    const p = project[lang];
-                    return (
-                      <article
-                        key={project.slug}
-                        className="flex flex-col rounded-lg border border-border bg-surface p-6"
-                      >
-                        <h3 className="text-lg font-semibold">{p.title}</h3>
-                        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                          {p.summary}
-                        </p>
-                        <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
-                          {p.type}
-                        </p>
-                        <div className="mt-auto flex flex-wrap gap-3 pt-6">
-                          {project.pdf ? (
-                            <>
-                              <ButtonLink
-                                to="/projects/$slug"
-                                params={{ slug: project.slug }}
-                                variant="ghost"
-                              >
-                                {isBg ? "Виж проекта" : "View Project"} →
-                              </ButtonLink>
-                              <ButtonLink href={project.pdf}>{p.cta}</ButtonLink>
-                            </>
-                          ) : (
-                            <ButtonLink to="/projects/$slug" params={{ slug: project.slug }}>
-                              {p.cta} →
-                            </ButtonLink>
-                          )}
+        {sections
+          .filter((sec) => show(sec.id))
+          .map((sec) => {
+            if (sec.id === "case-studies")
+              return (
+                <section id="case-studies" className="mb-16 scroll-mt-24">
+                  <h2 className="text-2xl font-semibold">{label["case-studies"]}</h2>
+                  <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+                    {t.caseStudiesPage.note}
+                  </p>
+                  <div className="mt-8 space-y-10">
+                    {(["digital", "analytics"] as const).map((theme) => (
+                      <div key={theme}>
+                        <h3 className="label-mono text-primary-soft">
+                          {t.caseStudiesPage.themes[theme]}
+                        </h3>
+                        <div className="mt-4 space-y-4">
+                          {t.studies
+                            .filter((cs) => cs.theme === theme)
+                            .map((cs, i) => (
+                              <Reveal key={cs.slug} delay={i * 50}>
+                                <CaseStudyCard cs={cs} />
+                              </Reveal>
+                            ))}
                         </div>
-                      </article>
-                    );
-                  })}
-              </div>
-            </section>
-          ))}
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              );
+            const g = groups.find((x) => x.id === sec.id)!;
+            return (
+              <section key={g.id} id={g.id} className="mb-16 scroll-mt-24">
+                <h2 className="text-2xl font-semibold">{g.title}</h2>
+                <div className="mt-6 grid gap-4 md:grid-cols-2">
+                  {portfolioProjects
+                    .filter((p) => p.category === g.category)
+                    .sort((x, y) => y.date.localeCompare(x.date))
+                    .map((project) => {
+                      const p = project[lang];
+                      return (
+                        <article
+                          key={project.slug}
+                          className="flex flex-col rounded-lg border border-border bg-surface p-6"
+                        >
+                          <h3 className="text-lg font-semibold">{p.title}</h3>
+                          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                            {p.summary}
+                          </p>
+                          <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
+                            {p.type}
+                          </p>
+                          <div className="mt-auto flex flex-wrap gap-3 pt-6">
+                            {project.pdf ? (
+                              <>
+                                <ButtonLink
+                                  to="/projects/$slug"
+                                  params={{ slug: project.slug }}
+                                  variant="ghost"
+                                >
+                                  {isBg ? "Виж проекта" : "View Project"} →
+                                </ButtonLink>
+                                <ButtonLink href={project.pdf}>{p.cta}</ButtonLink>
+                              </>
+                            ) : (
+                              <ButtonLink to="/projects/$slug" params={{ slug: project.slug }}>
+                                {p.cta} →
+                              </ButtonLink>
+                            )}
+                          </div>
+                        </article>
+                      );
+                    })}
+                </div>
+              </section>
+            );
+          })}
 
         <div className="flex flex-wrap gap-3">
           <ButtonLink to="/contact">{t.cta.contact}</ButtonLink>

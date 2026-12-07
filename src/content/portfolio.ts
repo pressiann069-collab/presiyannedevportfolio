@@ -29,6 +29,8 @@ type BaseProject = {
   category: PortfolioCategory;
   pdf?: string;
   speculative: boolean;
+  /** YYYY-MM, used only to order projects newest first (not displayed). */
+  date: string;
   /** Overrides the card summary as the page's meta description. */
   metaDescription?: string;
   dataset?: { rows: number; salaryEntries?: number; missingSalaries?: number; cohort?: number };
@@ -40,6 +42,7 @@ export type PortfolioProject =
 export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "capcut-short-form-video",
+    date: "2026-10",
     category: "Video Editing",
     speculative: false,
     metaDescription:
@@ -62,6 +65,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "sofia-film-fest",
+    date: "2026-09",
     category: "Copywriting",
     speculative: true,
     pdf: "https://drive.google.com/file/d/1NJkfaZTN8SFQWRHoHICnpJF2J8UoVaus/view?usp=drivesdk",
@@ -112,6 +116,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "kamenitza",
+    date: "2026-09",
     category: "Copywriting",
     speculative: true,
     pdf: "https://drive.google.com/file/d/1Hnr6NxoHS_G_gRpn5Yk1N1PwPED8aAEZ/view?usp=drivesdk",
@@ -163,6 +168,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "excel-data-analysis-part-1",
+    date: "2026-08",
     category: "Data Analytics",
     speculative: false,
     dataset: { rows: 32000 },
@@ -214,6 +220,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "excel-data-analysis-part-2",
+    date: "2026-11",
     category: "Data Analytics",
     speculative: false,
     dataset: { rows: 32672, salaryEntries: 22036, missingSalaries: 10636, cohort: 4126 },

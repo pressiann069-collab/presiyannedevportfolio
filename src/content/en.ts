@@ -43,7 +43,7 @@ export const en: Dict = {
       "I build funnels, analyze behavior, and turn marketing problems into structured, measurable strategy. The case studies below show the thinking, not just the claims.",
     skillLine: ["Meta Ads", "GA4", "Google Ads", "Email Marketing", "SEO", "Content Strategy"],
     credibility: [
-      "{n} portfolio projects",
+      "12 portfolio projects",
       "6 marketing disciplines",
       "SoftUni qualification in progress",
       "Marketing @ UNWE",
