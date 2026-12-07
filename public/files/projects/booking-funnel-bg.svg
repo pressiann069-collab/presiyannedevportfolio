@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+<rect width="1200" height="760" rx="24" fill="#0c0d22"/>
+<text x="60" y="70" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="18" letter-spacing="2" fill="#b8b2fa">РЕЗЕРВАЦИОННА ФУНИЯ · КЪДЕ СЕ ГУБЯТ КЛИЕНТИТЕ</text>
+<path d="M60.0,110 L700.0,110 L650.0,228 L110.0,228 Z" fill="#15173a" stroke="#5b4df0" stroke-opacity="0.95" stroke-width="2"/>
+<text x="380" y="154" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f2f2f8">Awareness</text>
+<text x="380" y="184" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#9ea1bd">Посещение · преглед на страница</text>
+<text x="380" y="210" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="15" fill="#b8b2fa">page_view</text>
+<path d="M668.0,235.0 L738.0,235.0" stroke="#f0786b" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M738.0,228.0 L752.0,235.0 L738.0,242.0 Z" fill="#f0786b"/>
+<text x="764.0" y="231.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0786b">Отпадане</text>
+<text x="764.0" y="255.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#9ea1bd">Откъде си тръгват?</text>
+<path d="M110.0,242 L650.0,242 L600.0,360 L160.0,360 Z" fill="#15173a" stroke="#5b4df0" stroke-opacity="0.75" stroke-width="2"/>
+<text x="380" y="286" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f2f2f8">Consideration</text>
+<text x="380" y="316" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#9ea1bd">Услуги, цени, отзиви</text>
+<text x="380" y="342" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="15" fill="#b8b2fa">view_item / scroll</text>
+<path d="M618.0,367.0 L688.0,367.0" stroke="#f0786b" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M688.0,360.0 L702.0,367.0 L688.0,374.0 Z" fill="#f0786b"/>
+<text x="714.0" y="363.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0786b">Отпадане</text>
+<text x="714.0" y="387.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#9ea1bd">Кое устройство, коя стъпка?</text>
+<path d="M160.0,374 L600.0,374 L550.0,492 L210.0,492 Z" fill="#15173a" stroke="#5b4df0" stroke-opacity="0.6" stroke-width="2"/>
+<text x="380" y="418" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f2f2f8">Intent</text>
+<text x="380" y="448" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#9ea1bd">Отваря формата за запис</text>
+<text x="380" y="474" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="15" fill="#b8b2fa">form_start</text>
+<path d="M568.0,499.0 L638.0,499.0" stroke="#f0786b" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M638.0,492.0 L652.0,499.0 L638.0,506.0 Z" fill="#f0786b"/>
+<text x="664.0" y="495.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0786b">Отпадане</text>
+<text x="664.0" y="519.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#9ea1bd">Кое поле спира формата?</text>
+<path d="M210.0,506 L550.0,506 L520.0,624 L240.0,624 Z" fill="#5b4df0" stroke="#b8b2fa" stroke-opacity="1" stroke-width="2"/>
+<text x="380" y="550" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f2f2f8">Booking</text>
+<text x="380" y="580" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#f2f2f8">Изпраща и потвърждава час</text>
+<text x="380" y="606" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="15" fill="#f2f2f8">form_submit</text>
+<rect x="800" y="570" width="340" height="140" rx="14" fill="#15173a" stroke="#5b4df0" stroke-width="2"/>
+<text x="824" y="608" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="14" letter-spacing="2" fill="#b8b2fa">КЛЮЧОВО ИЗМЕРВАНЕ</text>
+<text x="824" y="646" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#f2f2f8">form_start → form_submit</text>
+<text x="824" y="676" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#9ea1bd">Отказ вътре във формата = разликата</text>
+<text x="824" y="698" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#9ea1bd">между тези две GA4 събития</text>
+<text x="60" y="732" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#9ea1bd">Илюстративна диаграма на методологията · без реални данни · GA4 Funnel Exploration</text>
+</svg>

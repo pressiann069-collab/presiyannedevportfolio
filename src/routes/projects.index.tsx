@@ -1,3 +1,4 @@
+import { file } from "@/content/site";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
@@ -174,6 +175,14 @@ function Projects() {
                           key={project.slug}
                           className="flex flex-col rounded-lg border border-border bg-surface p-6"
                         >
+                          {project.cover ? (
+                            <img
+                              src={file(project.cover[lang])}
+                              alt=""
+                              loading="lazy"
+                              className="mb-5 aspect-[3/2] w-full rounded-md border border-border object-cover"
+                            />
+                          ) : null}
                           <h3 className="text-lg font-semibold">{p.title}</h3>
                           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                             {p.summary}

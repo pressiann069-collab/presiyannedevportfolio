@@ -1,7 +1,33 @@
 import { file } from "@/content/site";
 import type { Block, MediaItem } from "@/content/types";
+import { BeforeAfter } from "@/components/BeforeAfter";
+import { ZoomImage } from "@/components/ZoomImage";
 
 function Media({ item }: { item: MediaItem }) {
+  if (item.kind === "image" && (item.zoom || item.logo)) {
+    return (
+      <figure className={item.wide ? "sm:col-span-2" : undefined}>
+        {item.logo ? (
+          <div className="rounded-xl border border-border bg-white p-4 sm:p-6">
+            <ZoomImage
+              src={file(item.src)}
+              alt={item.alt}
+              className="mx-auto w-full max-w-[360px]"
+            />
+          </div>
+        ) : (
+          <ZoomImage
+            src={file(item.src)}
+            alt={item.alt}
+            className="w-full rounded-lg border border-border bg-surface"
+          />
+        )}
+        {item.caption ? (
+          <figcaption className="mt-2 text-xs text-muted-foreground">{item.caption}</figcaption>
+        ) : null}
+      </figure>
+    );
+  }
   if (item.kind === "image") {
     return (
       <figure
@@ -239,6 +265,16 @@ export function BlockRenderer({ blocks }: { blocks: Block[] }) {
                   <Media key={j} item={m} />
                 ))}
               </div>
+            );
+          case "compare":
+            return (
+              <BeforeAfter
+                key={i}
+                before={{ ...b.before, src: file(b.before.src) }}
+                after={{ ...b.after, src: file(b.after.src) }}
+                hint={b.hint}
+                caption={b.caption}
+              />
             );
           default:
             return null;

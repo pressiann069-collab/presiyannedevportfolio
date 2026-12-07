@@ -12,6 +12,7 @@ import { file } from "./site";
 import type { StudyPage } from "./studies/solBor";
 import { solBorStudy } from "./studies/solBor";
 import { aiAutomationStudy, aiPrivacyStudy, promptEngineeringStudy } from "./studies/aiProjects";
+import { aiBrandMediaStudy, funnelAuditStudy } from "./studies/aiMediaResearch";
 
 /** Text shown on the Projects page card. */
 export type CardCopy = {
@@ -35,6 +36,8 @@ type BaseProject = {
   speculative: boolean;
   /** YYYY-MM, used only to order projects newest first (not displayed). */
   date: string;
+  /** Card cover image per language (path relative to public/files/). */
+  cover?: { en: string; bg: string };
   /** Overrides the card summary as the page's meta description. */
   metaDescription?: string;
   dataset?: { rows: number; salaryEntries?: number; missingSalaries?: number; cohort?: number };
@@ -181,6 +184,55 @@ export const portfolioProjects: PortfolioProject[] = [
         "Курсово портфолио от 5 страници. Само за пълнолетни лица на законна възраст за консумация; без таргетиране на непълнолетни или насърчаване на прекомерна консумация. Преди акцентирано представяне на бранд концепцията е необходим преглед на правилата за реклама на алкохол.",
       cta: "Виж PDF на концепцията",
     },
+  },
+  {
+    slug: "ai-brand-identity-studio-visuals",
+    date: "2026-11",
+    category: "AI/Automation",
+    speculative: false,
+    cover: { en: "projects/pn-office-after.jpg", bg: "projects/pn-office-after.jpg" },
+    metaDescription:
+      "AI Design & Media project: PN Digital Services brand identity in Playground AI, an empty office turned into a studio concept in ArchiVinci, and AI short-form video with Revid.ai and OpusClip.",
+    en: {
+      title: "Brand Identity, Studio Interior Concept & AI Video Production",
+      summary:
+        "A complete brand look for a digital agency, a photorealistic architectural transformation of an office space and automated short-form video for social media.",
+      type: "AI Design & Media · Playground AI · ArchiVinci · Revid.ai · OpusClip",
+      cta: "View Project",
+    },
+    bg: {
+      title: "Визуална идентичност, интериорна студио концепция и AI видео продукция",
+      summary:
+        "Създаване на цялостна бранд визия за дигитална агенция, фотореалистична архитектурна трансформация на офис пространство и автоматизирана видео продукция за социални мрежи.",
+      type: "AI Design & Media · Playground AI · ArchiVinci · Revid.ai · OpusClip",
+      cta: "Виж проекта",
+    },
+    study: aiBrandMediaStudy,
+  },
+  {
+    slug: "booking-funnel-audit-ai-knowledge-assistant",
+    date: "2026-11",
+    category: "AI/Automation",
+    speculative: false,
+    cover: { en: "projects/booking-funnel-en.svg", bg: "projects/booking-funnel-bg.svg" },
+    metaDescription:
+      "UX Research & AI Systems project: a GA4 booking-funnel drop-off audit (form_start vs form_submit) with NN/g UX guidelines, and a grounded NotebookLM knowledge assistant that cites its sources.",
+    en: {
+      title: "Booking Funnel Audit & an AI Assistant That Cites Its Sources",
+      summary:
+        "A method for finding where customers drop off when booking a service online, and a closed AI knowledge base built on verified technical documentation.",
+      type: "UX Research & AI Systems · OpenAI Deep Research · Google NotebookLM · GA4",
+      cta: "View Project",
+    },
+    bg: {
+      title:
+        "Одит на онлайн резервационна фуния и AI асистент, който цитира източници без халюцинации",
+      summary:
+        "Методология за откриване на загуби на клиенти при онлайн записване за услуги и изграждане на затворени AI бази знания по проверена техническа документация.",
+      type: "UX Research & AI Systems · OpenAI Deep Research · Google NotebookLM · GA4",
+      cta: "Виж проекта",
+    },
+    study: funnelAuditStudy,
   },
   {
     slug: "ai-automation-workflows",

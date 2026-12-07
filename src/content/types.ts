@@ -10,11 +10,30 @@ export type Block =
   | { t: "flow"; items: { title: string; body?: string }[] }
   | { t: "twoCol"; cols: { title: string; items: string[] }[] }
   | { t: "keyValue"; title?: string; rows: { k: string; v: string }[] }
-  | { t: "media"; items: MediaItem[] };
+  | { t: "media"; items: MediaItem[] }
+  /** Before/after slider; image paths relative to public/files/, same aspect ratio. */
+  | {
+      t: "compare";
+      before: { src: string; alt: string; label: string };
+      after: { src: string; alt: string; label: string };
+      hint: string;
+      caption?: string;
+    };
 
 /** Image paths are relative to public/files/; Drive videos are embedded by file id. */
 export type MediaItem =
-  | { kind: "image"; src: string; alt: string; caption?: string; wide?: boolean; phone?: boolean }
+  | {
+      kind: "image";
+      src: string;
+      alt: string;
+      caption?: string;
+      wide?: boolean;
+      phone?: boolean;
+      /** Click opens the image full size in a lightbox. */
+      zoom?: boolean;
+      /** Logo on a white background: shown in a padded white card. */
+      logo?: boolean;
+    }
   | { kind: "drive"; id: string; title: string; caption?: string };
 
 export type Section = {
