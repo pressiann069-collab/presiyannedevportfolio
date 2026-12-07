@@ -7,6 +7,7 @@ import { cvUrl, site } from "@/content/site";
 import { SocialLinks } from "@/components/SocialLinks";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
 import { ClientWork } from "@/components/ClientWork";
+import { portfolioProjects } from "@/content/portfolio";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -25,6 +26,8 @@ export const Route = createFileRoute("/")({
 function Home() {
   const { t, lang } = useLang();
   const featured = t.studies.slice(0, 3);
+  // Counted from the content, so the number stays right as projects are added.
+  const projectCount = String(t.studies.length + portfolioProjects.length);
 
   return (
     <>
@@ -63,7 +66,7 @@ function Home() {
                   {i > 0 ? (
                     <span aria-hidden className="hidden h-1 w-1 rounded-full bg-border sm:block" />
                   ) : null}
-                  <span>{item}</span>
+                  <span>{item.replace("{n}", projectCount)}</span>
                 </li>
               ))}
             </ul>
