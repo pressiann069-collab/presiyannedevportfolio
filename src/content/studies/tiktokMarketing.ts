@@ -1,7 +1,9 @@
 import type { CaseStudy } from "../types";
 
-// Source: TikTok Marketing course project, SoftUni Digital (Oct 2026).
-// Strategy for my own brand; budget, targets and KPI thresholds are a test plan, not results.
+// Source: TikTok Marketing course project, SoftUni Digital (Oct 2026), and the
+// "PN Digital Services — TikTok Marketing Case Study" deck (PDF on the page).
+// Built: profile, 3 videos, demo booking site, hooks/CTAs, plan, brief.
+// Budget, targets and KPI thresholds are illustrative parameters, not results.
 
 const shared = {
   slug: "tiktok-marketing-pn-digital",
@@ -12,6 +14,8 @@ const shared = {
 } as const;
 
 const profile = "projects/tiktok-profile.jpg";
+const adBefore = "projects/tiktok-ad-before.jpg";
+const adAfter = "projects/tiktok-ad-after.jpg";
 const videos = [
   "1ZG5tf8v4YXrqfLN1AR9c4BgXdfc4cLao",
   "1yPOgNcnqnN8kdpxU6X1ss0ss-Vh_EuAh",
@@ -22,58 +26,208 @@ export const tiktokMarketingEn: CaseStudy = {
   ...shared,
   date: "Oct 2026",
   scope:
-    "3 pillars · 2 videos a week (50/25/25 mix) · 10 hooks + 10 CTAs · 3 produced videos · €245 Lead Gen test plan · UGC brief",
+    "Live profile · 3 produced videos · demo booking site · 10 hooks + 10 CTAs · 4-week plan · €245 Lead Gen test plan · UGC brief",
   title: "TikTok Marketing — PN Digital Services",
   subtitle:
-    "A TikTok lead-generation strategy for salons, barbershops and studios: niche, content system, profile, hooks, three produced videos, a paid test and a creator brief.",
-  oneLiner: "A TikTok system built to book mini-audits, not to chase views.",
-  tags: ["TikTok", "Short-form video", "Lead generation", "UGC"],
-  projectType: "Strategic Portfolio Project · SoftUni Digital",
+    "A complete TikTok system for small service businesses: organic content, paid ads and a UGC creator brief.",
+  oneLiner: "From views to booked appointments.",
+  tags: ["TikTok Strategy", "Short-Form Video", "Paid Social", "UGC Brief"],
+  projectType: "Concept Case Study · SoftUni Digital",
   projectStatus:
-    "Strategy, live profile and three sample videos for my own brand. Budget, targets and KPI thresholds are a test plan; no campaign results are reported.",
-  role: "TikTok Strategist & Creator: strategy, scripting, filming, editing",
-  tools: "TikTok, TikTok Ads Manager (Lead Generation), Spark Ads, UTM tracking, TikTok Analytics",
-  goal: "Qualified mini-audit enquiries. Starting target for the first 30 days: 5 enquiries from business owners with a specific problem.",
+    "Built: a live profile, three filmed and edited videos, a demo booking site, hooks, CTAs, the content plan and the creator brief. The 30-day goal, budget and KPI thresholds are illustrative parameters; no campaign results are reported.",
+  role: "TikTok Strategist & Creator: strategy, scripting, production",
+  tools: "TikTok, TikTok Ads Manager (Lead Generation), Spark Ads, TikTok Analytics",
+  goal: "Qualified inquiries for a mini-audit from owners with a specific booking problem. Illustrative target: 5 organic inquiries in 30 days.",
   deliverables: [
-    "Brand & niche",
-    "Content strategy",
-    "Profile + 3 pinned videos",
+    "Profile @presiyanmarketing",
+    "3 produced videos",
+    "Demo booking site",
     "10 hooks & 10 CTAs",
-    "3 sample videos",
-    "Lead Gen ad plan",
-    "UGC creative brief",
+    "Pillars, OTM & posting plan",
+    "Lead Gen test plan",
+    "UGC / creator brief",
   ],
   sections: [
     {
-      label: "Brand & Niche",
-      title: "Salons, barbershops and studios with views but empty slots",
+      label: "01 · Overview & Positioning",
+      title: "Views are easy. Booked slots are the goal.",
       blocks: [
         {
           t: "keyValue",
           rows: [
             {
-              k: "Brand & activity",
-              v: "PN Digital Services creates content, ads and enquiry pages for small businesses. On TikTok it is positioned through the personal brand of its founder, Presiyan Nedev.",
+              k: "Brand",
+              v: "PN Digital Services builds content, ads and inquiry pages for small businesses. On TikTok, the agency is positioned through the founder's personal brand, @presiyanmarketing.",
             },
             {
-              k: "Goal",
-              v: "Qualified mini-audit enquiries. Starting target: 5 in 30 days from owners with a specific problem.",
-            },
-            {
-              k: "USP",
-              v: "We connect the TikTok content, the profile and the booking page, so a small business sees where it loses potential clients and what to test first.",
-            },
-            {
-              k: "Audience",
-              v: "Owners of salons, barbershops and studios in Bulgaria with 2–5 person teams, who already post but get few enquiries and still have empty slots.",
+              k: "Niche",
+              v: "Salons, barbershops and studios in Bulgaria with a team of 2–5. They already post, but get few inquiries and have empty slots.",
             },
             {
               k: "Why TikTok",
-              v: "Short demos show a concrete problem in seconds, and comments and DMs supply the topics for the next videos.",
+              v: "Short demos show a specific problem in seconds. Comments and DMs feed the topics for the next videos.",
             },
-            { k: "Profile", v: "@presiyanmarketing" },
           ],
         },
+        {
+          t: "callout",
+          label: "USP",
+          text: "We connect TikTok content, the profile and the booking page, so a small business can see where it loses potential clients and what to test first.",
+        },
+        {
+          t: "stats",
+          items: [
+            {
+              value: "5",
+              label:
+                "Organic inquiries in 30 days for a mini-audit, from owners with a specific booking problem. Illustrative target.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · Content Strategy & OTM",
+      title: "3 pillars. One theme, three formats.",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              meta: "01 · builds authority · tracked by saves",
+              title: "Quick diagnostics",
+              body: "Checks of the profile, bio and path to booking. Each check gives the owner one concrete next step.",
+            },
+            {
+              meta: "02 · shows how I work · tracked by inquiries",
+              title: "Demos & mini-audits",
+              body: "One “before / after” change, e.g. a “Book now” button that opens free slots directly.",
+            },
+            {
+              meta: "03 · recognition drives shares · tracked by shares",
+              title: "Everyday small-business moments",
+              body: "POV on a familiar problem: a viral clip and an empty slot in the calendar. Ends with a concrete fix.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "OTM · One theme, multiple formats",
+          text: "Theme: from the offer to the booked appointment.",
+        },
+        {
+          t: "flow",
+          items: [
+            { title: "Animated checklist", body: "Three checks, from the profile to the booking." },
+            {
+              title: "Screen recording",
+              body: "Before / after with voice-over: a direct “Book now” button shortens the path.",
+            },
+            {
+              title: "Talking head",
+              body: "Why audience and problem define the offer before choosing a channel.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · Execution Plan & Trends",
+      title: "A rhythm a solo creator can sustain",
+      blocks: [
+        {
+          t: "stats",
+          items: [
+            {
+              value: "2 / week",
+              label:
+                "8 videos in 4 weeks, filmed and edited in batches every two weeks. Tuesday: education. Friday: POV or demo, alternating.",
+            },
+            {
+              value: "50 / 25 / 25",
+              label: "Content mix for the first 4 weeks: 4 education · 2 POV · 2 demo.",
+            },
+          ],
+        },
+        {
+          t: "table",
+          head: ["Format", "Share · videos", "Judged by"],
+          rows: [
+            ["Education", "50% · 4", "Saves"],
+            ["POV humour", "25% · 2", "Shares"],
+            ["Demos", "25% · 2", "Inquiries"],
+          ],
+        },
+        {
+          t: "p",
+          text: "After month 1: compare posts within the same pillar and repeat the topics that trigger the intended action.",
+        },
+        {
+          t: "twoCol",
+          cols: [
+            {
+              title: "✓ Use a trend when",
+              items: [
+                "A salon owner recognises it instantly",
+                "It can be filmed quickly",
+                "It leads naturally to one tip",
+                "The audio is cleared for commercial use",
+              ],
+            },
+            {
+              title: "× Skip it when",
+              items: [
+                "The joke needs a long explanation",
+                "It attracts an audience outside the niche",
+                "The sound has no suitable licence",
+                "Fallback: a standard POV with original sound and subtitles",
+              ],
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Example · POV “Expectation vs reality”",
+          text: "“I'll reply after work” → “Already booked elsewhere.”",
+        },
+      ],
+    },
+    {
+      label: "04 · Niche References",
+      title: "5 references, one takeaway each",
+      blocks: [
+        {
+          t: "table",
+          head: ["Reference", "Takeaway"],
+          rows: [
+            [
+              "Xplora BG · TikTok analysis",
+              "Search-first hooks: start with a question a salon owner would actually search, then show how to check their profile.",
+            ],
+            [
+              "Romanov Media · organic TikTok series",
+              "Recurring characters: I play a salon owner who solves one booking problem per episode.",
+            ],
+            [
+              "Reservation.Studio · online booking",
+              "Client-POV demos: show on a phone where free slots appear and how many steps it takes.",
+            ],
+            [
+              "Fashion Point · salon marketing",
+              "Reminder scripts: a short video with a ready-made confirmation text and one clear way to confirm.",
+            ],
+            [
+              "Alex Hormozi · offer framing",
+              "One clear promise: every video ends with the mini-audit benefit (I'll point out which step to check first).",
+            ],
+          ],
+        },
+      ],
+    },
+    {
+      label: "05 · Profile Optimisation · Built",
+      title: "A profile that says who, what and next step",
+      blocks: [
         {
           t: "media",
           items: [
@@ -86,271 +240,118 @@ export const tiktokMarketingEn: CaseStudy = {
             },
           ],
         },
-      ],
-    },
-    {
-      label: "Content Strategy",
-      title: "Three pillars, one theme in three formats",
-      blocks: [
-        {
-          t: "cards",
-          items: [
-            {
-              meta: "Pillar 01",
-              title: "Quick Diagnostics",
-              body: "I check the profile, the bio and the path to booking. Video 03 starts at the foundation: who the offer is for and what problem it solves. Every check gives the owner one concrete next step.",
-            },
-            {
-              meta: "Pillar 02",
-              title: "Demos & Mini-Audits",
-              body: "One before/after change, e.g. a “Book now” button that opens the free slots directly. Viewers see how I work and get a reason to ask for a mini-audit.",
-            },
-            {
-              meta: "Pillar 03",
-              title: "Small-Business Life",
-              body: "POV on a familiar problem: a clip that went viral and an empty slot in the calendar. A recognisable situation drives shares; the ending suggests a concrete response.",
-            },
-          ],
-        },
-        {
-          t: "callout",
-          label: "OTM · One Theme, Multiple Formats",
-          text: "Theme: from the offer to the booked appointment. Three parts of the customer path: a clear offer, a profile with a specific call to action and an easy way to pick a time. One idea, rebuilt for three formats, not one video posted three times.",
-        },
-        {
-          t: "flow",
-          items: [
-            {
-              title: "Animated checklist",
-              body: "“Getting views. Where are the enquiries?” → three checks from profile to booking → “Save these 3 checks.”",
-            },
-            {
-              title: "Screen recording · before/after",
-              body: "Voice-over demo of how a direct “Book now” button shortens the path to open slots. Ends with a mini-audit invite.",
-            },
-            {
-              title: "Talking head",
-              body: "How the audience and their problem shape the offer and the message before choosing a channel. Ends with an invite to check the offer and the customer path.",
-            },
-          ],
-        },
-        {
-          t: "stats",
-          items: [
-            {
-              value: "2× / week",
-              label:
-                "Tuesday and Friday. 8 videos planned for 4 weeks, filmed and edited in batches every two weeks.",
-            },
-            {
-              value: "50 / 25 / 25",
-              label:
-                "4 educational checks · 2 humorous POV situations · 2 demos with a mini-audit offer.",
-            },
-            {
-              value: "1 metric",
-              label: "Per format: saves for educational, shares for POV, enquiries for demos.",
-            },
-          ],
-        },
-        {
-          t: "p",
-          text: "Tuesday is for the educational video; Friday alternates POV and demo. After the first month I compare videos within the same pillar and repeat the topics that trigger the intended action.",
-        },
-        {
-          t: "twoCol",
-          cols: [
-            {
-              title: "Use a trend when",
-              items: [
-                "A salon or studio owner recognises the format instantly",
-                "It can be filmed quickly",
-                "It leads naturally to a concrete tip",
-                "The audio is cleared for commercial use",
-              ],
-            },
-            {
-              title: "Skip it when",
-              items: [
-                "The joke needs a long explanation",
-                "It attracts an audience outside the niche",
-                "The sound has no suitable licence; use a standard POV with original audio and subtitles instead",
-              ],
-            },
-          ],
-        },
-        {
-          t: "callout",
-          label: "Trend example · POV “Expectation vs reality”",
-          text: "Expectation: “I'll reply after work.” Reality: “Already booked somewhere else.” I film my reaction on the phone and end with a ready reply offering two specific times.",
-        },
-        {
-          t: "cards",
-          items: [
-            {
-              meta: "Supporting tool",
-              title: "Comments & TikTok Analytics",
-              body: "Recurring questions become video replies. I track which pillars drive profile visits and which bring quality enquiries.",
-            },
-            {
-              meta: "Supporting tool",
-              title: "Micro-creator partnerships",
-              body: "With a local salon or studio owner whose audience includes other owners. We show a real booking process with permission, with client data removed.",
-            },
-            {
-              meta: "Supporting tool",
-              title: "TikTok Ads Manager & measurement",
-              body: "The demo video is tested as an ad that leads to a mini-audit form with UTM parameters. A sheet tracks which enquiries come from owners with a specific problem.",
-            },
-          ],
-        },
-        {
-          t: "table",
-          head: ["Benchmark", "What I take from it"],
-          rows: [
-            [
-              "Xplora BG · TikTok analysis",
-              "The search approach: start with a question a salon owner would search, then show how to check their profile.",
-            ],
-            [
-              "Romanov Media · organic TikTok series",
-              "Recurring characters: in my series I play a salon owner who solves one booking problem per episode.",
-            ],
-            [
-              "Reservation.Studio · online booking",
-              "The demo from the customer's side: on a phone, where the open slots are and how many steps it takes.",
-            ],
-            [
-              "Fashion Point · salon marketing",
-              "Reminders: a short video with a ready confirmation text and one clear way for the client to confirm.",
-            ],
-            [
-              "Alex Hormozi · offer framing",
-              "Concrete benefit wording: each video ends with one clear promise for the mini-audit (I'll point out which step to check first).",
-            ],
-          ],
-        },
-      ],
-    },
-    {
-      label: "Profile Setup",
-      title: "A bio that says who, what and the next step",
-      blocks: [
         {
           t: "quote",
           text: "Salons, barbershops, studios. Views → booked appointments. DM AUDIT.",
         },
         {
           t: "p",
-          text: "Original bio: „Салони, барбершопове, студиа. Гледания → записани часове. Пиши ОДИТ на лично.“ Who it's for, what changes and one action, in a single line.",
+          text: "Why it works: who in 3 words, the outcome as views → bookings, and one action with a single keyword to DM.",
         },
         {
           t: "cards",
           items: [
             {
-              meta: "Pinned 1 · Authority",
-              title: "Mini-audit walkthrough",
-              body: "A mini-audit of the path from video to booking, showing which step I check first.",
+              meta: "Pin 1",
+              title: "Authority",
+              body: "A mini-audit of the path from video to booking: which step I check first.",
             },
             {
-              meta: "Pinned 2 · Value",
-              title: "Animated checklist",
-              body: "Three checks the owner can apply today.",
+              meta: "Pin 2",
+              title: "Value",
+              body: "An animated checklist with three checks the owner can apply today.",
             },
             {
-              meta: "Pinned 3 · Trust",
-              title: "Before/after screen recording",
-              body: "How changing one button makes booking easier.",
+              meta: "Pin 3",
+              title: "Trust",
+              body: "A before / after screen recording: changing one button makes booking easier.",
             },
           ],
         },
       ],
     },
     {
-      label: "Hooks & CTAs",
-      title: "10 hooks, 10 single-action CTAs",
+      label: "06 · Hooks System",
+      title: "6 hooks · 6 mechanics",
       blocks: [
         {
           t: "table",
           head: ["#", "Mechanic · Format", "Hook"],
           rows: [
-            ["01", "Question · Animated checklist", "“Getting views. Where are the enquiries?”"],
-            ["02", "Question · Screen demo", "“Can a client book in one tap?”"],
+            ["01", "Question · Animated checklist", "“You've got views. Where are the inquiries?”"],
+            ["02", "Twist · POV", "“The clip went viral. Tomorrow you still have an empty slot.”"],
             [
               "03",
-              "Unexpected twist · POV",
-              "“Your clip blew up. Tomorrow you still have an empty slot.”",
-            ],
-            [
-              "04",
-              "Negative · Profile breakdown",
-              "“This phrase in your bio leaves clients guessing what you offer.”",
-            ],
-            [
-              "05",
               "Negative · Screen recording",
               "“Here's where you lose the client who already tapped ‘Book now’.”",
             ],
             [
-              "06",
-              "Before/after · Split screen",
-              "“Left: three steps to book. Right: the open slots, instantly.”",
+              "04",
+              "Before / after · Offer comparison",
+              "“Which would you book: ‘We have slots’ or ‘Tomorrow at 15:30’?”",
             ],
             [
-              "07",
-              "Before/after · Offer comparison",
-              "“Which would you book: ‘We have openings’ or ‘Tomorrow at 3:30 pm’?”",
-            ],
-            [
-              "08",
+              "05",
               "Challenge · Phone test",
-              "“Hand your phone to a friend. Can they find an open slot in 10 seconds?”",
+              "“Hand your phone to a friend. Can they find a free slot in 10 seconds?”",
             ],
             [
-              "09",
+              "06",
               "Visual surprise · Animation",
-              "“The views chart keeps climbing. The calendar stays empty.”",
-            ],
-            [
-              "10",
-              "Question · Talking head",
-              "“Own a salon? What does someone see the moment they open your profile?”",
+              "“The views chart goes up. The calendar stays empty.”",
             ],
           ],
         },
+        { t: "p", text: "Top 6 of the 10 hooks written for the project." },
+      ],
+    },
+    {
+      label: "07 · CTA System",
+      title: "6 CTAs · one action each",
+      blocks: [
         {
           t: "table",
           head: ["#", "Action", "CTA"],
           rows: [
             ["01", "Save", "“Save these three checks for your next video.”"],
-            ["02", "Enquiry", "“DM AUDIT for a mini-audit of your bookings.”"],
+            ["02", "Inquiry", "“DM AUDIT for a mini-audit of your bookings.”"],
             ["03", "Share", "“Send this to a colleague with empty slots.”"],
             ["04", "Comment", "“Comment which step loses you the most clients.”"],
-            ["05", "Follow", "“Follow for more checks for salons.”"],
-            ["06", "Profile visit", "“Watch the pinned video with the booking example.”"],
-            ["07", "Form", "“Request a mini-audit through the form.”"],
-            ["08", "Reply", "“Tell me how many taps it takes to reach an open slot with you.”"],
-            ["09", "Series", "“Leave a question for the next mini-audit.”"],
-            ["10", "Website", "“Open the mini-audit page via the link in my profile.”"],
+            ["05", "Form", "“Request a mini-audit through the form.”"],
+            ["06", "Website", "“Open the mini-audit page via the link in my profile.”"],
           ],
         },
         {
-          t: "callout",
-          label: "Rule",
-          text: "One CTA, one action. No “like, share and follow” stacks: each video asks for exactly one thing.",
+          t: "p",
+          text: "Top 6 of the 10 CTAs written for the project. Each asks for exactly one action.",
         },
       ],
     },
     {
-      label: "Sample Videos",
-      title: "Three formats, one strategy",
+      label: "08 · 3 Produced Videos · Built",
+      title: "One theme, three formats",
       blocks: [
         {
           t: "media",
           items: [
-            { kind: "drive", id: videos[0], title: "01 · Animated checklist" },
-            { kind: "drive", id: videos[1], title: "02 · Screen recording + voice-over" },
-            { kind: "drive", id: videos[2], title: "03 · Talking head (40 sec)" },
+            {
+              kind: "drive",
+              id: videos[0],
+              title: "Video 01 · Animated checklist",
+              caption: "9:16 · 19 s · Pillar 01",
+            },
+            {
+              kind: "drive",
+              id: videos[1],
+              title: "Video 02 · Screen recording + VO",
+              caption: "9:16 · 19 s · demo site “Salon Liniya”",
+            },
+            {
+              kind: "drive",
+              id: videos[2],
+              title: "Video 03 · Talking head",
+              caption: "1:1 framed in 9:16 · 40 s · “Marketing in a nutshell”",
+            },
           ],
         },
         {
@@ -358,109 +359,127 @@ export const tiktokMarketingEn: CaseStudy = {
           head: ["Video", "Hook", "Core", "Close"],
           rows: [
             [
-              "01 · Animated checklist: where enquiries get lost",
-              "“Getting views. Where are the enquiries?”",
-              "Three animated cards check the profile, the bio and the path to booking.",
+              "01 · Animated checklist",
+              "“You've got views. Where are the inquiries?”",
+              "Three animated cards: profile, bio, path to booking.",
               "“Save these 3 checks.”",
             ],
             [
-              "02 · Screen recording + voice-over: the booking button",
-              "“Can a client book in one tap?”",
-              "A real walkthrough of a demo site. Before: the button leads to contacts. After: it opens the free slots.",
+              "02 · Screen recording + VO",
+              "“Can a client book in one click?”",
+              "Before: the button opens contacts. After: it opens free slots.",
               "“DM AUDIT.”",
             ],
             [
-              "03 · Talking head: marketing beyond ads",
+              "03 · Talking head",
               "“If you think marketing is just running ads…”",
-              "Audience and problem → product, offer and message → channel (Instagram, TikTok or YouTube). The right offer, the right way, to the right person.",
-              "“DM AUDIT so we can check your offer and your customer path.”",
+              "Audience & problem → offer & message → channel.",
+              "“DM AUDIT and we'll check your offer and client path.”",
             ],
           ],
         },
         {
           t: "p",
-          text: "The videos are in Bulgarian, made for the Bulgarian market.",
+          text: "Videos were produced in Bulgarian for the Bulgarian market; frames and copy are shown in English.",
         },
       ],
     },
     {
-      label: "Paid Strategy",
-      title: "TikTok Ads Lead Gen: a 7-day test",
+      label: "09 · TikTok Ads Test Strategy",
+      title: "Paid test: Video 02 → lead form",
       blocks: [
+        {
+          t: "media",
+          items: [
+            {
+              kind: "image",
+              src: adBefore,
+              phone: true,
+              alt: "Demo site Salon Liniya: the Book now button opens a contacts page",
+              caption: "Before: the button opens contacts. The client has to write.",
+            },
+            {
+              kind: "image",
+              src: adAfter,
+              phone: true,
+              alt: "Demo site Salon Liniya: the same button opens free slots",
+              caption: "After: the same button now shows the free slots.",
+            },
+          ],
+        },
         {
           t: "keyValue",
           rows: [
             {
-              k: "Video & goal",
-              v: "Video 02: the “Book now” button that opens the free slots. In the ad version, the close leads to a mini-audit form.",
+              k: "Why Video 02",
+              v: "It shows the service in action: the “Book now” button opening free slots. In the ad version, the close leads to the mini-audit form.",
             },
             {
-              k: "Platform & setup",
-              v: "TikTok Ads Manager, Lead Generation objective, one ad group, one version of the video. The form collects business type, a link and the specific problem.",
+              k: "Platform",
+              v: "TikTok Ads Manager · objective Lead Generation · 1 ad group · 1 video version",
             },
             {
               k: "Targeting",
-              v: "Broad, Bulgaria, no interest filters. The target is 22–50, so the 18–24, 25–34, 35–44 and 45–54 age groups are included. The hook “Own a salon? See where you lose bookings” and the calendar shot help owners recognise their problem.",
+              v: "Broad, Bulgaria, ages 18–54 (core 22–50), no interest filters",
             },
-            { k: "Budget & duration", v: "€35 a day for the ad group × 7 days = €245" },
+            { k: "Form", v: "Business type · link · specific problem" },
           ],
         },
         {
           t: "stats",
           items: [
-            { value: "≥ 1%", label: "Target CTR to the form" },
-            { value: "≥ 8%", label: "Target form completion: completed leads ÷ form opens" },
-            {
-              value: "≤ €49",
-              label: "Target cost per qualified lead (local owner with a specific booking problem)",
-            },
+            { value: "€245", label: "€35 / day × 7 days" },
+            { value: "≥ 1%", label: "CTR to the form" },
+            { value: "≥ 8%", label: "Completed forms out of opened forms" },
+            { value: "≤ €49", label: "Cost per qualified lead (CPL)" },
           ],
         },
         {
+          t: "p",
+          text: "Qualified lead = local business owner with a specific booking problem.",
+        },
+        {
           t: "table",
-          head: ["If…", "Then…"],
+          head: ["Decision tree after the test", "Next step"],
           rows: [
-            ["CTR is low", "Change the opening"],
-            ["Form conversion is low", "Review the form"],
-            [
-              "Cost per qualified lead is above €49",
-              "Check the offer and the quality of the leads",
-            ],
+            ["CTR < 1%", "Change the hook."],
+            ["Form < 8%", "Review the form."],
+            ["CPL > €49", "Check the offer and lead quality."],
           ],
         },
         {
           t: "callout",
-          label: "Status",
-          text: "Planned test thresholds, set before launch. The campaign has not been run and no results are reported.",
+          label: "Illustrative test plan",
+          text: "Budget and thresholds were set before launch. The campaign has not been run and no results are reported.",
         },
       ],
     },
     {
-      label: "Influencer / UGC Brief",
-      title: "A brief a creator can actually shoot from",
+      label: "10 · UGC / Creator Brief",
+      title: "A brief a creator can shoot from",
       blocks: [
         {
           t: "callout",
           label: "Service & key message",
-          text: "PN Digital Services offers a mini-audit for salons, barbershops and studios: we trace the path to booking and point out one change to test. The one thing the viewer should do: request a mini-audit.",
+          text: "A mini-audit for salons, barbershops and studios: we trace the path to booking and point out one change to test. The one action: request a mini-audit.",
         },
         {
           t: "twoCol",
           cols: [
             {
-              title: "3 hook options",
+              title: "3 hooks",
               items: [
-                "“How many taps does it take to book at your salon?”",
-                "“Your client wants an appointment. Which button do they need to tap?”",
-                "“Views on your clip, but an empty calendar? Check this.”",
+                "“How many taps to book at your salon?”",
+                "“Your client wants a slot. Which button do they tap?”",
+                "“Views, but an empty calendar? Check this.”",
               ],
             },
             {
-              title: "3 CTA options · one per version",
+              title: "3 CTAs · one per version",
               items: [
                 "“Request a mini-audit.”",
                 "“DM AUDIT.”",
-                "“Request a booking check through the form.”",
+                "“Request a booking check via the form.”",
               ],
             },
           ],
@@ -472,13 +491,13 @@ export const tiktokMarketingEn: CaseStudy = {
               title: "Do",
               items: [
                 "Vertical 9:16, daylight, clean audio",
-                "Conversational Bulgarian with subtitles",
-                "Show a realistic example on a phone",
+                "Conversational Bulgarian + subtitles",
+                "A realistic example on a phone",
               ],
             },
             {
               title: "Don't",
-              items: ["Promise results", "Use other people's data", "Use unlicensed music"],
+              items: ["Promise results", "Use third-party data", "Use unlicensed music"],
             },
           ],
         },
@@ -487,15 +506,78 @@ export const tiktokMarketingEn: CaseStudy = {
           rows: [
             {
               k: "Deliverables",
-              v: "3 MP4 versions of 18–25 sec, one per hook. Two covers, a clean version without subtitles, a separate SRT file and the original footage. The ad version uses the form CTA.",
+              v: "3 MP4s, 18–25 s, one per hook · clean version without subtitles + SRT file · 2 cover images · raw footage · the ad version uses the form CTA",
             },
             {
               k: "Timeline",
-              v: "First version within 5 working days of brief approval. Final files within 2 working days of feedback.",
+              v: "First cut within 5 working days of brief approval. Final files within 2 working days of feedback.",
             },
             {
               k: "Usage rights",
-              v: "30 days of paid usage on TikTok in Bulgaria, agreed in writing. For Spark Ads, the creator provides a 30-day authorisation code for the approved post.",
+              v: "30 days of paid use on TikTok in Bulgaria, agreed in writing. For Spark Ads: a 30-day authorisation code.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "11 · Scope",
+      title: "Built assets and strategic parameters",
+      blocks: [
+        {
+          t: "twoCol",
+          cols: [
+            {
+              title: "✓ Built",
+              items: [
+                "TikTok profile @presiyanmarketing: photo, bio, pinned-video plan",
+                "3 filmed and edited videos in 3 formats",
+                "Demo booking site “Salon Liniya” used in Video 02",
+                "10 hooks and 10 CTAs",
+                "Content pillars, OTM, posting plan and trend filter",
+                "UGC / creator brief",
+              ],
+            },
+            {
+              title: "~ Illustrative parameters",
+              items: [
+                "30-day organic goal: 5 qualified inquiries",
+                "Test budget: €35 / day × 7 days = €245",
+                "Thresholds: CTR ≥ 1%, form ≥ 8%, CPL ≤ €49",
+                "Content mix and schedule for the first 4 weeks",
+              ],
+            },
+          ],
+        },
+        {
+          t: "flow",
+          items: [
+            { title: "1", body: "Publish the 8-video plan on the 2× / week rhythm" },
+            { title: "2", body: "Track saves, shares and inquiries per pillar" },
+            { title: "3", body: "Run the 7-day Lead Gen test with Video 02" },
+            { title: "4", body: "Brief a micro-creator and test Spark Ads" },
+          ],
+        },
+      ],
+    },
+    {
+      label: "12 · Summary",
+      title: "What this project demonstrates",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Business logic over vanity metrics",
+              body: "Every format is tied to one action: saves for education, shares for POV, inquiries for demos. Success means booked appointments, not views.",
+            },
+            {
+              title: "One connected system",
+              body: "Organic content, profile, paid test and UGC brief all point to the same offer: the mini-audit.",
+            },
+            {
+              title: "Hands-on execution",
+              body: "A live profile, three produced videos and a demo booking site, not just a strategy document.",
             },
           ],
         },
@@ -505,69 +587,217 @@ export const tiktokMarketingEn: CaseStudy = {
   takeaways: [
     "Niche first: “salons, barbershops, studios” makes every hook and CTA specific.",
     "OTM means one idea rebuilt for three formats, not one video posted three times.",
-    "A realistic cadence (twice a week, batch-filmed) beats a daily plan that collapses.",
     "A paid test needs thresholds set before launch, and a decision for each failure point.",
   ],
-  closing:
-    "TikTok works for a service business when every video points to one problem, one fix and one next step.",
+  closing: "Get in touch if you need someone who connects short-form video to real bookings.",
 };
 
 export const tiktokMarketingBg: CaseStudy = {
   ...shared,
   date: "Oct 2026",
   scope:
-    "3 рубрики · 2 видеа седмично (микс 50/25/25) · 10 кукички + 10 CTA · 3 готови видеа · Lead Gen тест за €245 · UGC бриф",
+    "Реален профил · 3 готови видеа · демо сайт за записване · 10 кукички + 10 CTA · план за 4 седмици · Lead Gen тест за €245 · UGC бриф",
   title: "TikTok Marketing — PN Digital Services",
   subtitle:
-    "TikTok стратегия за запитвания от салони, барбершопове и студиа: ниша, система за съдържание, профил, кукички, три готови видеа, платен тест и бриф за създатели.",
-  oneLiner: "TikTok система за запитвания за миниодит, а не за гледания.",
-  tags: ["TikTok", "Short-form видео", "Lead generation", "UGC"],
-  projectType: "Стратегически портфолио проект · SoftUni Digital",
+    "Цялостна TikTok система за малки бизнеси с услуги: органично съдържание, платени реклами и бриф за UGC създатели.",
+  oneLiner: "От гледания до записани часове.",
+  tags: ["TikTok стратегия", "Short-form видео", "Платени реклами", "UGC бриф"],
+  projectType: "Концептуален кейс · SoftUni Digital",
   projectStatus:
-    "Стратегия, реален профил и три примерни видеа за собствената ми марка. Бюджетът, целите и праговете са план за тест; не се отчитат резултати от кампания.",
-  role: "TikTok стратег и създател: стратегия, сценарии, снимане, монтаж",
-  tools: "TikTok, TikTok Ads Manager (Lead Generation), Spark Ads, UTM параметри, TikTok Analytics",
-  goal: "Квалифицирани запитвания за миниодит. Начална цел за първите 30 дни: 5 запитвания от собственици на бизнес с конкретен проблем.",
+    "Изградени: реален профил, три заснети и монтирани видеа, демо сайт за записване, кукички, призиви, план за съдържание и бриф за създатели. Целта за 30 дни, бюджетът и праговете са примерни параметри; не се отчитат резултати от кампания.",
+  role: "TikTok стратег и създател: стратегия, сценарии, продукция",
+  tools: "TikTok, TikTok Ads Manager (Lead Generation), Spark Ads, TikTok Analytics",
+  goal: "Квалифицирани запитвания за миниодит от собственици с конкретен проблем със записванията. Примерна цел: 5 органични запитвания за 30 дни.",
   deliverables: [
-    "Бранд и ниша",
-    "Стратегия за съдържание",
-    "Профил + 3 закачени видеа",
+    "Профил @presiyanmarketing",
+    "3 готови видеа",
+    "Демо сайт за записване",
     "10 кукички и 10 CTA",
-    "3 примерни видеа",
-    "План за Lead Gen реклама",
+    "Рубрики, OTM и график",
+    "План за Lead Gen тест",
     "UGC бриф",
   ],
   sections: [
     {
-      label: "Бранд и ниша",
-      title: "Салони, барбершопове и студиа с гледания, но празни часове",
+      label: "01 · Преглед и позициониране",
+      title: "Гледанията са лесни. Целта са записаните часове.",
       blocks: [
         {
           t: "keyValue",
           rows: [
             {
-              k: "Бранд и дейност",
-              v: "PN Digital Services разработва съдържание, реклами и страници за запитвания за малки бизнеси. В TikTok се позиционира чрез личния бранд на основателя Пресиян Недев.",
+              k: "Бранд",
+              v: "PN Digital Services прави съдържание, реклами и страници за запитвания за малки бизнеси. В TikTok агенцията се позиционира чрез личния бранд на основателя, @presiyanmarketing.",
             },
             {
-              k: "Цел",
-              v: "Квалифицирани запитвания за миниодит. Начална цел: 5 за 30 дни от собственици с конкретен проблем.",
-            },
-            {
-              k: "Уникално предложение",
-              v: "Свързваме TikTok съдържанието, профила и страницата за записване, за да види малкият бизнес къде губи потенциални клиенти и какво да тества първо.",
-            },
-            {
-              k: "Аудитория",
-              v: "Собственици на салони, барбершопове и студиа в България с екип от 2–5 души, които вече публикуват, но получават малко запитвания и имат празни часове.",
+              k: "Ниша",
+              v: "Салони, барбершопове и студиа в България с екип от 2–5 души. Вече публикуват, но получават малко запитвания и имат празни часове.",
             },
             {
               k: "Защо TikTok",
-              v: "Кратките демонстрации показват конкретен проблем за секунди, а коментарите и съобщенията дават теми за следващите видеа.",
+              v: "Кратките демонстрации показват конкретен проблем за секунди. Коментарите и съобщенията дават темите за следващите видеа.",
             },
-            { k: "Профил", v: "@presiyanmarketing" },
           ],
         },
+        {
+          t: "callout",
+          label: "Уникално предложение",
+          text: "Свързваме TikTok съдържанието, профила и страницата за записване, за да види малкият бизнес къде губи потенциални клиенти и какво да тества първо.",
+        },
+        {
+          t: "stats",
+          items: [
+            {
+              value: "5",
+              label:
+                "Органични запитвания за миниодит за 30 дни от собственици с конкретен проблем със записванията. Примерна цел.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · Стратегия за съдържание и OTM",
+      title: "3 рубрики. Една тема, три формата.",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              meta: "01 · изгражда авторитет · мери се със запазвания",
+              title: "Бърза диагностика",
+              body: "Проверки на профила, биото и пътя до записване. Всяка проверка дава на собственика една конкретна следваща стъпка.",
+            },
+            {
+              meta: "02 · показва как работя · мери се със запитвания",
+              title: "Демонстрации и миниодити",
+              body: "Една промяна „преди / след“, например бутон „Запази час“, който отваря директно свободните часове.",
+            },
+            {
+              meta: "03 · разпознаването носи споделяния · мери се със споделяния",
+              title: "Ежедневието на малкия бизнес",
+              body: "POV за познат проблем: вирусен клип и празен час в календара. Завършва с конкретна поправка.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "OTM · Една тема, много формати",
+          text: "Тема: от офертата до записания час.",
+        },
+        {
+          t: "flow",
+          items: [
+            { title: "Анимиран чеклист", body: "Три проверки, от профила до записването." },
+            {
+              title: "Запис на екран",
+              body: "Преди / след с глас зад кадър: директен бутон „Запази час“ скъсява пътя.",
+            },
+            {
+              title: "Говорещ пред камера",
+              body: "Защо аудиторията и проблемът определят офертата, преди да изберем канал.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · План за изпълнение и трендове",
+      title: "Ритъм, който един създател може да поддържа",
+      blocks: [
+        {
+          t: "stats",
+          items: [
+            {
+              value: "2 / седмица",
+              label:
+                "8 видеа за 4 седмици, снимани и монтирани на серии веднъж на две седмици. Вторник: обучение. Петък: POV или демо, редувайки.",
+            },
+            {
+              value: "50 / 25 / 25",
+              label: "Микс за първите 4 седмици: 4 обучителни · 2 POV · 2 демо.",
+            },
+          ],
+        },
+        {
+          t: "table",
+          head: ["Формат", "Дял · видеа", "Оценява се по"],
+          rows: [
+            ["Обучение", "50% · 4", "Запазвания"],
+            ["POV хумор", "25% · 2", "Споделяния"],
+            ["Демонстрации", "25% · 2", "Запитвания"],
+          ],
+        },
+        {
+          t: "p",
+          text: "След първия месец: сравнявам публикации от една и съща рубрика и повтарям темите, които предизвикват желаното действие.",
+        },
+        {
+          t: "twoCol",
+          cols: [
+            {
+              title: "✓ Използвам тренд, когато",
+              items: [
+                "Собственик на салон го разпознава веднага",
+                "Може да се заснеме бързо",
+                "Води естествено до един съвет",
+                "Аудиото е разрешено за търговска употреба",
+              ],
+            },
+            {
+              title: "× Пропускам го, когато",
+              items: [
+                "Шегата изисква дълго обяснение",
+                "Привлича публика извън нишата",
+                "Звукът няма подходящ лиценз",
+                "Резервен вариант: стандартен POV с оригинален звук и субтитри",
+              ],
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Пример · POV „Очакване срещу реалност“",
+          text: "„Ще отговоря след работа“ → „Вече си запазих час другаде.“",
+        },
+      ],
+    },
+    {
+      label: "04 · Примери от нишата",
+      title: "5 примера, по един извод от всеки",
+      blocks: [
+        {
+          t: "table",
+          head: ["Пример", "Извод"],
+          rows: [
+            [
+              "Xplora BG · анализ на TikTok",
+              "Кукички, тръгващи от търсенето: започвам с въпрос, който собственик на салон наистина би потърсил, и показвам как да провери профила си.",
+            ],
+            [
+              "Romanov Media · органични TikTok серии",
+              "Повтарящи се персонажи: играя собственик на салон, който във всеки епизод решава един проблем със записванията.",
+            ],
+            [
+              "Reservation.Studio · онлайн резервации",
+              "Демо от гледната точка на клиента: на телефон показвам къде се виждат свободните часове и колко стъпки отнема.",
+            ],
+            [
+              "Fashion Point · маркетинг за салони",
+              "Сценарии за напомняне: кратко видео с готов текст за потвърждение и един ясен начин за потвърждаване.",
+            ],
+            [
+              "Alex Hormozi · формулиране на офертата",
+              "Едно ясно обещание: всяко видео завършва с ползата от миниодита (ще посоча коя стъпка да провериш първо).",
+            ],
+          ],
+        },
+      ],
+    },
+    {
+      label: "05 · Оптимизация на профила · Изградено",
+      title: "Профил, който казва за кого, какво и следващата стъпка",
+      blocks: [
         {
           t: "media",
           items: [
@@ -580,235 +810,75 @@ export const tiktokMarketingBg: CaseStudy = {
             },
           ],
         },
-      ],
-    },
-    {
-      label: "Стратегия за съдържанието",
-      title: "Три рубрики, една тема в три формата",
-      blocks: [
-        {
-          t: "cards",
-          items: [
-            {
-              meta: "Рубрика 01",
-              title: "Бърза диагностика",
-              body: "Проверявам профила, биото и пътя до записване. Видео 03 започва от основата: за кого е офертата и какъв проблем решава. Всяка проверка дава на собственика конкретна стъпка за действие.",
-            },
-            {
-              meta: "Рубрика 02",
-              title: "Демонстрации и миниодити",
-              body: "Една промяна „преди и след“, например бутон „Запази час“, който води директно до свободните часове. Зрителят вижда как работя и има повод да поиска миниодит.",
-            },
-            {
-              meta: "Рубрика 03",
-              title: "Ежедневието на малкия бизнес",
-              body: "POV за познат проблем: популярен клип и празен час в графика. Разпознаваемата ситуация носи споделяния, а финалът предлага конкретна реакция.",
-            },
-          ],
-        },
-        {
-          t: "callout",
-          label: "OTM · Една тема, много формати",
-          text: "Тема: от офертата до записания час. Три елемента от пътя на клиента: ясна оферта, профил с конкретен призив и лесен избор на час. Една идея в три формата, а не едно видео, публикувано три пъти.",
-        },
-        {
-          t: "flow",
-          items: [
-            {
-              title: "Анимиран чеклист",
-              body: "„Имаш гледания. Къде са запитванията?“ → три проверки от профила до записването → „Запази тези 3 проверки.“",
-            },
-            {
-              title: "Запис на екран „преди и след“",
-              body: "С глас зад кадър показвам как директният бутон „Запази час“ скъсява пътя до свободните часове. Финалът кани за миниодит.",
-            },
-            {
-              title: "Говорещ пред камера",
-              body: "Как аудиторията и проблемът ѝ определят офертата и посланието, преди да изберем канал. Финалът кани за проверка на офертата и пътя на клиента.",
-            },
-          ],
-        },
-        {
-          t: "stats",
-          items: [
-            {
-              value: "2× седмично",
-              label:
-                "Вторник и петък. 8 видеа за 4 седмици, снимани и монтирани на серии веднъж на две седмици.",
-            },
-            {
-              value: "50 / 25 / 25",
-              label:
-                "4 образователни проверки · 2 хумористични POV ситуации · 2 демонстрации с оферта за миниодит.",
-            },
-            {
-              value: "1 метрика",
-              label:
-                "За всеки формат: запазвания за обучителните, споделяния за POV, запитвания за демонстрациите.",
-            },
-          ],
-        },
-        {
-          t: "p",
-          text: "Вторник е за образователно видео; в петък редувам POV и демонстрация. След първия месец сравнявам публикации от една и съща рубрика и повтарям темите, които предизвикват желаното действие.",
-        },
-        {
-          t: "twoCol",
-          cols: [
-            {
-              title: "Използвам тренда, когато",
-              items: [
-                "Собственикът на салон или студио разпознава формата веднага",
-                "Може да се заснеме бързо",
-                "Води естествено до конкретен съвет",
-                "Аудиото е подходящо за търговска употреба",
-              ],
-            },
-            {
-              title: "Пропускам го, когато",
-              items: [
-                "Шегата изисква дълго обяснение",
-                "Привлича публика извън нишата",
-                "Звукът няма подходящ лиценз; тогава използвам стандартен POV с оригинален звук и субтитри",
-              ],
-            },
-          ],
-        },
-        {
-          t: "callout",
-          label: "Пример за тренд · POV „Очакване срещу реалност“",
-          text: "Очакване: „Ще отговоря след работа.“ Реалност: „Вече запазих другаде.“ Заснемам реакцията си с телефон, а на финала показвам готов отговор с два конкретни часа.",
-        },
-        {
-          t: "cards",
-          items: [
-            {
-              meta: "Допълнителен инструмент",
-              title: "Коментари и TikTok Analytics",
-              body: "Превръщам повтарящите се въпроси в отговори с видео. Следя кои рубрики водят до посещения на профила и кои носят качествени запитвания.",
-            },
-            {
-              meta: "Допълнителен инструмент",
-              title: "Партньорства с микро създатели",
-              body: "Със собственик на местен салон или студио, чиято аудитория включва други собственици. Показваме реален процес на записване с разрешение, като заличаваме клиентските данни.",
-            },
-            {
-              meta: "Допълнителен инструмент",
-              title: "TikTok Ads Manager и измерване",
-              body: "Тествам демонстрацията като реклама, която води към форма за миниодит с UTM параметри. В таблица отбелязвам кои заявки са от собственици с конкретен проблем.",
-            },
-          ],
-        },
-        {
-          t: "table",
-          head: ["Пример", "Какво взимам"],
-          rows: [
-            [
-              "Xplora BG · анализ на TikTok",
-              "Подхода към търсенето: започвам с въпрос, който собственик на салон би потърсил, и показвам как да провери профила си.",
-            ],
-            [
-              "Romanov Media · органични TikTok серии",
-              "Повтарящите се персонажи: в моята серия играя собственик на салон, който във всеки епизод решава един проблем със записванията.",
-            ],
-            [
-              "Reservation.Studio · онлайн резервации",
-              "Демонстрацията от гледната точка на клиента: на телефон показвам къде вижда свободните часове и колко стъпки му трябват.",
-            ],
-            [
-              "Fashion Point · маркетинг за салони",
-              "Напомнянията: кратко видео с готов текст за потвърждение и един ясен начин клиентът да потвърди часа.",
-            ],
-            [
-              "Alex Hormozi · формат на офертата",
-              "Конкретната формулировка на ползата: видеото завършва с едно ясно обещание за миниодита (ще посоча коя стъпка да провериш първо).",
-            ],
-          ],
-        },
-      ],
-    },
-    {
-      label: "Настройки на профила",
-      title: "Био, което казва за кого, какво и следващата стъпка",
-      blocks: [
         {
           t: "quote",
           text: "Салони, барбершопове, студиа. Гледания → записани часове. Пиши ОДИТ на лично.",
         },
         {
           t: "p",
-          text: "За кого е, каква е промяната и едно действие, на един ред.",
+          text: "Защо работи: за кого в 3 думи, резултатът като гледания → записвания и едно действие с една ключова дума за лично съобщение.",
         },
         {
           t: "cards",
           items: [
             {
-              meta: "Закачено 1 · Авторитет",
-              title: "Миниодит",
-              body: "Миниодит на пътя от видео до резервация. Показвам коя стъпка проверявам първо.",
+              meta: "Закачено 1",
+              title: "Авторитет",
+              body: "Миниодит на пътя от видеото до записването: коя стъпка проверявам първо.",
             },
             {
-              meta: "Закачено 2 · Стойност",
-              title: "Анимиран чеклист",
-              body: "Три проверки, които собственикът може да приложи още днес.",
+              meta: "Закачено 2",
+              title: "Стойност",
+              body: "Анимиран чеклист с три проверки, които собственикът може да приложи още днес.",
             },
             {
-              meta: "Закачено 3 · Доверие",
-              title: "Запис на екран „преди и след“",
-              body: "Как промяната на един бутон улеснява записването.",
+              meta: "Закачено 3",
+              title: "Доверие",
+              body: "Запис на екран преди / след: промяната на един бутон улеснява записването.",
             },
           ],
         },
       ],
     },
     {
-      label: "Кукички и CTA",
-      title: "10 кукички, 10 призива с по едно действие",
+      label: "06 · Система от кукички",
+      title: "6 кукички · 6 механики",
       blocks: [
         {
           t: "table",
           head: ["#", "Механика · Формат", "Кукичка"],
           rows: [
             ["01", "Въпрос · Анимиран чеклист", "„Имаш гледания. Къде са запитванията?“"],
-            ["02", "Въпрос · Демонстрация на екран", "„Може ли клиент да запази час с един клик?“"],
-            ["03", "Неочакван обрат · POV", "„Клипът избухна. Утре пак имаш празен час.“"],
+            ["02", "Обрат · POV", "„Клипът стана вирусен. Утре пак имаш празен час.“"],
             [
-              "04",
-              "Негатив · Разбивка на профил",
-              "„Тази фраза в биото оставя клиента да гадае какво предлагаш.“",
-            ],
-            [
-              "05",
-              "Негатив · Запис на екрана",
+              "03",
+              "Негатив · Запис на екран",
               "„Ето къде губиш клиента, който вече е натиснал „Запази час“.“",
             ],
             [
-              "06",
-              "Преди/след · Разделен екран",
-              "„Вляво: три стъпки до записване. Вдясно: свободните часове веднага.“",
-            ],
-            [
-              "07",
-              "Преди/след · Сравнение на оферти",
+              "04",
+              "Преди / след · Сравнение на оферти",
               "„Кое ще запазиш: „Имаме часове“ или „Утре в 15:30“?“",
             ],
             [
-              "08",
-              "Предизвикателство · Тест на телефон",
-              "„Дай телефона на приятел. Ще намери ли свободен час за 10 секунди?“",
+              "05",
+              "Предизвикателство · Тест с телефон",
+              "„Дай телефона си на приятел. Ще намери ли свободен час за 10 секунди?“",
             ],
             [
-              "09",
+              "06",
               "Визуална изненада · Анимация",
               "„Графиката с гледанията расте. Календарът остава празен.“",
             ],
-            [
-              "10",
-              "Въпрос · Говорещ пред камера",
-              "„Имаш салон? Какво вижда човекът веднага след като отвори профила ти?“",
-            ],
           ],
         },
+        { t: "p", text: "Топ 6 от 10-те кукички, написани за проекта." },
+      ],
+    },
+    {
+      label: "07 · Система от призиви (CTA)",
+      title: "6 призива · по едно действие",
+      blocks: [
         {
           t: "table",
           head: ["#", "Действие", "CTA"],
@@ -817,134 +887,165 @@ export const tiktokMarketingBg: CaseStudy = {
             ["02", "Запитване", "„Пиши ОДИТ на лично за миниодит на записванията.“"],
             ["03", "Споделяне", "„Изпрати го на колега с празни часове.“"],
             ["04", "Коментар", "„Коментирай коя стъпка ти губи най-много клиенти.“"],
-            ["05", "Следване", "„Последвай профила за още проверки за салони.“"],
-            ["06", "Посещение на профила", "„Виж закаченото видео с примера за записване.“"],
-            ["07", "Форма", "„Заяви миниодит през формата.“"],
-            ["08", "Отговор", "„Напиши с колко клика се стига до свободен час при теб.“"],
-            ["09", "Участие в серия", "„Остави въпрос за следващия миниодит.“"],
-            ["10", "Действие на сайта", "„Отвори страницата за миниодита през линка в профила.“"],
+            ["05", "Форма", "„Заяви миниодит през формата.“"],
+            ["06", "Уебсайт", "„Отвори страницата за миниодита през линка в профила.“"],
           ],
         },
         {
-          t: "callout",
-          label: "Правило",
-          text: "Един призив, едно действие. Без „харесай, сподели и последвай“: всяко видео иска точно едно нещо.",
+          t: "p",
+          text: "Топ 6 от 10-те призива, написани за проекта. Всеки иска точно едно действие.",
         },
       ],
     },
     {
-      label: "Примерни видеа",
-      title: "Три формата, една стратегия",
+      label: "08 · 3 готови видеа · Изградено",
+      title: "Една тема, три формата",
       blocks: [
         {
           t: "media",
           items: [
-            { kind: "drive", id: videos[0], title: "01 · Анимиран чеклист" },
-            { kind: "drive", id: videos[1], title: "02 · Запис на екран + глас" },
-            { kind: "drive", id: videos[2], title: "03 · Говорещ пред камера (40 сек.)" },
+            {
+              kind: "drive",
+              id: videos[0],
+              title: "Видео 01 · Анимиран чеклист",
+              caption: "9:16 · 19 сек · Рубрика 01",
+            },
+            {
+              kind: "drive",
+              id: videos[1],
+              title: "Видео 02 · Запис на екран + глас",
+              caption: "9:16 · 19 сек · демо сайт „Салон Линия“",
+            },
+            {
+              kind: "drive",
+              id: videos[2],
+              title: "Видео 03 · Говорещ пред камера",
+              caption: "1:1 в рамка 9:16 · 40 сек · „Маркетингът накратко“",
+            },
           ],
         },
         {
           t: "table",
-          head: ["Видео", "Начало", "Развитие", "Финал"],
+          head: ["Видео", "Кукичка", "Развитие", "Финал"],
           rows: [
             [
-              "01 · Анимиран чеклист: къде се губят запитванията",
+              "01 · Анимиран чеклист",
               "„Имаш гледания. Къде са запитванията?“",
-              "В три анимирани карти проверявам профила, биото и пътя до записване.",
+              "Три анимирани карти: профил, био, път до записване.",
               "„Запази тези 3 проверки.“",
             ],
             [
-              "02 · Запис на екран + глас: бутонът за записване",
+              "02 · Запис на екран + глас",
               "„Може ли клиент да запази час с един клик?“",
-              "Реална навигация в демо сайт. „Преди“: бутонът води до контакти. „След“: отваря свободните часове.",
+              "Преди: бутонът отваря контакти. След: отваря свободните часове.",
               "„Пиши ОДИТ на лично.“",
             ],
             [
-              "03 · Говорещ пред камера: маркетингът отвъд рекламата",
+              "03 · Говорещ пред камера",
               "„Ако мислиш, че маркетингът е само пускане на реклами…“",
-              "Аудитория и проблем → продукт, оферта и послание → канал (Instagram, TikTok или YouTube). Правилната оферта, по правилния начин, към правилния човек.",
-              "„Пиши ОДИТ на лично, за да проверим офертата и пътя на клиента ти.“",
+              "Аудитория и проблем → оферта и послание → канал.",
+              "„Пиши ОДИТ и ще проверим офертата и пътя на клиента ти.“",
             ],
           ],
+        },
+        {
+          t: "p",
+          text: "Видеата са на български, за българския пазар.",
         },
       ],
     },
     {
-      label: "Рекламна стратегия",
-      title: "TikTok Ads Lead Gen: 7-дневен тест",
+      label: "09 · Стратегия за тест с TikTok Ads",
+      title: "Платен тест: Видео 02 → форма за заявка",
       blocks: [
+        {
+          t: "media",
+          items: [
+            {
+              kind: "image",
+              src: adBefore,
+              phone: true,
+              alt: "Демо сайт Salon Liniya: бутонът „Запази час“ отваря страница с контакти",
+              caption: "Преди: бутонът отваря контакти. Клиентът трябва да пише.",
+            },
+            {
+              kind: "image",
+              src: adAfter,
+              phone: true,
+              alt: "Демо сайт Salon Liniya: същият бутон отваря свободните часове",
+              caption: "След: същият бутон вече показва свободните часове.",
+            },
+          ],
+        },
         {
           t: "keyValue",
           rows: [
             {
-              k: "Видео и цел",
-              v: "Видео 02: бутонът „Запази час“, който отваря свободните часове. В рекламната версия финалът води към форма за миниодит.",
+              k: "Защо Видео 02",
+              v: "Показва услугата в действие: бутонът „Запази час“ отваря свободните часове. В рекламната версия финалът води към формата за миниодит.",
             },
             {
-              k: "Платформа и настройка",
-              v: "TikTok Ads Manager с цел Lead Generation, една рекламна група и една версия на видеото. Формата събира вид бизнес, линк и конкретен проблем.",
+              k: "Платформа",
+              v: "TikTok Ads Manager · цел Lead Generation · 1 рекламна група · 1 версия на видеото",
             },
             {
               k: "Таргетиране",
-              v: "Широко в България, без филтри по интереси. Целта е 22–50 г., затова включвам групите 18–24, 25–34, 35–44 и 45–54 г. Кукичката „Имаш салон? Виж къде губиш записвания“ и кадърът с график помагат на собствениците да разпознаят своя проблем.",
+              v: "Широко, България, 18–54 г. (ядро 22–50), без филтри по интереси",
             },
-            { k: "Бюджет и срок", v: "€35 на ден за рекламната група × 7 дни = €245" },
+            { k: "Форма", v: "Вид бизнес · линк · конкретен проблем" },
           ],
         },
         {
           t: "stats",
           items: [
-            { value: "≥ 1%", label: "Целеви CTR към формата" },
-            { value: "≥ 8%", label: "Целеви дял завършени заявки от отворилите формата" },
-            {
-              value: "≤ €49",
-              label:
-                "Целева цена на квалифицирана заявка (собственик на местен бизнес с конкретен проблем по записването)",
-            },
+            { value: "€245", label: "€35 на ден × 7 дни" },
+            { value: "≥ 1%", label: "CTR към формата" },
+            { value: "≥ 8%", label: "Попълнени форми от отворените" },
+            { value: "≤ €49", label: "Цена на квалифицирана заявка (CPL)" },
           ],
         },
         {
+          t: "p",
+          text: "Квалифицирана заявка = собственик на местен бизнес с конкретен проблем със записванията.",
+        },
+        {
           t: "table",
-          head: ["Ако…", "Тогава…"],
+          head: ["Решение след теста", "Следваща стъпка"],
           rows: [
-            ["CTR е нисък", "Сменям началото"],
-            ["Конверсията на формата е ниска", "Преглеждам формата"],
-            [
-              "Цената на квалифицирана заявка е над €49",
-              "Проверявам офертата и качеството на заявките",
-            ],
+            ["CTR < 1%", "Сменям кукичката."],
+            ["Форма < 8%", "Преглеждам формата."],
+            ["CPL > €49", "Проверявам офертата и качеството на заявките."],
           ],
         },
         {
           t: "callout",
-          label: "Статус",
-          text: "Прагове за успех, определени преди старта. Кампанията не е пускана и не се отчитат резултати.",
+          label: "Примерен план за тест",
+          text: "Бюджетът и праговете са определени преди старта. Кампанията не е пускана и не се отчитат резултати.",
         },
       ],
     },
     {
-      label: "Бриф за инфлуенсъри и UGC",
+      label: "10 · UGC бриф за създатели",
       title: "Бриф, по който създателят може да снима",
       blocks: [
         {
           t: "callout",
-          label: "Услуга и послание",
-          text: "PN Digital Services предлага миниодит за салони, барбершопове и студиа: проследяваме пътя до записването и посочваме една промяна за тест. Едното нещо, което зрителят трябва да направи: да заяви миниодит.",
+          label: "Услуга и основно послание",
+          text: "Миниодит за салони, барбершопове и студиа: проследяваме пътя до записването и посочваме една промяна за тест. Едното действие: да заяви миниодит.",
         },
         {
           t: "twoCol",
           cols: [
             {
-              title: "3 варианта за кукичка",
+              title: "3 кукички",
               items: [
-                "„Колко клика трябват, за да запазя час в салона ти?“",
-                "„Клиентът ти иска час. Кой бутон трябва да натисне?“",
-                "„Клипът има гледания, но графикът е празен? Провери това.“",
+                "„С колко клика се запазва час в салона ти?“",
+                "„Клиентът ти иска час. Кой бутон натиска?“",
+                "„Гледания, но празен календар? Провери това.“",
               ],
             },
             {
-              title: "3 CTA варианта · по един във всяка версия",
+              title: "3 CTA · по един във всяка версия",
               items: [
                 "„Заяви миниодит.“",
                 "„Пиши ОДИТ на лично.“",
@@ -957,15 +1058,15 @@ export const tiktokMarketingBg: CaseStudy = {
           t: "twoCol",
           cols: [
             {
-              title: "Да се прави",
+              title: "Да",
               items: [
                 "Вертикално 9:16, дневна светлина, чист звук",
-                "Разговорен български и субтитри",
+                "Разговорен български + субтитри",
                 "Реалистичен пример на телефон",
               ],
             },
             {
-              title: "Да не се прави",
+              title: "Не",
               items: ["Обещания за резултати", "Чужди данни", "Музика без лиценз"],
             },
           ],
@@ -975,15 +1076,78 @@ export const tiktokMarketingBg: CaseStudy = {
           rows: [
             {
               k: "Крайни материали",
-              v: "3 MP4 версии по 18–25 сек., по една на кукичка. Две корици, чист вариант без субтитри, отделен SRT и оригинални кадри. За рекламната версия: CTA към формата.",
+              v: "3 MP4 по 18–25 сек., по едно на кукичка · чиста версия без субтитри + SRT файл · 2 корици · сурови кадри · рекламната версия е с CTA към формата",
             },
             {
               k: "Срок",
-              v: "Първа версия до 5 работни дни от одобрението на брифа. Финални файлове до 2 работни дни след обратната връзка.",
+              v: "Първа версия до 5 работни дни след одобрение на брифа. Финални файлове до 2 работни дни след обратната връзка.",
             },
             {
               k: "Права за ползване",
-              v: "Писмено договорени 30 дни платено ползване в TikTok за България. При Spark Ads създателят предоставя 30-дневен код за одобрената публикация.",
+              v: "30 дни платено ползване в TikTok за България, договорено писмено. За Spark Ads: 30-дневен код за оторизация.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "11 · Обхват",
+      title: "Изградени материали и стратегически параметри",
+      blocks: [
+        {
+          t: "twoCol",
+          cols: [
+            {
+              title: "✓ Изградено",
+              items: [
+                "TikTok профил @presiyanmarketing: снимка, био, план за закачени видеа",
+                "3 заснети и монтирани видеа в 3 формата",
+                "Демо сайт за записване „Салон Линия“, използван във Видео 02",
+                "10 кукички и 10 призива",
+                "Рубрики, OTM, график за публикуване и филтър за трендове",
+                "UGC бриф за създатели",
+              ],
+            },
+            {
+              title: "~ Примерни параметри",
+              items: [
+                "Органична цел за 30 дни: 5 квалифицирани запитвания",
+                "Бюджет за тест: €35 на ден × 7 дни = €245",
+                "Прагове: CTR ≥ 1%, форма ≥ 8%, CPL ≤ €49",
+                "Микс и график за първите 4 седмици",
+              ],
+            },
+          ],
+        },
+        {
+          t: "flow",
+          items: [
+            { title: "1", body: "Публикуване на плана от 8 видеа с ритъм 2× седмично" },
+            { title: "2", body: "Проследяване на запазвания, споделяния и запитвания по рубрики" },
+            { title: "3", body: "7-дневен Lead Gen тест с Видео 02" },
+            { title: "4", body: "Бриф към микро създател и тест на Spark Ads" },
+          ],
+        },
+      ],
+    },
+    {
+      label: "12 · Обобщение",
+      title: "Какво показва проектът",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Бизнес логика пред суетни метрики",
+              body: "Всеки формат е свързан с едно действие: запазвания за обучението, споделяния за POV, запитвания за демонстрациите. Успехът е записан час, а не гледания.",
+            },
+            {
+              title: "Една свързана система",
+              body: "Органичното съдържание, профилът, платеният тест и UGC брифът водят към една и съща оферта: миниодита.",
+            },
+            {
+              title: "Реално изпълнение",
+              body: "Реален профил, три готови видеа и демо сайт за записване, а не само стратегически документ.",
             },
           ],
         },
@@ -993,9 +1157,8 @@ export const tiktokMarketingBg: CaseStudy = {
   takeaways: [
     "Първо нишата: „салони, барбершопове, студиа“ прави всяка кукичка и всеки призив конкретни.",
     "OTM е една идея, преработена за три формата, а не едно видео, публикувано три пъти.",
-    "Реалистичният ритъм (два пъти седмично, снимане на серии) е по-добър от ежедневен план, който се разпада.",
     "Платеният тест има нужда от прагове преди старта и от решение за всяка слаба точка.",
   ],
   closing:
-    "TikTok работи за бизнес с услуги, когато всяко видео сочи към един проблем, една поправка и една следваща стъпка.",
+    "Свържете се с мен, ако търсите човек, който свързва short-form видеото с реални записвания.",
 };

@@ -41,6 +41,7 @@ function ProjectDetail() {
         eyebrow={bg ? "Видео монтаж" : "Video Editing"}
         title={project[lang].title}
         backLabel={bg ? "Всички проекти" : "All Projects"}
+        pdf={project.pdf}
       />
     );
   }

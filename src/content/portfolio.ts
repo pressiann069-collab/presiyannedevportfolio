@@ -8,6 +8,7 @@ export const portfolioCategories = [
 export type PortfolioCategory = (typeof portfolioCategories)[number];
 import type { VideoCase } from "./videoCase";
 import { capcutVideoCase } from "./videoCase";
+import { file } from "./site";
 
 /** Text shown on the Projects page card. */
 export type CardCopy = {
@@ -45,20 +46,21 @@ export const portfolioProjects: PortfolioProject[] = [
     date: "2026-10",
     category: "Video Editing",
     speculative: false,
+    pdf: file("projects/capcut-short-form-video-showcase.pdf"),
     metaDescription:
-      "Short-form video case study: a hand-edited CapCut skit with background removal, a template vlog and a cinematic AI text-to-video prompt.",
+      "CapCut showcase: editing fundamentals with Custom Removal, a template-based weekend vlog with voice-over, and a structured AI text-to-video prompt.",
     en: {
-      title: "Short-Form Video Editing & AI Video Direction",
+      title: "Short-Form Video Production & AI Prompting",
       summary:
-        "Three vertical videos, three ways of producing them: a hand-edited comedy skit with background replacement, a template-built day-in-the-life vlog and a production-ready text-to-video prompt.",
-      type: "CapCut course project · SoftUni Digital · October 2026",
+        "A hands-on CapCut project: core editing with Custom Removal, template-based storytelling from phone footage and a 5-layer Text-to-Video prompt architecture.",
+      type: "CapCut Showcase · SoftUni Digital · October 2026",
       cta: "View Case Study",
     },
     bg: {
-      title: "Short-form видео монтаж и AI видео режисура",
+      title: "Short-form видео продукция и AI промптинг",
       summary:
-        "Три вертикални видеа, три начина на продукция: ръчно монтиран комедиен скеч със смяна на фона, влог „ден от живота ми“ по темплейт и готов за генериране text-to-video промпт.",
-      type: "Курсов проект CapCut · SoftUni Digital · Октомври 2026",
+        "Практически CapCut проект: основи на монтажа с Custom Removal, разказване с темплейт от кадри от телефона и Text-to-Video промпт, изграден в 5 слоя.",
+      type: "CapCut шоукейс · SoftUni Digital · Октомври 2026",
       cta: "Виж кейс стъдито",
     },
     video: capcutVideoCase,

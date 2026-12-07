@@ -14,7 +14,7 @@ export type Block =
 
 /** Image paths are relative to public/files/; Drive videos are embedded by file id. */
 export type MediaItem =
-  | { kind: "image"; src: string; alt: string; caption?: string; wide?: boolean }
+  | { kind: "image"; src: string; alt: string; caption?: string; wide?: boolean; phone?: boolean }
   | { kind: "drive"; id: string; title: string; caption?: string };
 
 export type Section = {

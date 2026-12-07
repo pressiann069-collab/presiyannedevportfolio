@@ -4,12 +4,16 @@ import type { Block, MediaItem } from "@/content/types";
 function Media({ item }: { item: MediaItem }) {
   if (item.kind === "image") {
     return (
-      <figure className={item.wide ? "sm:col-span-2" : undefined}>
+      <figure
+        className={
+          item.wide ? "sm:col-span-2" : item.phone ? "mx-auto w-full max-w-[300px]" : undefined
+        }
+      >
         <img
           src={file(item.src)}
           alt={item.alt}
           loading="lazy"
-          className="w-full rounded-lg border border-border bg-surface"
+          className={`w-full border border-border bg-surface ${item.phone ? "rounded-xl" : "rounded-lg"}`}
         />
         {item.caption ? (
           <figcaption className="mt-2 text-xs text-muted-foreground">{item.caption}</figcaption>
@@ -93,7 +97,16 @@ export function BlockRenderer({ blocks }: { blocks: Block[] }) {
             );
           case "stats":
             return (
-              <div key={i} className="grid gap-4 sm:grid-cols-3">
+              <div
+                key={i}
+                className={`grid gap-4 ${
+                  b.items.length === 4
+                    ? "sm:grid-cols-2 lg:grid-cols-4"
+                    : b.items.length === 3
+                      ? "sm:grid-cols-3"
+                      : "sm:grid-cols-2"
+                }`}
+              >
                 {b.items.map((s, j) => (
                   <div key={j} className="rounded-lg border border-border bg-surface p-5">
                     <p className="font-display text-3xl font-semibold text-foreground">{s.value}</p>
