@@ -69,7 +69,7 @@ function Projects() {
     {
       id: "data" as const,
       category: "Data Analytics",
-      title: isBg ? "Анализ на данни — Excel, части 1 и 2" : "Data Analysis — Excel, Parts 1 & 2",
+      title: isBg ? "Анализ на данни" : "Data Analysis",
     },
   ];
 

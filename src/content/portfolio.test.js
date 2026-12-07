@@ -36,6 +36,7 @@ describe("Portfolio integrity", () => {
       "Video Editing",
     ]);
     expect(filterPortfolio("Data Analytics").map((p) => p.slug)).toEqual([
+      "sol-bor-ai-data-analysis",
       "excel-data-analysis-part-1",
       "excel-data-analysis-part-2",
     ]);

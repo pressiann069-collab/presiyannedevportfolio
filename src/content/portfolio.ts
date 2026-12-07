@@ -9,6 +9,8 @@ export type PortfolioCategory = (typeof portfolioCategories)[number];
 import type { VideoCase } from "./videoCase";
 import { capcutVideoCase } from "./videoCase";
 import { file } from "./site";
+import type { StudyPage } from "./studies/solBor";
+import { solBorStudy } from "./studies/solBor";
 
 /** Text shown on the Projects page card. */
 export type CardCopy = {
@@ -37,8 +39,19 @@ type BaseProject = {
   dataset?: { rows: number; salaryEntries?: number; missingSalaries?: number; cohort?: number };
 };
 export type PortfolioProject =
-  | (BaseProject & { en: ProjectCopy; bg: ProjectCopy; video?: undefined })
-  | (BaseProject & { en: CardCopy; bg: CardCopy; video: { en: VideoCase; bg: VideoCase } });
+  | (BaseProject & { en: ProjectCopy; bg: ProjectCopy; video?: undefined; study?: undefined })
+  | (BaseProject & {
+      en: CardCopy;
+      bg: CardCopy;
+      video: { en: VideoCase; bg: VideoCase };
+      study?: undefined;
+    })
+  | (BaseProject & {
+      en: CardCopy;
+      bg: CardCopy;
+      video?: undefined;
+      study: { en: StudyPage; bg: StudyPage };
+    });
 
 export const portfolioProjects: PortfolioProject[] = [
   {
@@ -167,6 +180,30 @@ export const portfolioProjects: PortfolioProject[] = [
         "Курсово портфолио от 5 страници. Само за пълнолетни лица на законна възраст за консумация; без таргетиране на непълнолетни или насърчаване на прекомерна консумация. Преди акцентирано представяне на бранд концепцията е необходим преглед на правилата за реклама на алкохол.",
       cta: "Виж PDF на концепцията",
     },
+  },
+  {
+    slug: "sol-bor-ai-data-analysis",
+    date: "2026-10",
+    category: "Data Analytics",
+    speculative: true,
+    pdf: file("projects/sol-bor-data-analysis-case-study.pdf"),
+    metaDescription:
+      "AI-assisted data analysis case: 11,871 messy booking rows for a fictional two-hotel group turned into hotel KPIs, a profit bridge, a Welch t-test, a 2027 staffing forecast and three owner decisions.",
+    en: {
+      title: "Sol & Bor — More Guests, Less Money: AI-Assisted Data Analysis",
+      summary:
+        "From 11,871 messy booking rows to three owner decisions for a two-hotel group: cleaning, hotel KPIs, a profit bridge, a Welch t-test on reviews, a 2027 staffing forecast and a NotebookLM policy assistant. AI ran the Python; I checked the numbers by hand.",
+      type: "AI for Data Analysis course project · SoftUni AI · October 2026 · Fictional hotel group, synthetic data.",
+      cta: "View Case Study",
+    },
+    bg: {
+      title: "Sol & Bor — повече гости, по-малко пари: анализ на данни с AI",
+      summary:
+        "От 11 871 разхвърляни реда с резервации до три решения за собственика на два хотела: почистване, хотелски KPI, мост на печалбата, Welch t-тест на отзивите, прогноза за персонала за 2027 и асистент по правилата в NotebookLM. AI пусна Python кода; аз проверих числата на ръка.",
+      type: "Курсов проект AI for Data Analysis · SoftUni AI · Октомври 2026 · Измислена хотелска група, синтетични данни.",
+      cta: "Виж кейс стъдито",
+    },
+    study: solBorStudy,
   },
   {
     slug: "excel-data-analysis-part-1",

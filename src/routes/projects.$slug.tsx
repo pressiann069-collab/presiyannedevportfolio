@@ -3,6 +3,7 @@ import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, PageHeader, Section } from "@/components/primitives";
 import { portfolioProjects } from "@/content/portfolio";
 import { VideoCaseStudy } from "@/components/VideoCaseStudy";
+import { StudyProject } from "@/components/StudyProject";
 
 export const Route = createFileRoute("/projects/$slug")({
   loader: ({ params }) => {
@@ -39,6 +40,16 @@ function ProjectDetail() {
       <VideoCaseStudy
         c={project.video[lang]}
         eyebrow={bg ? "Видео монтаж" : "Video Editing"}
+        title={project[lang].title}
+        backLabel={bg ? "Всички проекти" : "All Projects"}
+        pdf={project.pdf}
+      />
+    );
+  }
+  if (project.study) {
+    return (
+      <StudyProject
+        c={project.study[lang]}
         title={project[lang].title}
         backLabel={bg ? "Всички проекти" : "All Projects"}
         pdf={project.pdf}
