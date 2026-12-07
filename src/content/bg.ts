@@ -1281,7 +1281,7 @@ export const bg: Dict = {
     ],
     certsTitle: "Сертификати",
     certsNote:
-      "Група курсове Marketing Fundamentals в SoftUni Digital (Content Marketing, SEO, Email Marketing, Google Ads, Facebook Marketing, Google Analytics), плюс курсове по AI и съдържание — 2025–2026.",
+      "Групи курсове в SoftUni Digital: Marketing Fundamentals (Content Marketing, SEO, Email Marketing, Google Ads, Facebook Marketing, Google Analytics) и Content Creation & Management (Copywriting Secrets, Content Management), плюс курсове по AI и съдържание — 2025–2026.",
     languagesTitle: "Езици",
     languages: [
       { name: "Български", level: "Роден" },
@@ -1303,6 +1303,8 @@ export const bg: Dict = {
     verify: "Виж сертификата",
     categories: [
       {
+        // Only the 3 newest certificates. When Content Management drops out, delete it:
+        // it is covered by the Content Creation & Management group below.
         title: "Нови придобити сертификати",
         items: [
           {
@@ -1323,8 +1325,14 @@ export const bg: Dict = {
         ],
       },
       {
-        title: "Папка със сертификати за отделни курсове — не диплома",
+        title: "Папки със сертификати за отделни курсове — не дипломи",
         items: [
+          {
+            name: "Content Creation & Management",
+            meta: "SoftUni Digital · Септ – Окт 2026",
+            note: "Включва: Copywriting Secrets, Content Management",
+            url: certificateLinks.contentFolder,
+          },
           {
             name: "Marketing Fundamentals",
             meta: "SoftUni Digital · Ян – Юли 2026",
@@ -1337,11 +1345,6 @@ export const bg: Dict = {
         title: "Дигитален маркетинг и растеж",
         items: [
           { name: "CapCut", meta: "SoftUni Digital · Септ 2026", url: certificateLinks.capcut },
-          {
-            name: "Copywriting Secrets",
-            meta: "SoftUni Digital · Септ 2026",
-            url: certificateLinks.copywriting,
-          },
           {
             name: "Workshop: AI Content Creator",
             meta: "SoftUni Digital · Септ 2026",

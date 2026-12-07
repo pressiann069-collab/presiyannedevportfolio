@@ -43,12 +43,12 @@ export const certificateLinks = {
   businessBasics: "https://financeacademy.bg/Certificates/Details/18123/ef9fb3f6",
   investingBasics: "https://financeacademy.bg/Certificates/Details/16535/22704176",
   capcut: "https://digital.softuni.bg/Certificates/Details/80536/ad4595e9",
-  copywriting: "https://digital.softuni.bg/Certificates/Details/80497/3d6c09d6",
   contentCreator: "https://digital.softuni.bg/Certificates/Details/80076/97a5cb16",
   aiApps: "https://ai.softuni.bg/Certificates/Details/17335/f894af30",
   aiPrivacy: "https://ai.softuni.bg/Certificates/Details/17284/f29ba5c8",
   aiMedia: "https://ai.softuni.bg/Certificates/Details/17639/7b52af40",
   aiEducation: "https://ai.softuni.bg/Certificates/Details/18386/290b45f4",
+  contentFolder: "https://drive.google.com/drive/folders/1eCcBn10TUmXDfTglH1KaTuibZkBWFnQU",
   marketingFolder:
     "https://drive.google.com/drive/folders/1ZFFGmZWDnK1baMjzBfPVH0s8MTSMD1WA?usp=sharing",
   aiAutomation: "https://ai.softuni.bg/Certificates/Details/16960/35caaef1",

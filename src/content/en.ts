@@ -1266,7 +1266,7 @@ export const en: Dict = {
     ],
     certsTitle: "Certifications",
     certsNote:
-      "Marketing Fundamentals course group at SoftUni Digital (Content Marketing, SEO, Email Marketing, Google Ads, Facebook Marketing, Google Analytics), plus AI and content courses — 2025–2026.",
+      "SoftUni Digital course groups: Marketing Fundamentals (Content Marketing, SEO, Email Marketing, Google Ads, Facebook Marketing, Google Analytics) and Content Creation & Management (Copywriting Secrets, Content Management), plus AI and content courses — 2025–2026.",
     languagesTitle: "Languages",
     languages: [
       { name: "Bulgarian", level: "Native" },
@@ -1288,6 +1288,8 @@ export const en: Dict = {
     verify: "View Credential",
     categories: [
       {
+        // Only the 3 newest certificates. When Content Management drops out, delete it:
+        // it is covered by the Content Creation & Management group below.
         title: "New Earned Certificates",
         items: [
           {
@@ -1308,8 +1310,14 @@ export const en: Dict = {
         ],
       },
       {
-        title: "Course Certificate Group — Not a Diploma",
+        title: "Course Certificate Groups — Not Diplomas",
         items: [
+          {
+            name: "Content Creation & Management",
+            meta: "SoftUni Digital · Sep – Oct 2026",
+            note: "Includes: Copywriting Secrets, Content Management",
+            url: certificateLinks.contentFolder,
+          },
           {
             name: "Marketing Fundamentals",
             meta: "SoftUni Digital · Jan – Jul 2026",
@@ -1322,11 +1330,6 @@ export const en: Dict = {
         title: "Digital Marketing & Growth",
         items: [
           { name: "CapCut", meta: "SoftUni Digital · Sep 2026", url: certificateLinks.capcut },
-          {
-            name: "Copywriting Secrets",
-            meta: "SoftUni Digital · Sep 2026",
-            url: certificateLinks.copywriting,
-          },
           {
             name: "Workshop: AI Content Creator",
             meta: "SoftUni Digital · Sep 2026",
