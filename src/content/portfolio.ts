@@ -6,29 +6,60 @@ export const portfolioCategories = [
   "Video Editing",
 ] as const;
 export type PortfolioCategory = (typeof portfolioCategories)[number];
-export type ProjectCopy = {
+import type { VideoCase } from "./videoCase";
+import { capcutVideoCase } from "./videoCase";
+
+/** Text shown on the Projects page card. */
+export type CardCopy = {
   title: string;
   summary: string;
   type: string;
+  cta: string;
+};
+export type ProjectCopy = CardCopy & {
   challenge: string;
   strategy: string;
   contribution: string;
   deliverables: string[];
   evaluation: string;
   evidence: string;
-  cta: string;
 };
-export type PortfolioProject = {
+type BaseProject = {
   slug: string;
   category: PortfolioCategory;
-  pdf: string;
+  pdf?: string;
   speculative: boolean;
-  en: ProjectCopy;
-  bg: ProjectCopy;
+  /** Overrides the card summary as the page's meta description. */
+  metaDescription?: string;
   dataset?: { rows: number; salaryEntries?: number; missingSalaries?: number; cohort?: number };
 };
+export type PortfolioProject =
+  | (BaseProject & { en: ProjectCopy; bg: ProjectCopy; video?: undefined })
+  | (BaseProject & { en: CardCopy; bg: CardCopy; video: { en: VideoCase; bg: VideoCase } });
 
 export const portfolioProjects: PortfolioProject[] = [
+  {
+    slug: "capcut-short-form-video",
+    category: "Video Editing",
+    speculative: false,
+    metaDescription:
+      "Short-form video case study: a hand-edited CapCut skit with background removal, a template vlog and a cinematic AI text-to-video prompt.",
+    en: {
+      title: "Short-Form Video Editing & AI Video Direction",
+      summary:
+        "Three vertical videos, three ways of producing them: a hand-edited comedy skit with background replacement, a template-built day-in-the-life vlog and a production-ready text-to-video prompt.",
+      type: "CapCut course project · SoftUni Digital · October 2026",
+      cta: "View Case Study",
+    },
+    bg: {
+      title: "Short-form видео монтаж и AI видео режисура",
+      summary:
+        "Три вертикални видеа, три начина на продукция: ръчно монтиран комедиен скеч със смяна на фона, влог „ден от живота ми“ по темплейт и готов за генериране text-to-video промпт.",
+      type: "Курсов проект CapCut · SoftUni Digital · Октомври 2026",
+      cta: "Виж кейс стъдито",
+    },
+    video: capcutVideoCase,
+  },
   {
     slug: "sofia-film-fest",
     category: "Copywriting",

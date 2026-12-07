@@ -23,7 +23,7 @@ export const Route = createFileRoute("/projects/")({
 });
 
 // One page for all work: case studies, campaigns and analyses.
-const filters = ["all", "case-studies", "copywriting", "data"] as const;
+const filters = ["all", "case-studies", "video", "copywriting", "data"] as const;
 type Filter = (typeof filters)[number];
 
 function Projects() {
@@ -36,17 +36,24 @@ function Projects() {
     ? {
         all: "Всички",
         "case-studies": "Кейс стъдита",
+        video: "Видео",
         copywriting: "Копирайтинг",
         data: "Анализ на данни",
       }
     : {
         all: "All",
         "case-studies": "Case Studies",
+        video: "Video",
         copywriting: "Copywriting",
         data: "Data Analysis",
       };
 
   const groups = [
+    {
+      id: "video" as const,
+      category: "Video Editing",
+      title: isBg ? "Видео монтаж и AI видео" : "Video Editing & AI Video",
+    },
     {
       id: "copywriting" as const,
       category: "Copywriting",
@@ -134,14 +141,22 @@ function Projects() {
                           {p.type}
                         </p>
                         <div className="mt-auto flex flex-wrap gap-3 pt-6">
-                          <ButtonLink
-                            to="/projects/$slug"
-                            params={{ slug: project.slug }}
-                            variant="ghost"
-                          >
-                            {isBg ? "Виж проекта" : "View Project"} →
-                          </ButtonLink>
-                          <ButtonLink href={project.pdf}>{p.cta}</ButtonLink>
+                          {project.pdf ? (
+                            <>
+                              <ButtonLink
+                                to="/projects/$slug"
+                                params={{ slug: project.slug }}
+                                variant="ghost"
+                              >
+                                {isBg ? "Виж проекта" : "View Project"} →
+                              </ButtonLink>
+                              <ButtonLink href={project.pdf}>{p.cta}</ButtonLink>
+                            </>
+                          ) : (
+                            <ButtonLink to="/projects/$slug" params={{ slug: project.slug }}>
+                              {p.cta} →
+                            </ButtonLink>
+                          )}
                         </div>
                       </article>
                     );

@@ -2,6 +2,7 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, PageHeader, Section } from "@/components/primitives";
 import { portfolioProjects } from "@/content/portfolio";
+import { VideoCaseStudy } from "@/components/VideoCaseStudy";
 
 export const Route = createFileRoute("/projects/$slug")({
   loader: ({ params }) => {
@@ -11,7 +12,8 @@ export const Route = createFileRoute("/projects/$slug")({
   head: ({ params }) => {
     const p = portfolioProjects.find((p) => p.slug === params.slug);
     const title = `${p?.en.title ?? "Project not found"} | Presiyan Nedev`;
-    const description = p?.en.summary ?? "Presiyan Nedev's learning portfolio.";
+    const description =
+      p?.metaDescription ?? p?.en.summary ?? "Presiyan Nedev's learning portfolio.";
     return {
       meta: [
         { title },
@@ -31,8 +33,18 @@ function ProjectDetail() {
   const { lang } = useLang();
   const project = portfolioProjects.find((p) => p.slug === slug);
   if (!project) return null;
-  const p = project[lang];
   const bg = lang === "bg";
+  if (project.video) {
+    return (
+      <VideoCaseStudy
+        c={project.video[lang]}
+        eyebrow={bg ? "Видео монтаж" : "Video Editing"}
+        title={project[lang].title}
+        backLabel={bg ? "Всички проекти" : "All Projects"}
+      />
+    );
+  }
+  const p = project[lang];
   return (
     <>
       <PageHeader
@@ -83,7 +95,7 @@ function ProjectDetail() {
             </h2>
             <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">{p.evidence}</p>
             <div className="mt-6">
-              <ButtonLink href={project.pdf}>{p.cta}</ButtonLink>
+              {project.pdf ? <ButtonLink href={project.pdf}>{p.cta}</ButtonLink> : null}
             </div>
           </section>
         </div>
