@@ -1,7 +1,8 @@
 import type { CaseStudy } from "../types";
 
-// Source: Content Management course project, SoftUni Digital (Oct 2026).
-// Strategy framework for my own brand; every metric below is a plan, not a result.
+// Source: "PN Digital Services — Content Management Case Study" (EN deck, 11 slides),
+// built from the SoftUni Digital Content Management course project (Oct 2026).
+// Strategic framework for my own brand: everything is labelled built vs. hypothesis/plan.
 
 const shared = {
   slug: "content-management-pn-digital",
@@ -18,109 +19,117 @@ export const contentManagementEn: CaseStudy = {
   ...shared,
   date: "Oct 2026",
   scope:
-    "Brand Core Map · 3 pillars × 4 funnel stages = 12 content ideas · 2 finished Instagram assets · Meta Ads A/B test plan",
+    "Brand Core Map · 3 pillars × 4 funnel stages = 12 topics · 2 finished Instagram creatives · KPI framework · 2 planned A/B tests",
   title: "Content Management — PN Digital Services",
   subtitle:
-    "A content program for small local service businesses: positioning, market snapshot, a 12-idea funnel matrix, two finished Instagram assets and a measurement plan.",
-  oneLiner: "Content that walks an owner from a post to a confirmed booking.",
-  tags: ["Content management", "Brand positioning", "Content pillars", "Instagram"],
-  projectType: "Strategic Portfolio Project · SoftUni Digital",
+    "From online interest to predictable inquiries: a content strategy for small service businesses, from brand positioning to finished creatives and a measurement plan.",
+  oneLiner: "From online interest to predictable inquiries.",
+  tags: ["Content Strategy", "Brand Positioning", "Funnel Design", "A/B Testing"],
+  projectType: "Strategic Framework & Concept Case Study · SoftUni Digital",
   projectStatus:
-    "Framework and sample assets built for my own brand. KPIs and A/B tests are a measurement plan; no results are reported.",
-  role: "Content Strategist: positioning, content program, copywriting, asset design",
+    "Built for my own brand as part of a Content Management course: the full strategy, launch-ready creatives and a measurement plan. Performance data comes next, through a clear validation plan.",
+  role: "Solo project: market analysis, positioning, content program, copywriting, creative design and measurement framework",
   tools:
     "Instagram (carousel, static post, Reels), email, LinkedIn, portfolio website, Meta Ads A/B testing",
-  goal: "Help small local service businesses turn online interest into enquiries and bookings, with content that shows where interest is lost and what to fix first.",
+  goal: "Help small service businesses turn online interest into a predictable flow of inquiries, with content that shows where interest drops off and what to fix first.",
   deliverables: [
-    "Positioning & market snapshot",
-    "Brand Core Map (Sage)",
-    "3 × 4 content matrix",
-    "2 Instagram assets",
-    "Measurement & A/B test plan",
+    "Brand Core Map",
+    "3×4 content matrix",
+    "2 finished creatives + copy",
+    "KPI framework",
+    "2 A/B tests (planned)",
   ],
   sections: [
     {
-      label: "The Brief",
-      title: "Interest that never becomes a booking",
+      label: "01 · Project Overview",
+      title: "Visibility is there. Inquiries are inconsistent.",
       blocks: [
         {
           t: "lead",
-          text: "Small service businesses get views and reactions, but enquiries come in unevenly. The owner usually answers messages personally and has no time to check every channel. PN Digital Services exists to find where that interest drops off, and to fix one thing at a time.",
+          text: "Small service businesses get views and reactions, but that doesn't turn into a predictable flow of bookings. The owner often answers messages personally and has no time to track where interest drops off.",
         },
         {
           t: "keyValue",
           rows: [
             {
               k: "Offer",
-              v: "Content strategy, SEO, customer-path audits, email marketing and automation that turn online interest into enquiries and bookings.",
+              v: "Content strategy, SEO, customer-path audits, email marketing and automation that turn online interest into inquiries and bookings.",
             },
             {
               k: "How it sells",
-              v: "Direct: through my portfolio, social channels and a conversation with the owner.",
-            },
-            {
-              k: "Revenue model",
-              v: "One-off fee for an audit or project; monthly fee for ongoing work.",
+              v: "Direct: through my portfolio, social channels and a conversation with the owner. One-off fee for an audit or project; monthly fee for ongoing work.",
             },
             {
               k: "Market",
               v: "Bulgaria first. Remote across the country, in-person meetings in Sofia.",
             },
-            {
-              k: "Target client",
-              v: "Owner of a local service business with a 2–5 person team. Already posting and getting reactions, but enquiries are inconsistent. Wants one concrete change they can apply and track.",
-            },
           ],
         },
         {
           t: "callout",
-          label: "Positioning",
-          text: "Xplora offers consulting for small businesses; Netpeak sells SEO services backed by public case studies. PN Digital Services is a growing personal brand that wins its first projects through direct contact and a clearly scoped audit. The difference: focus on one problem on the path to the enquiry, with concrete fixes in priority order. The challenge: earning trust through a portfolio and verifiable examples.",
-        },
-        {
-          t: "p",
-          text: "Why this brand: it's my own. I already build a portfolio and publish educational marketing content, and I wanted to turn that content into a practical series for owners who feel they lose potential clients online.",
+          label: "How to read this case study",
+          text: "Every item is labelled as built (finished strategy and creatives) or as a hypothesis/plan (to be validated with real data). No performance results are claimed.",
         },
       ],
     },
     {
-      label: "Market Snapshot",
-      title: "Three insights that shape the offer",
+      label: "02 · Market Context & Audience",
+      title: "Who it's for, and where the gap is",
       blocks: [
+        {
+          t: "callout",
+          label: "Target client · team of 2–5",
+          text: "Owner of a local service business in Bulgaria with a team of 2–5 people. Already posts and gets engagement, but bookings come in unevenly. Answers messages personally and wants one concrete change they can apply and track.",
+        },
+        {
+          t: "callout",
+          label: "Audience hypothesis",
+          text: "The owner sees the gap between views and bookings but has no time to audit every channel. They would spend 2 minutes on a check from their phone if they knew exactly what to tap.",
+        },
         {
           t: "cards",
           items: [
             {
-              meta: "Market & competitors",
-              title: "A gap below full-service agencies",
-              body: "Xplora and Netpeak cover broad consulting and specialist SEO. The gap is 2–5 person teams with a tight budget and one urgent problem, such as drop-off in online booking. For them: a one-off audit at a price agreed upfront, delivered within three working days, with three prioritised fixes and one metric to check each.",
+              meta: "Competitor",
+              title: "Xplora",
+              body: "Broad-scope consulting for small businesses.",
             },
             {
-              meta: "Audience · working hypothesis",
-              title: "Two minutes on a phone",
-              body: "The owner sees the gap between views and actual bookings but has no time to check every channel. They would spend two minutes checking from their phone, if they knew exactly what to tap and how to recognise the problem.",
+              meta: "Competitor",
+              title: "Netpeak",
+              body: "Specialised SEO services with public case studies.",
             },
             {
-              meta: "Opportunity",
-              title: "Show the whole path",
-              body: "Show the full path from a specific post to a confirmed booking. Every check ends with one fix and one metric to track. The next step offered is an audit with three changes in priority order.",
+              meta: "Alternative",
+              title: "DIY / generalist freelancers",
+              body: "Ad-hoc posting without a clear funnel or tracking.",
+            },
+            {
+              meta: "My brand",
+              title: "PN Digital Services",
+              body: "New personal brand. Challenge: building trust without a client track record.",
             },
           ],
         },
         {
+          t: "callout",
+          label: "Identified niche",
+          text: "One problem on the path to the inquiry, solved with a clear scope and no long-term commitment: a one-off audit · price agreed upfront · up to 3 working days · 3 prioritised fixes · a metric for each.",
+        },
+        {
           t: "p",
-          text: "Sources: Xplora, “Business consulting”; Netpeak, “SEO services”.",
+          text: "Sources: public pages of Xplora (“Business consultation”) and Netpeak (“SEO services”).",
         },
       ],
     },
     {
-      label: "Brand Core Map",
-      title: "The Sage: explain, verify, prioritise",
+      label: "03 · Brand Core Map",
+      title: "A brand that explains and prioritises",
       blocks: [
         {
           t: "callout",
           label: "Archetype · The Sage",
-          text: "The brand explains the problem in plain language, shows how to check it and argues which change is worth making first. No hype and no promises: a diagnosis and a next step.",
+          text: "Explains the problem in plain language, shows how to check it, and argues which change is worth making first.",
         },
         {
           t: "cards",
@@ -128,84 +137,87 @@ export const contentManagementEn: CaseStudy = {
             {
               meta: "Who",
               title: "Owners who are visible online",
-              body: "Owners of small Bulgarian service businesses who are already visible online and want a more predictable flow of enquiries.",
+              body: "Owners of small Bulgarian service businesses who are visible online and want a more predictable flow of inquiries.",
             },
             {
               meta: "Why",
-              title: "See where interest drops",
-              body: "So the owner can see where interest is lost on the way to a booking, and decide where to spend limited time.",
+              title: "See where interest is lost",
+              body: "So the owner can see where interest is lost on the way to a booking, and where to invest their limited time.",
             },
             {
               meta: "What",
               title: "Audit plus a change plan",
-              body: "An audit of the path from content to enquiry, plus a plan of concrete changes to the message, the page or the form.",
+              body: "An audit of the path from content to inquiry, plus a plan of concrete changes to the message, page or form.",
             },
             {
               meta: "How",
               title: "On the client's phone, ranked by impact",
-              body: "I walk through the steps on the client's phone, rank issues by impact and effort to fix, and attach a metric to every change.",
+              body: "I walk the steps on the client's phone, rank issues by impact and effort, and attach a metric to every change.",
             },
           ],
         },
         {
           t: "quote",
-          text: "PN Digital Services helps small service businesses turn online interest into enquiries through clear fixes along the path from post to booking.",
+          text: "PN Digital Services helps small service businesses turn online interest into inquiries through clear fixes along the path from post to booking.",
         },
       ],
     },
     {
-      label: "Mini Content Program",
+      label: "04 · Mini Content Program",
       title: "3 pillars × 4 funnel stages",
       blocks: [
         {
-          t: "p",
-          text: "Each pillar gets one topic per stage of the customer journey, each with its own format and channel. Instagram carries reach, email carries loyalty, and the portfolio site (shared on LinkedIn) carries the deeper proof.",
-        },
-        {
           t: "table",
-          head: ["Pillar", "Awareness", "Consideration", "Decision", "Loyalty"],
+          head: ["Stage", "From interest to inquiry", "Local visibility", "Handling inquiries"],
           rows: [
             [
-              "From Interest to Enquiry: checks on the path to booking",
-              "Getting views but few enquiries? Three checks · Carousel, Instagram",
-              "Link to a form or a direct message? · Video comparison, Reels",
-              "What does the enquiry audit include? · Static post, Instagram",
-              "Where are new enquiries stalling this month? · Monthly report, email",
+              "01 · Awareness",
+              "Views but few bookings? 3 checks · Carousel, IG · ✓ Built",
+              "Do you show up for “service + area”? · Video, Reels",
+              "What happens to after-hours inquiries? · Carousel, IG",
             ],
             [
-              "Local Visibility: checks in Google and Maps",
-              "Do you show up for “service + neighbourhood”? · Video, Reels",
-              "What to check in your Google Business Profile · Checklist carousel, Instagram",
-              "What the plan looks like after a local SEO audit · Sample report, portfolio site (traffic from LinkedIn)",
-              "What to update in your profile before the holidays · Checklist, email",
+              "02 · Consideration",
+              "Booking form or direct message? · Comparison, Reels",
+              "Google Business Profile checklist · Carousel, IG",
+              "Auto-reply or personal confirmation? · Comparison, Reels",
             ],
             [
-              "Enquiry Handling: reply and follow-up",
-              "What happens to enquiries after hours? · Carousel, Instagram",
-              "Auto-reply or personal confirmation? · Video comparison, Reels",
-              "What happens after the enquiry? A 3-step demo · Demo post, Instagram + extended demo on the portfolio site, shared on LinkedIn",
-              "Which enquiries are still waiting, and what to do · Personalised client checklist, email",
+              "03 · Decision",
+              "What's in the inquiry audit? · Static post, IG",
+              "What a local SEO audit plan looks like · Sample report, site + LinkedIn",
+              "After the inquiry: a 3-step demo · Demo post, IG + site / LinkedIn · ✓ Built",
+            ],
+            [
+              "04 · Loyalty",
+              "Where are inquiries stalling this month? · Monthly report, email",
+              "Profile updates before the holidays · Checklist, email",
+              "Which inquiries still need a reply? · Checklist, email",
             ],
           ],
+        },
+        {
+          t: "p",
+          text: "Pillars: From interest to inquiry (checks on the path to booking) · Local visibility (checks in Google & Maps) · Handling inquiries (response & follow-up). IG = Instagram. ✓ Built = finished creative, shown below.",
         },
       ],
     },
     {
-      label: "Content Creation",
-      title: "Asset 1 · Carousel: “Getting views but few enquiries?”",
+      label: "05 · Real Content #1 · Built",
+      title: "“Getting views, but few bookings?”",
       blocks: [
         {
           t: "keyValue",
           rows: [
-            { k: "Pillar · stage", v: "From Interest to Enquiry · Awareness" },
-            { k: "Format", v: "Instagram carousel, 4 vertical slides (1080 × 1350 px)" },
+            { k: "Stage · pillar", v: "Awareness · From interest to inquiry" },
             {
               k: "Goal",
-              v: "The owner spots where interest may be lost and checks the path on their own phone.",
+              v: "Help the owner spot where interest may be leaking and check the path themselves from their phone.",
             },
+            { k: "Format", v: "Instagram carousel, 4 vertical slides, 1080 × 1350 px" },
             {
-              k: "Desired action",
-              v: "Save the carousel and run the checks before the next post.",
+              k: "Expected action",
+              v: "Save the carousel and run the 3 checks before the next post.",
             },
           ],
         },
@@ -213,8 +225,8 @@ export const contentManagementEn: CaseStudy = {
           t: "flow",
           items: [
             {
-              title: "Getting views but few enquiries?",
-              body: "Walk the customer's path from post to enquiry. → Swipe for 3 checks",
+              title: "Getting views, but few bookings?",
+              body: "Walk the customer's path from post to inquiry. → Swipe for 3 checks",
             },
             {
               title: "Check 1 · Is it clear what you offer?",
@@ -232,7 +244,7 @@ export const contentManagementEn: CaseStudy = {
         },
         {
           t: "quote",
-          text: "Open your profile as a customer. Is it clear what you offer? Does the link lead to booking? Do you get a confirmation? Save this carousel and run all three checks on your phone before your next post.",
+          text: "Open your profile as a customer. Is it clear what you offer? Does the link lead to booking? Do you get a confirmation? Save this carousel and run the three checks from your phone before your next post.",
         },
         {
           t: "media",
@@ -240,29 +252,29 @@ export const contentManagementEn: CaseStudy = {
             {
               kind: "image",
               src: carousel,
-              alt: "Four carousel slides in PN Digital Services blue and lime: three checks from post to enquiry",
-              caption: "Final asset (Bulgarian original). Slide copy translated above.",
+              alt: "Four carousel slides in PN Digital Services blue and lime: three checks from post to inquiry",
+              caption: "Original in Bulgarian. Slide copy and caption translated above.",
             },
           ],
         },
       ],
     },
     {
-      label: "Content Creation",
-      title: "Asset 2 · Static post: “What happens after the enquiry?”",
+      label: "06 · Real Content #2 · Built",
+      title: "“What happens after the inquiry?”",
       blocks: [
         {
           t: "keyValue",
           rows: [
-            { k: "Pillar · stage", v: "Enquiry Handling · Decision" },
-            { k: "Format", v: "Square static Instagram post (1080 × 1080 px)" },
+            { k: "Stage · pillar", v: "Decision · Handling inquiries" },
             {
               k: "Goal",
-              v: "The owner judges whether the process would help them reply on time, and asks for a demo.",
+              v: "Help the owner judge whether the process would help them reply on time, and request a demo.",
             },
+            { k: "Format", v: "Static square Instagram post, 1080 × 1080 px" },
             {
-              k: "Desired action",
-              v: "Send “DEMO” by direct message to see an example for their own business.",
+              k: "Expected action",
+              v: "Send “DEMO” in a direct message to see an example for their business.",
             },
           ],
         },
@@ -280,7 +292,7 @@ export const contentManagementEn: CaseStudy = {
         },
         {
           t: "quote",
-          text: "Run a salon or studio and already take bookings online? In three steps you can confirm the request, offer a time and see which clients are still waiting. DM “DEMO” for an example for your business.",
+          text: "Run a salon or studio and already take bookings online? In three steps you can confirm the request, offer a time slot and see which clients are still waiting. DM “DEMO” for an example for your business.",
         },
         {
           t: "media",
@@ -288,98 +300,171 @@ export const contentManagementEn: CaseStudy = {
             {
               kind: "image",
               src: post,
-              alt: "Square post: What happens after the enquiry? Three steps and a DM DEMO call to action",
-              caption: "Final asset (Bulgarian original). Post copy translated above.",
+              alt: "Square post: What happens after the inquiry? Three steps and a DM DEMO call to action",
+              caption: "Original in Bulgarian. Post copy and caption translated above.",
             },
           ],
         },
       ],
     },
     {
-      label: "Measurement Plan",
-      title: "One primary metric per asset, one variable per test",
+      label: "07 · Measurement · KPIs",
+      title: "One primary metric per piece of content",
+      blocks: [
+        {
+          t: "keyValue",
+          title: "Content #1 · Awareness · Save rate",
+          rows: [
+            { k: "Formula", v: "(saves ÷ accounts reached) × 100" },
+            {
+              k: "Why this metric",
+              v: "A save signals the checks are useful and will be used, not just seen.",
+            },
+            { k: "Secondary", v: "Reach and shares." },
+            {
+              k: "Decision rule",
+              v: "With good reach but few saves, add more concrete examples, e.g. what a clear confirmation looks like after a form is submitted.",
+            },
+          ],
+        },
+        {
+          t: "keyValue",
+          title: "Content #2 · Decision · Qualified conversations per 1,000 reached",
+          rows: [
+            { k: "Formula", v: "(qualified conversations ÷ accounts reached) × 1,000" },
+            {
+              k: "Qualified conversation",
+              v: "Right business type · working booking channel · interest in a demo.",
+            },
+            { k: "Secondary", v: "Total “DEMO” conversations and the share qualified." },
+            {
+              k: "Decision rule",
+              v: "If many messages come from poor-fit businesses, move the question “Already taking bookings online?” into the main headline.",
+            },
+          ],
+        },
+        {
+          t: "p",
+          text: "No targets are set yet because there is no baseline. They will be defined after the first organic posts.",
+        },
+      ],
+    },
+    {
+      label: "08 · A/B Testing · Meta Ads",
+      title: "Two planned A/B tests",
       blocks: [
         {
           t: "table",
-          head: ["", "Asset 1 · Carousel", "Asset 2 · Static post"],
+          head: ["", "Test 1 · Carousel cover (Awareness)", "Test 2 · Call to action (Decision)"],
           rows: [
+            ["Variant A", "“Getting views, but few bookings?”", "“DM us ‘DEMO’”"],
             [
-              "Goal",
-              "Reach owners who get views but few enquiries, and get them to save the checks",
-              "Generate qualified demo requests from service-business owners who already take online bookings",
+              "Variant B",
+              "“Check in 2 minutes where you're losing bookings”",
+              "“See an example for your business. DM ‘DEMO’.”",
             ],
             [
-              "Primary metric",
-              "Save rate = (saves ÷ accounts reached) × 100",
-              "Qualified conversations per 1,000 accounts reached",
+              "Hypothesis",
+              "A concrete time frame (“2 minutes”) lowers perceived effort and will lift the save rate.",
+              "Promising an example “for your business” will drive more qualified conversations, not just more messages.",
             ],
             [
-              "Supporting metrics",
-              "Reach, shares",
-              "Total “DEMO” conversations and the share qualified (by business type, active booking channel, demo interest)",
+              "Variable",
+              "Only the first slide (the cover). Other slides, caption, budget and period stay the same; audience split at random.",
+              "CTA only; conversations attributed per ad variant.",
             ],
-            [
-              "If results are weak",
-              "Good reach, few saves → add more concrete examples, e.g. what a clear confirmation looks like after a form is sent",
-              "Many messages from poor-fit businesses → move “Already taking bookings online?” into the main headline",
-            ],
-            [
-              "Meta Ads A/B test",
-              "Two covers: “Getting views but few enquiries?” vs “Find where you lose enquiries in 2 minutes”. Audience split at random; slides, caption, budget and period identical. Compare save rate.",
-              "CTA only: “DM ‘DEMO’” vs “See an example for your business. DM ‘DEMO’.” Compare qualified conversations per 1,000 reached by ad variant.",
-            ],
+            ["Metric", "Save rate", "Qualified conversations per 1,000 accounts reached"],
           ],
         },
         {
           t: "callout",
-          label: "Status",
-          text: "Planned metrics and test designs. No paid test was run and no results are reported.",
+          label: "Planned experiment",
+          text: "Designed and ready to launch, not yet run. Variants are shown in English translation; the tests are planned for the Bulgarian-language creatives.",
+        },
+      ],
+    },
+    {
+      label: "09 · Scope",
+      title: "What's built, and what still needs validating",
+      blocks: [
+        {
+          t: "twoCol",
+          cols: [
+            {
+              title: "✓ Built",
+              items: [
+                "Market snapshot and identified niche",
+                "Brand Core Map: archetype, WHO / WHY / WHAT / HOW, positioning statement",
+                "Content matrix: 3 pillars × 4 stages = 12 topics with formats and channels",
+                "4-slide Instagram carousel (Awareness) with caption",
+                "Static demo post (Decision) with caption",
+                "KPI definitions with formulas and decision rules",
+              ],
+            },
+            {
+              title: "? Hypothesis / recommendation",
+              items: [
+                "The “2 minutes from your phone” audience hypothesis: not yet validated with interviews",
+                "Both Meta Ads A/B tests: designed and ready to launch",
+                "Optimisation rules: conditional, triggered only by real data",
+                "The audit's effect on inquiries: to be measured",
+              ],
+            },
+          ],
+        },
+        {
+          t: "flow",
+          items: [
+            { title: "Talk to owners", body: "3–5 conversations to test the audience hypothesis" },
+            { title: "Publish organically", body: "Both creatives go live" },
+            { title: "Set a baseline", body: "For both KPIs" },
+            { title: "Run the A/B tests", body: "On a small budget with a pre-set threshold" },
+          ],
         },
       ],
     },
   ],
   takeaways: [
-    "Narrow positioning makes content specific: one problem (interest lost on the way to a booking) drives every pillar.",
-    "A pillar × funnel matrix keeps content balanced between reach, proof and conversion.",
-    "Every asset has one job and one action: save, or DM “DEMO”.",
-    "Each A/B test changes one variable and is judged on the metric tied to the asset's goal.",
+    "Finding: options on the market range from broad consulting and specialised SEO to ad-hoc DIY posting. A narrow, one-off offer focused on one problem on the path to the inquiry looks like an open niche for teams of 2–5.",
+    "Hypothesis: content that gives a concrete 2-minute check will engage this audience more than generic advice and lead to more qualified conversations.",
+    "Recommendation: publish organically and set a baseline first, then A/B test.",
   ],
   closing:
-    "Content management isn't scheduling posts. It's deciding what each piece must get the reader to do, and how you'll know it worked.",
+    "Every creative is tied to one funnel stage, one metric and one action: content thought through all the way from the post to the inquiry.",
 };
 
 export const contentManagementBg: CaseStudy = {
   ...shared,
   date: "Oct 2026",
   scope:
-    "Brand Core Map · 3 стълба × 4 етапа = 12 идеи за съдържание · 2 готови Instagram материала · план за A/B тест в Meta Ads",
+    "Brand Core Map · 3 стълба × 4 етапа = 12 теми · 2 готови Instagram материала · рамка с KPI · 2 планирани A/B теста",
   title: "Content Management — PN Digital Services",
   subtitle:
-    "Контент програма за малки местни бизнеси за услуги: позициониране, моментна снимка на пазара, матрица от 12 идеи по фунията, два готови Instagram материала и план за измерване.",
-  oneLiner: "Съдържание, което води собственика от поста до потвърдената заявка.",
-  tags: ["Контент мениджмънт", "Позициониране", "Съдържателни стълбове", "Instagram"],
-  projectType: "Стратегически портфолио проект · SoftUni Digital",
+    "От онлайн интерес до предвидими запитвания: контент стратегия за малки бизнеси за услуги, от позиционирането на марката до готови материали и план за измерване.",
+  oneLiner: "От онлайн интерес до предвидими запитвания.",
+  tags: ["Контент стратегия", "Позициониране", "Дизайн на фунията", "A/B тестове"],
+  projectType: "Стратегическа рамка и концептуално кейс стъди · SoftUni Digital",
   projectStatus:
-    "Рамка и примерни материали за собствената ми марка. Показателите и A/B тестовете са план за измерване; не се отчитат резултати.",
-  role: "Контент стратег: позициониране, контент програма, копирайтинг, дизайн на материалите",
+    "Създадено за собствената ми марка в курса Content Management: цялата стратегия, готови за публикуване материали и план за измерване. Данните за резултатите идват следващи, по ясен план за валидиране.",
+  role: "Самостоятелен проект: пазарен анализ, позициониране, контент програма, копирайтинг, дизайн на материалите и рамка за измерване",
   tools:
     "Instagram (карусел, статичен пост, Reels), имейл, LinkedIn, сайт портфолио, A/B тест в Meta Ads",
-  goal: "Да помогне на малки местни бизнеси за услуги да превръщат онлайн интереса в запитвания и резервации чрез съдържание, което показва къде се губи интересът и какво да се поправи първо.",
+  goal: "Да помогне на малки бизнеси за услуги да превърнат онлайн интереса в предвидим поток от запитвания чрез съдържание, което показва къде се губи интересът и какво да се поправи първо.",
   deliverables: [
-    "Позициониране и пазарна снимка",
-    "Brand Core Map (Мъдрецът)",
-    "Матрица 3 × 4",
-    "2 Instagram материала",
-    "План за измерване и A/B тест",
+    "Brand Core Map",
+    "Матрица 3×4",
+    "2 готови материала + текстове",
+    "Рамка с KPI",
+    "2 A/B теста (планирани)",
   ],
   sections: [
     {
-      label: "Заданието",
-      title: "Интерес, който не стига до записване",
+      label: "01 · Преглед на проекта",
+      title: "Видимост има. Запитванията са непостоянни.",
       blocks: [
         {
           t: "lead",
-          text: "Малките бизнеси за услуги получават гледания и реакции, но запитванията идват непостоянно. Собственикът обикновено отговаря сам на съобщенията и няма време да проверява всеки канал. PN Digital Services намира къде се губи този интерес и го поправя стъпка по стъпка.",
+          text: "Малките бизнеси за услуги получават гледания и реакции, но това не се превръща в предвидим поток от записвания. Собственикът често отговаря сам на съобщенията и няма време да следи къде се губи интересът.",
         },
         {
           t: "keyValue",
@@ -390,71 +475,79 @@ export const contentManagementBg: CaseStudy = {
             },
             {
               k: "Как продава",
-              v: "Директно: чрез портфолиото, социалните мрежи и разговор със собственика.",
-            },
-            {
-              k: "Модел за приходи",
-              v: "Еднократно плащане за одит или проект; месечна такса при текуща работа.",
+              v: "Директно: чрез портфолиото, социалните мрежи и разговор със собственика. Еднократно плащане за одит или проект; месечна такса при текуща работа.",
             },
             {
               k: "Пазар",
               v: "Начален фокус България. Дистанционна работа в страната и лични срещи в София.",
             },
-            {
-              k: "Целеви клиент",
-              v: "Собственик на местен бизнес за услуги с екип от 2–5 души. Вече публикува и получава реакции, но запитванията са непостоянни. Търси конкретна промяна, която може да приложи и проследи.",
-            },
           ],
         },
         {
           t: "callout",
-          label: "Позициониране",
-          text: "Xplora предлага консултации за малки бизнеси, а Netpeak представя SEO услуги с публични казуси. PN Digital Services е развиваща се лична марка, която печели първите си проекти чрез директен контакт и одит с ясен обхват. Разликата: фокус върху един проблем по пътя до запитването и конкретни поправки по приоритет. Предизвикателството: да изгради доверие с портфолио и проверими примери.",
-        },
-        {
-          t: "p",
-          text: "Защо тази марка: тя е моя. Вече развивам портфолио и публикувам образователно съдържание за маркетинг и исках да го превърна в практична серия за собственици, които усещат, че губят потенциални клиенти онлайн.",
+          label: "Как да четете кейс стъдито",
+          text: "Всеки елемент е отбелязан като създаден (готова стратегия и материали) или като хипотеза/план (предстои да се провери с реални данни). Не се твърдят резултати.",
         },
       ],
     },
     {
-      label: "Моментна снимка на пазара",
-      title: "Три прозрения, които оформят офертата",
+      label: "02 · Пазар и аудитория",
+      title: "За кого е и къде е празнината",
       blocks: [
+        {
+          t: "callout",
+          label: "Целеви клиент · екип от 2–5 души",
+          text: "Собственик на местен бизнес за услуги в България с екип от 2–5 души. Вече публикува и получава реакции, но записванията идват неравномерно. Отговаря сам на съобщенията и търси една конкретна промяна, която може да приложи и проследи.",
+        },
+        {
+          t: "callout",
+          label: "Хипотеза за аудиторията",
+          text: "Собственикът вижда разликата между гледанията и записванията, но няма време да проверява всеки канал. Би отделил 2 минути за проверка от телефона си, ако знае точно какво да натисне.",
+        },
         {
           t: "cards",
           items: [
             {
-              meta: "Пазар и конкуренти",
-              title: "Празнина под големите агенции",
-              body: "Xplora и Netpeak покриват широки консултации и специализирано SEO. Празнината са екипи от 2–5 души с ограничен бюджет и един спешен проблем, например отпадане при онлайн записване. За тях: еднократен одит с предварително уговорена цена и срок до три работни дни, с три поправки по приоритет и показател за всяка.",
+              meta: "Конкурент",
+              title: "Xplora",
+              body: "Консултации с широк обхват за малки бизнеси.",
             },
             {
-              meta: "Аудитория · работна хипотеза",
-              title: "Две минути от телефона",
-              body: "Собственикът вижда разликата между гледанията и реалните записвания, но няма време да проверява всеки канал. Би отделил две минути за проверка от телефона си, ако знае точно какво да натисне и как да разпознае проблема.",
+              meta: "Конкурент",
+              title: "Netpeak",
+              body: "Специализирани SEO услуги с публични казуси.",
             },
             {
-              meta: "Възможност",
-              title: "Целият път на клиента",
-              body: "Да показвам целия път от конкретен пост до потвърдена заявка. Всяка проверка завършва с една поправка и показател за проследяване. Следващата стъпка е одит с три промени по приоритет.",
+              meta: "Алтернатива",
+              title: "Сами / фрийлансъри с общ профил",
+              body: "Публикуване без ясна фуния и проследяване.",
+            },
+            {
+              meta: "Моята марка",
+              title: "PN Digital Services",
+              body: "Нова лична марка. Предизвикателство: да изгради доверие без история с клиенти.",
             },
           ],
         },
         {
+          t: "callout",
+          label: "Открита ниша",
+          text: "Един проблем по пътя до запитването, решен с ясен обхват и без дългосрочен ангажимент: еднократен одит · цена, уговорена предварително · до 3 работни дни · 3 поправки по приоритет · показател за всяка.",
+        },
+        {
           t: "p",
-          text: "Източници: Xplora, „Консултация за бизнеси“; Netpeak, „SEO услуги“.",
+          text: "Източници: публичните страници на Xplora („Консултация за бизнеси“) и Netpeak („SEO услуги“).",
         },
       ],
     },
     {
-      label: "Brand Core Map",
-      title: "Мъдрецът: обяснява, проверява, приоритизира",
+      label: "03 · Brand Core Map",
+      title: "Марка, която обяснява и подрежда по приоритет",
       blocks: [
         {
           t: "callout",
           label: "Архетип · Мъдрецът",
-          text: "Марката обяснява проблема на разбираем език, показва как да бъде проверен и аргументира коя промяна си струва да се направи първо. Без шум и без обещания: диагноза и следваща стъпка.",
+          text: "Обяснява проблема на разбираем език, показва как да бъде проверен и аргументира коя промяна си струва да се направи първо.",
         },
         {
           t: "cards",
@@ -467,17 +560,17 @@ export const contentManagementBg: CaseStudy = {
             {
               meta: "Why · Защо",
               title: "Да види къде се губи интересът",
-              body: "За да може собственикът да вижда къде губи интерес по пътя към записването и да решава къде да вложи ограниченото си време.",
+              body: "За да вижда собственикът къде губи интерес по пътя към записването и къде да вложи ограниченото си време.",
             },
             {
               meta: "What · Какво",
               title: "Одит и план с промени",
-              body: "Одит на пътя от съдържанието до заявката и план с конкретни промени в посланието, страницата или формата.",
+              body: "Одит на пътя от съдържанието до запитването и план с конкретни промени в посланието, страницата или формата.",
             },
             {
               meta: "How · Как",
               title: "От телефона на клиента, по ефект",
-              body: "Преминавам през стъпките от телефона на клиента, подреждам проблемите според ефекта и усилието за поправка и за всяка промяна посочвам показател за проверка.",
+              body: "Минавам през стъпките от телефона на клиента, подреждам проблемите по ефект и усилие и за всяка промяна посочвам показател.",
             },
           ],
         },
@@ -488,58 +581,61 @@ export const contentManagementBg: CaseStudy = {
       ],
     },
     {
-      label: "Мини контент програма",
-      title: "3 стълба × 4 етапа от пътя на клиента",
+      label: "04 · Мини контент програма",
+      title: "3 стълба × 4 етапа от фунията",
       blocks: [
         {
-          t: "p",
-          text: "Всеки стълб има по една тема за всеки етап, със собствен формат и канал. Instagram носи обхвата, имейлът задържа клиентите, а сайтът портфолио (споделен в LinkedIn) дава по-задълбочените доказателства.",
-        },
-        {
           t: "table",
-          head: ["Стълб", "Awareness", "Consideration", "Decision", "Loyalty"],
+          head: ["Етап", "От интерес до запитване", "Локална видимост", "Работа със запитвания"],
           rows: [
             [
-              "От интерес до заявка: проверки на пътя до записването",
-              "Имаш гледания, а заявките са малко? Три проверки · Карусел, Instagram",
-              "Линк към форма или лично съобщение? · Видео сравнение, Reels",
-              "Какво включва одитът на запитванията? · Статичен пост, Instagram",
-              "Къде спират новите заявки този месец? · Месечен отчет, имейл",
-            ],
-            [
-              "Локална видимост: проверки в Google и Maps",
+              "01 · Awareness",
+              "Имаш гледания, а заявките са малко? 3 проверки · Карусел, IG · ✓ Създаден",
               "Появяваш ли се при „услуга + квартал“? · Видео, Reels",
-              "Какво да провериш в Google Business Profile? · Чеклист карусел, Instagram",
-              "Как изглежда планът след локален SEO одит? · Примерен отчет, сайт портфолио (трафик от LinkedIn)",
-              "Какво да обновиш в профила преди празници? · Чеклист, имейл",
+              "Какво става със заявките след работно време? · Карусел, IG",
             ],
             [
-              "Работа със запитвания: отговор и проследяване",
-              "Какво се случва със заявките след работно време? · Карусел, Instagram",
-              "Автоматичен отговор или лично потвърждение? · Видео сравнение, Reels",
-              "Какво става след заявката? Демо в три стъпки · Пост с демо, Instagram + разширено демо в сайта, споделено в LinkedIn",
-              "Кои заявки още чакат отговор и какво да направиш? · Персонализиран чеклист, имейл",
+              "02 · Consideration",
+              "Форма за записване или лично съобщение? · Сравнение, Reels",
+              "Чеклист за Google Business Profile · Карусел, IG",
+              "Автоматичен отговор или лично потвърждение? · Сравнение, Reels",
+            ],
+            [
+              "03 · Decision",
+              "Какво включва одитът на запитванията? · Статичен пост, IG",
+              "Как изглежда планът след локален SEO одит · Примерен отчет, сайт + LinkedIn",
+              "След запитването: демо в 3 стъпки · Пост с демо, IG + сайт / LinkedIn · ✓ Създаден",
+            ],
+            [
+              "04 · Loyalty",
+              "Къде спират запитванията този месец? · Месечен отчет, имейл",
+              "Какво да обновиш в профила преди празници · Чеклист, имейл",
+              "Кои запитвания още чакат отговор? · Чеклист, имейл",
             ],
           ],
+        },
+        {
+          t: "p",
+          text: "Стълбове: От интерес до запитване (проверки на пътя до записването) · Локална видимост (проверки в Google и Maps) · Работа със запитвания (отговор и проследяване). IG = Instagram. ✓ Създаден = готов материал, показан по-долу.",
         },
       ],
     },
     {
-      label: "Създаване на съдържание",
-      title: "Материал 1 · Карусел: „Имаш гледания, а заявките са малко?“",
+      label: "05 · Реално съдържание #1 · Създадено",
+      title: "„Имаш гледания, а заявките са малко?“",
       blocks: [
         {
           t: "keyValue",
           rows: [
-            { k: "Стълб · етап", v: "От интерес до заявка · Awareness" },
-            { k: "Формат", v: "Instagram карусел, 4 вертикални слайда (1080 × 1350 px)" },
+            { k: "Етап · стълб", v: "Awareness · От интерес до запитване" },
             {
               k: "Цел",
-              v: "Собственикът да разпознае къде интересът може да се губи и да провери сам пътя от телефона си.",
+              v: "Собственикът да забележи къде може да изтича интересът и да провери сам пътя от телефона си.",
             },
+            { k: "Формат", v: "Instagram карусел, 4 вертикални слайда, 1080 × 1350 px" },
             {
               k: "Очаквано действие",
-              v: "Да запази карусела и да направи проверките преди следващата си публикация.",
+              v: "Да запази карусела и да направи 3-те проверки преди следващия пост.",
             },
           ],
         },
@@ -582,18 +678,18 @@ export const contentManagementBg: CaseStudy = {
       ],
     },
     {
-      label: "Създаване на съдържание",
-      title: "Материал 2 · Статичен пост: „Какво става след заявката?“",
+      label: "06 · Реално съдържание #2 · Създадено",
+      title: "„Какво става след заявката?“",
       blocks: [
         {
           t: "keyValue",
           rows: [
-            { k: "Стълб · етап", v: "Работа със запитвания · Decision" },
-            { k: "Формат", v: "Статична квадратна публикация за Instagram (1080 × 1080 px)" },
+            { k: "Етап · стълб", v: "Decision · Работа със запитвания" },
             {
               k: "Цел",
-              v: "Собственикът да прецени дали процесът би му помогнал да отговаря навреме и да поиска демонстрация.",
+              v: "Собственикът да прецени дали процесът би му помогнал да отговаря навреме и да поиска демо.",
             },
+            { k: "Формат", v: "Статичен квадратен Instagram пост, 1080 × 1080 px" },
             {
               k: "Очаквано действие",
               v: "Да изпрати „ДЕМО“ на лично, за да види пример за своя бизнес.",
@@ -627,54 +723,135 @@ export const contentManagementBg: CaseStudy = {
       ],
     },
     {
-      label: "План за измерване",
-      title: "Една основна метрика за материал, една променлива за тест",
+      label: "07 · Измерване · KPI",
+      title: "Една основна метрика за всеки материал",
+      blocks: [
+        {
+          t: "keyValue",
+          title: "Материал #1 · Awareness · Дял на запазванията",
+          rows: [
+            { k: "Формула", v: "(запазвания ÷ достигнати акаунти) × 100" },
+            {
+              k: "Защо тази метрика",
+              v: "Запазването показва, че проверките са полезни и ще бъдат използвани, а не само видени.",
+            },
+            { k: "Допълнителни", v: "Обхват и споделяния." },
+            {
+              k: "Правило за решение",
+              v: "При добър обхват, но малко запазвания, добавям по-конкретни примери, напр. как изглежда ясно потвърждение след изпращане на формата.",
+            },
+          ],
+        },
+        {
+          t: "keyValue",
+          title: "Материал #2 · Decision · Квалифицирани разговори на 1000 достигнати",
+          rows: [
+            { k: "Формула", v: "(квалифицирани разговори ÷ достигнати акаунти) × 1000" },
+            {
+              k: "Квалифициран разговор",
+              v: "Подходящ тип бизнес · действащ канал за записване · интерес към демо.",
+            },
+            { k: "Допълнителни", v: "Общ брой разговори с „ДЕМО“ и дял на квалифицираните." },
+            {
+              k: "Правило за решение",
+              v: "Ако много съобщения идват от неподходящи бизнеси, въпросът „Вече приемаш записвания онлайн?“ отива в основното заглавие.",
+            },
+          ],
+        },
+        {
+          t: "p",
+          text: "Все още няма зададени целеви стойности, защото няма базова линия. Ще бъдат определени след първите органични публикации.",
+        },
+      ],
+    },
+    {
+      label: "08 · A/B тестове · Meta Ads",
+      title: "Два планирани A/B теста",
       blocks: [
         {
           t: "table",
-          head: ["", "Материал 1 · Карусел", "Материал 2 · Статичен пост"],
+          head: [
+            "",
+            "Тест 1 · Корица на карусела (Awareness)",
+            "Тест 2 · Призив към действие (Decision)",
+          ],
           rows: [
+            ["Вариант A", "„Имаш гледания, а заявките са малко?“", "„Пиши «ДЕМО» на лично“"],
             [
-              "Цел",
-              "Да достигне до собственици с гледания, но малко заявки, и да ги насърчи да запазят проверките",
-              "Да донесе квалифицирани запитвания за демо от собственици, които вече приемат онлайн записвания",
+              "Вариант B",
+              "„Провери за 2 минути къде губиш заявки“",
+              "„Виж пример за твоя бизнес. Пиши «ДЕМО».“",
             ],
             [
-              "Основна метрика",
-              "Дял на запазванията = (запазвания ÷ достигнати акаунти) × 100",
+              "Хипотеза",
+              "Конкретният срок („2 минути“) намалява усещането за усилие и ще повиши дела на запазванията.",
+              "Обещанието за пример „за твоя бизнес“ ще доведе до повече квалифицирани разговори, а не просто до повече съобщения.",
+            ],
+            [
+              "Променлива",
+              "Само първият слайд (корицата). Останалите слайдове, текстът, бюджетът и периодът са еднакви; аудиторията се разделя на случаен принцип.",
+              "Само призивът; разговорите се отчитат по рекламен вариант.",
+            ],
+            [
+              "Метрика",
+              "Дял на запазванията",
               "Квалифицирани разговори на 1000 достигнати акаунта",
-            ],
-            [
-              "Допълнителни метрики",
-              "Обхват, споделяния",
-              "Общ брой разговори с „ДЕМО“ и дял на квалифицираните (по тип бизнес, действащ канал за записване, интерес към демо)",
-            ],
-            [
-              "При слаб резултат",
-              "Добър обхват, малко запазвания → по-конкретни примери, напр. как изглежда ясно потвърждение след изпращане на формата",
-              "Много съобщения от неподходящи бизнеси → въпросът „Вече приемаш записвания онлайн?“ отива в основното заглавие",
-            ],
-            [
-              "A/B тест в Meta Ads",
-              "Две корици: „Имаш гледания, а заявките са малко?“ срещу „Провери за 2 минути къде губиш заявки“. Аудиторията се разделя на случаен принцип; слайдове, текст, бюджет и период са еднакви. Сравнявам дела на запазванията.",
-              "Променям само призива: „Пиши «ДЕМО» на лично“ срещу „Виж пример за твоя бизнес. Пиши «ДЕМО».“ Сравнявам квалифицираните разговори на 1000 достигнати акаунта по рекламен вариант.",
             ],
           ],
         },
         {
           t: "callout",
-          label: "Статус",
-          text: "Планирани метрики и тестове. Не е пускан платен тест и не се отчитат резултати.",
+          label: "Планиран експеримент",
+          text: "Тестовете са подготвени и готови за старт, но още не са пускани.",
+        },
+      ],
+    },
+    {
+      label: "09 · Обхват",
+      title: "Какво е създадено и какво предстои да се провери",
+      blocks: [
+        {
+          t: "twoCol",
+          cols: [
+            {
+              title: "✓ Създадено",
+              items: [
+                "Моментна снимка на пазара и открита ниша",
+                "Brand Core Map: архетип, WHO / WHY / WHAT / HOW, позициониращо изречение",
+                "Контент матрица: 3 стълба × 4 етапа = 12 теми с формати и канали",
+                "Instagram карусел от 4 слайда (Awareness) с текст",
+                "Статичен пост с демо (Decision) с текст",
+                "KPI с формули и правила за решение",
+              ],
+            },
+            {
+              title: "? Хипотеза / препоръка",
+              items: [
+                "Хипотезата „2 минути от телефона“: още не е проверена с интервюта",
+                "Двата A/B теста в Meta Ads: подготвени и готови за старт",
+                "Правилата за оптимизация: условни, задействат се само от реални данни",
+                "Ефектът на одита върху запитванията: предстои да се измери",
+              ],
+            },
+          ],
+        },
+        {
+          t: "flow",
+          items: [
+            { title: "Разговори със собственици", body: "3–5 разговора за проверка на хипотезата" },
+            { title: "Органично публикуване", body: "И двата материала се публикуват" },
+            { title: "Базова линия", body: "За двата KPI" },
+            { title: "A/B тестове", body: "С малък бюджет и предварително зададен праг" },
+          ],
         },
       ],
     },
   ],
   takeaways: [
-    "Тясното позициониране прави съдържанието конкретно: един проблем (интерес, загубен по пътя до записването) движи всички стълбове.",
-    "Матрицата „стълб × етап“ пази баланса между обхват, доверие и конверсия.",
-    "Всеки материал има една задача и едно действие: запази или пиши „ДЕМО“.",
-    "Всеки A/B тест променя една променлива и се оценява по метриката, свързана с целта на материала.",
+    "Извод: пазарът предлага от широки консултации и специализирано SEO до хаотично публикуване на своя глава. Тясна, еднократна оферта за един проблем по пътя до запитването изглежда като свободна ниша за екипи от 2–5 души.",
+    "Хипотеза: съдържание с конкретна 2-минутна проверка ще ангажира тази аудитория повече от общите съвети и ще доведе до повече квалифицирани разговори.",
+    "Препоръка: първо органично публикуване и базова линия, после A/B тестове.",
   ],
   closing:
-    "Контент мениджмънтът не е планиране на публикации. Той е решението какво трябва да направи читателят след всеки материал и как ще разберем, че е сработило.",
+    "Всеки материал е свързан с един етап от фунията, една метрика и едно действие: съдържание, обмислено по целия път от поста до запитването.",
 };
