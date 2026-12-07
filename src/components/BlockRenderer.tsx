@@ -1,4 +1,47 @@
-import type { Block } from "@/content/types";
+import { file } from "@/content/site";
+import type { Block, MediaItem } from "@/content/types";
+
+function Media({ item }: { item: MediaItem }) {
+  if (item.kind === "image") {
+    return (
+      <figure className={item.wide ? "sm:col-span-2" : undefined}>
+        <img
+          src={file(item.src)}
+          alt={item.alt}
+          loading="lazy"
+          className="w-full rounded-lg border border-border bg-surface"
+        />
+        {item.caption ? (
+          <figcaption className="mt-2 text-xs text-muted-foreground">{item.caption}</figcaption>
+        ) : null}
+      </figure>
+    );
+  }
+  return (
+    <figure>
+      <div className="mx-auto aspect-[9/16] w-full max-w-[280px] overflow-hidden rounded-xl border border-border bg-black">
+        <iframe
+          src={`https://drive.google.com/file/d/${item.id}/preview`}
+          title={item.title}
+          allow="autoplay; fullscreen"
+          loading="lazy"
+          className="h-full w-full"
+        />
+      </div>
+      <figcaption className="mx-auto mt-2 max-w-[280px] text-xs text-muted-foreground">
+        {item.caption ?? item.title}{" "}
+        <a
+          href={`https://drive.google.com/file/d/${item.id}/view`}
+          target="_blank"
+          rel="noreferrer"
+          className="underline-offset-4 hover:text-foreground hover:underline"
+        >
+          Drive ↗
+        </a>
+      </figcaption>
+    </figure>
+  );
+}
 
 function Callout({ label, text }: { label: string; text: string }) {
   return (
@@ -62,7 +105,10 @@ export function BlockRenderer({ blocks }: { blocks: Block[] }) {
           case "table":
             return (
               <div key={i} className="overflow-x-auto rounded-lg border border-border">
-                <table className="w-full min-w-[520px] border-collapse text-left text-sm">
+                <table
+                  className="w-full border-collapse text-left text-sm"
+                  style={{ minWidth: Math.max(520, b.head.length * 170) }}
+                >
                   <thead>
                     <tr className="bg-surface-2">
                       {b.head.map((h, j) => (
@@ -164,6 +210,21 @@ export function BlockRenderer({ blocks }: { blocks: Block[] }) {
                     </div>
                   ))}
                 </dl>
+              </div>
+            );
+          case "media":
+            return (
+              <div
+                key={i}
+                className={
+                  b.items.every((m) => m.kind === "drive")
+                    ? "grid gap-6 sm:grid-cols-3"
+                    : "grid gap-6 sm:grid-cols-2"
+                }
+              >
+                {b.items.map((m, j) => (
+                  <Media key={j} item={m} />
+                ))}
               </div>
             );
           default:

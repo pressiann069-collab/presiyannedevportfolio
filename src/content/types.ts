@@ -9,7 +9,13 @@ export type Block =
   | { t: "cards"; items: { title: string; body: string; meta?: string }[] }
   | { t: "flow"; items: { title: string; body?: string }[] }
   | { t: "twoCol"; cols: { title: string; items: string[] }[] }
-  | { t: "keyValue"; title?: string; rows: { k: string; v: string }[] };
+  | { t: "keyValue"; title?: string; rows: { k: string; v: string }[] }
+  | { t: "media"; items: MediaItem[] };
+
+/** Image paths are relative to public/files/; Drive videos are embedded by file id. */
+export type MediaItem =
+  | { kind: "image"; src: string; alt: string; caption?: string; wide?: boolean }
+  | { kind: "drive"; id: string; title: string; caption?: string };
 
 export type Section = {
   label: string;
@@ -32,6 +38,9 @@ export type CaseStudy = {
   projectStatus: string;
   role: string;
   tools: string;
+  /** Optional hero details: the core goal and the key deliverables. */
+  goal?: string;
+  deliverables?: string[];
   pdf: "portfolio" | "meta";
   sections: Section[];
   takeaways: string[];

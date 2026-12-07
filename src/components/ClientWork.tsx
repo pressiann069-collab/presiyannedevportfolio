@@ -29,13 +29,15 @@ export function ClientWork({ className }: { className?: string }) {
             <li key={c.name} className="rounded-lg border border-border bg-surface p-4">
               <p className="text-sm font-semibold">{c.name}</p>
               <p className="mt-1 text-xs text-muted-foreground">
-                {c.industry} · {c.period}
+                {[c.industry, c.period].filter(Boolean).join(" · ")}
               </p>
               <p className="mt-2 text-sm text-foreground/90">{c.scope}</p>
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-xs text-muted-foreground">{t.home.clients.note}</p>
+        {t.home.clients.note ? (
+          <p className="mt-4 text-xs text-muted-foreground">{t.home.clients.note}</p>
+        ) : null}
       </div>
     </Reveal>
   );

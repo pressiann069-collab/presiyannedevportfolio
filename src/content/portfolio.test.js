@@ -44,8 +44,10 @@ describe("Portfolio integrity", () => {
     expect(en.cv.languages.find((l) => l.name === "German")?.level.split(" · ")[0]).toBe("A2");
     expect(bg.cv.languages.find((l) => l.name === "Немски")?.level.split(" · ")[0]).toBe("A2");
   });
-  test("six original case study URLs are preserved", () => {
+  test("case study URLs are preserved, newest first", () => {
     const slugs = [
+      "content-management-pn-digital",
+      "tiktok-marketing-pn-digital",
       "meta-facebook-marketing-strategy",
       "google-ads-praktiker",
       "email-marketing-brevo",

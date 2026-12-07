@@ -1,5 +1,5 @@
 // Files live in public/files/. Replace them there (same names) to update the site.
-const file = (name: string) => `${import.meta.env.BASE_URL}files/${name}`;
+export const file = (name: string) => `${import.meta.env.BASE_URL}files/${name}`;
 
 export const site = {
   name: "Presiyan Nedev",
@@ -31,7 +31,7 @@ export const caseStudyPdfUrl = (slug: string, lang: "en" | "bg") => {
   const other = lang === "en" ? "bg" : "en";
   if (__CASE_STUDY_PDFS__[lang].includes(slug)) return file(`case-studies/${lang}/${slug}.pdf`);
   if (__CASE_STUDY_PDFS__[other].includes(slug)) return file(`case-studies/${other}/${slug}.pdf`);
-  return site.portfolioUrl;
+  return null;
 };
 
 export const certificateLinks = {
@@ -55,6 +55,8 @@ export const certificateLinks = {
 };
 
 export const caseStudyOrder = [
+  "content-management-pn-digital",
+  "tiktok-marketing-pn-digital",
   "meta-facebook-marketing-strategy",
   "google-ads-praktiker",
   "email-marketing-brevo",

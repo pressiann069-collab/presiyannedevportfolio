@@ -1,3 +1,5 @@
+import { contentManagementEn, contentManagementBg } from "./studies/contentManagement";
+import { tiktokMarketingEn, tiktokMarketingBg } from "./studies/tiktokMarketing";
 import { certificateLinks } from "./site";
 import type { Dict } from "./types";
 
@@ -97,19 +99,19 @@ export const en: Dict = {
       label: "Current client work",
       title: "Social Media Management & Content — 2 active clients",
       body: "Alongside the case studies, I currently manage social media and create content for two companies — planning, content production and community management on their channels.",
-      note: "Client names and details are added with each client's permission.",
+      note: "",
       items: [
         {
-          name: "[Client 1 — company name]",
-          industry: "[Industry]",
+          name: "Digistart",
+          industry: "",
           scope: "Social media management & content",
-          period: "[Start month 2026] – Present",
+          period: "Present",
         },
         {
-          name: "[Client 2 — company name]",
-          industry: "[Industry]",
+          name: "Andvel",
+          industry: "",
           scope: "Social media management & content",
-          period: "[Start month 2026] – Present",
+          period: "Present",
         },
       ],
     },
@@ -166,6 +168,8 @@ export const en: Dict = {
     scopeLabel: "Scope",
   },
   studies: [
+    contentManagementEn,
+    tiktokMarketingEn,
     {
       slug: "meta-facebook-marketing-strategy",
       num: "01",

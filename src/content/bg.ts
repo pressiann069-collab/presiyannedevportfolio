@@ -1,3 +1,5 @@
+import { contentManagementEn, contentManagementBg } from "./studies/contentManagement";
+import { tiktokMarketingEn, tiktokMarketingBg } from "./studies/tiktokMarketing";
 import { certificateLinks } from "./site";
 import type { Dict } from "./types";
 
@@ -97,19 +99,19 @@ export const bg: Dict = {
       label: "Текуща работа с клиенти",
       title: "Social Media Management & Content — 2 активни клиента",
       body: "Освен кейс стъдитата, в момента управлявам социалните мрежи и създавам съдържание за две компании — планиране, създаване на съдържание и комуникация с аудиторията в техните канали.",
-      note: "Имената и детайлите на клиентите се добавят с тяхно съгласие.",
+      note: "",
       items: [
         {
-          name: "[Клиент 1 — име на компанията]",
-          industry: "[Сфера]",
+          name: "Digistart",
+          industry: "",
           scope: "Управление на социални мрежи и съдържание",
-          period: "[Начален месец 2026] – настояще",
+          period: "Настояще",
         },
         {
-          name: "[Клиент 2 — име на компанията]",
-          industry: "[Сфера]",
+          name: "Andvel",
+          industry: "",
           scope: "Управление на социални мрежи и съдържание",
-          period: "[Начален месец 2026] – настояще",
+          period: "Настояще",
         },
       ],
     },
@@ -166,6 +168,8 @@ export const bg: Dict = {
     scopeLabel: "Обхват",
   },
   studies: [
+    contentManagementBg,
+    tiktokMarketingBg,
     {
       slug: "meta-facebook-marketing-strategy",
       num: "01",
