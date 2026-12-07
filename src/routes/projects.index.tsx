@@ -89,7 +89,12 @@ function Projects() {
           .sort()
           .at(-1) ?? "",
     })),
-  ].sort((a, b) => b.newest.localeCompare(a.newest));
+  ]
+    // Digital marketing comes first (my specialism); data analysis always closes the page.
+    .sort(
+      (a, b) =>
+        Number(a.id === "data") - Number(b.id === "data") || b.newest.localeCompare(a.newest),
+    );
   const ordered: Filter[] = ["all", ...sections.map((x) => x.id)];
 
   return (
