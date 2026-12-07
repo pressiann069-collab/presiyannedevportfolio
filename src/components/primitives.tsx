@@ -63,6 +63,7 @@ export const buttonGhost = cn(
 export function ButtonLink({
   to,
   params,
+  hash,
   href,
   variant = "primary",
   children,
@@ -70,6 +71,7 @@ export function ButtonLink({
 }: {
   to?: string;
   params?: Record<string, string>;
+  hash?: string;
   href?: string;
   variant?: "primary" | "ghost";
   children: ReactNode;
@@ -89,7 +91,7 @@ export function ButtonLink({
     );
   }
   return (
-    <Link to={to as never} params={params as never} className={cls}>
+    <Link to={to as never} params={params as never} {...(hash ? { hash } : {})} className={cls}>
       {children}
     </Link>
   );

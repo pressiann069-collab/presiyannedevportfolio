@@ -61,7 +61,7 @@ function Certifications() {
         </div>
 
         <div className="mt-12 flex flex-wrap gap-3">
-          <ButtonLink to="/case-studies" variant="ghost">
+          <ButtonLink to="/projects" hash="case-studies" variant="ghost">
             {t.cta.caseStudies}
           </ButtonLink>
           <ButtonLink to="/contact">{t.cta.contact}</ButtonLink>

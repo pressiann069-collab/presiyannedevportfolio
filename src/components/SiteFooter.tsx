@@ -21,8 +21,8 @@ export function SiteFooter() {
 
         <div className="flex flex-col gap-4 sm:items-end">
           <div className="flex flex-wrap gap-x-8 gap-y-2 text-xs text-muted-foreground">
-            <Link to="/case-studies" className="hover:text-foreground">
-              {t.nav.caseStudies}
+            <Link to="/projects" className="hover:text-foreground">
+              {t.nav.projects}
             </Link>
             <Link to="/certifications" className="hover:text-foreground">
               {t.nav.certifications}

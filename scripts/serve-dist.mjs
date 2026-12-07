@@ -25,8 +25,9 @@ export async function serveDist() {
     if (!path.startsWith("dist")) return res.writeHead(403).end();
     try {
       if (statSync(path).isDirectory()) path = join(path, "index.html");
+      const body = readFileSync(path);
       res.writeHead(200, { "content-type": types[extname(path)] || "application/octet-stream" });
-      res.end(readFileSync(path));
+      res.end(body);
     } catch {
       // SPA fallback, like GitHub Pages' 404.html
       res.writeHead(200, { "content-type": types[".html"] });

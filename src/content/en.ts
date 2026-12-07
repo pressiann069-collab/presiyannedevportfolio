@@ -1128,7 +1128,7 @@ export const en: Dict = {
   projects: {
     title: "Projects",
     distinction:
-      "Case studies are strategy and analysis work: how I approach a specific marketing problem, from goal to measurement. Projects are what I build, run and experiment with — copywriting, data analysis, AI workflows and video.",
+      "Case studies, campaigns and analyses in one place. The case studies show how I approach a marketing problem from goal to measurement; the campaigns and data projects show the hands-on work. All case studies are academic or concept work — no client results are claimed.",
     items: [
       {
         title: "PN Digital Services",
@@ -1427,7 +1427,7 @@ export const en: Dict = {
     projects: {
       title: "Projects — Presiyan Nedev",
       description:
-        "Educational marketing work, speculative copywriting campaigns and a two-part Excel data analysis portfolio with supporting PDFs.",
+        "Marketing case studies (Meta Ads, Google Ads, SEO, email, content, GA4), copywriting campaigns and Excel data analysis — all in one place.",
     },
     cv: {
       title: "CV — Presiyan Nedev, Junior Digital Marketing & Analytics Specialist",

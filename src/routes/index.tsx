@@ -6,6 +6,7 @@ import { en } from "@/content/en";
 import { cvUrl, site } from "@/content/site";
 import { SocialLinks } from "@/components/SocialLinks";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
+import { ClientWork } from "@/components/ClientWork";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -49,7 +50,9 @@ function Home() {
               ))}
             </div>
             <div className="mt-10 flex flex-wrap gap-3">
-              <ButtonLink to="/case-studies">{t.cta.caseStudies}</ButtonLink>
+              <ButtonLink to="/projects" hash="case-studies">
+                {t.cta.caseStudies}
+              </ButtonLink>
               <ButtonLink href={cvUrl(lang)} variant="ghost">
                 {t.cta.cv}
               </ButtonLink>
@@ -117,7 +120,7 @@ function Home() {
           ))}
         </div>
         <div className="mt-8">
-          <ButtonLink to="/case-studies" variant="ghost">
+          <ButtonLink to="/projects" hash="case-studies" variant="ghost">
             {t.cta.caseStudies}
           </ButtonLink>
         </div>
@@ -143,33 +146,7 @@ function Home() {
       <Section className="border-t border-border/60">
         <Eyebrow>{t.home.projects.label}</Eyebrow>
         <h2 className="mt-3 text-2xl font-semibold sm:text-3xl">{t.home.projects.title}</h2>
-        <Reveal>
-          <div className="mt-10 rounded-xl border border-primary/50 bg-[linear-gradient(135deg,color-mix(in_oklab,var(--color-primary)_14%,transparent),transparent_60%)] p-6 sm:p-8">
-            <div className="flex flex-wrap items-center gap-3">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
-              </span>
-              <p className="label-mono text-primary-soft">{t.home.clients.label}</p>
-            </div>
-            <h3 className="mt-3 text-xl font-semibold">{t.home.clients.title}</h3>
-            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-              {t.home.clients.body}
-            </p>
-            <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-              {t.home.clients.items.map((c) => (
-                <li key={c.name} className="rounded-lg border border-border bg-surface p-4">
-                  <p className="text-sm font-semibold">{c.name}</p>
-                  <p className="mt-1 text-xs text-muted-foreground">
-                    {c.industry} · {c.period}
-                  </p>
-                  <p className="mt-2 text-sm text-foreground/90">{c.scope}</p>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-4 text-xs text-muted-foreground">{t.home.clients.note}</p>
-          </div>
-        </Reveal>
+        <ClientWork className="mt-10" />
         <div className="mt-4 grid gap-4 sm:grid-cols-3">
           {t.projects.items.map((p, i) => (
             <Reveal key={p.title} delay={i * 50}>

@@ -18,7 +18,6 @@ export function SiteHeader() {
 
   // "Presiyan Nedev" on the left links home, so there is no separate Home item.
   const links = [
-    { to: "/case-studies", label: t.nav.caseStudies },
     { to: "/projects", label: t.nav.projects },
     { to: "/certifications", label: t.nav.certifications },
     { to: "/about", label: t.nav.about },

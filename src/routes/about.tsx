@@ -99,7 +99,9 @@ function About() {
         <div className="rounded-xl border border-border bg-surface p-8 sm:p-12">
           <h2 className="text-2xl font-semibold">{t.about.closing}</h2>
           <div className="mt-6 flex flex-wrap gap-3">
-            <ButtonLink to="/case-studies">{t.cta.caseStudies}</ButtonLink>
+            <ButtonLink to="/projects" hash="case-studies">
+              {t.cta.caseStudies}
+            </ButtonLink>
             <ButtonLink to="/contact" variant="ghost">
               {t.cta.contact}
             </ButtonLink>

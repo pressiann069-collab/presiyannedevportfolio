@@ -47,8 +47,8 @@ function CaseStudyPage() {
     <>
       <header className="border-b border-border/60 pt-28 pb-12 sm:pt-36 sm:pb-16">
         <Container>
-          <Link to="/case-studies" className="label-mono hover:text-foreground">
-            ← {t.nav.caseStudies}
+          <Link to="/projects" hash="case-studies" className="label-mono hover:text-foreground">
+            ← {t.nav.projects}
           </Link>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <p className="label-mono text-primary-soft">
