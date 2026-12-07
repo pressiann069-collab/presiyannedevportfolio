@@ -1306,6 +1306,11 @@ export const bg: Dict = {
         title: "Нови придобити сертификати",
         items: [
           {
+            name: "TikTok Marketing",
+            meta: "SoftUni Digital · Окт 2026",
+            url: certificateLinks.tiktokMarketing,
+          },
+          {
             name: "Content Management",
             meta: "SoftUni Digital · Окт 2026",
             url: certificateLinks.contentManagement,
@@ -1314,11 +1319,6 @@ export const bg: Dict = {
             name: "AI for Data Analysis",
             meta: "SoftUni AI · Окт 2026",
             url: certificateLinks.aiDataAnalysis,
-          },
-          {
-            name: "AI for Education and Self-Education",
-            meta: "SoftUni AI · Окт 2026",
-            url: certificateLinks.aiEducation,
           },
         ],
       },
@@ -1357,6 +1357,11 @@ export const bg: Dict = {
       {
         title: "AI и автоматизации",
         items: [
+          {
+            name: "AI for Education and Self-Education",
+            meta: "SoftUni AI · Окт 2026",
+            url: certificateLinks.aiEducation,
+          },
           {
             name: "AI for Images, Video and Audio",
             meta: "SoftUni AI · Септ 2026",

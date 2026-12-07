@@ -35,6 +35,7 @@ export const caseStudyPdfUrl = (slug: string, lang: "en" | "bg") => {
 };
 
 export const certificateLinks = {
+  tiktokMarketing: "https://digital.softuni.bg/certificates/details/81154/45e4469c",
   contentManagement: "https://digital.softuni.bg/certificates/details/81115/2e561115",
   aiDataAnalysis: "https://ai.softuni.bg/Certificates/Details/18571/93f3cf0f",
   aiBasics: "https://ai.softuni.bg/Certificates/Details/10692/601dd216",

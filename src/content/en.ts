@@ -1291,6 +1291,11 @@ export const en: Dict = {
         title: "New Earned Certificates",
         items: [
           {
+            name: "TikTok Marketing",
+            meta: "SoftUni Digital · Oct 2026",
+            url: certificateLinks.tiktokMarketing,
+          },
+          {
             name: "Content Management",
             meta: "SoftUni Digital · Oct 2026",
             url: certificateLinks.contentManagement,
@@ -1299,11 +1304,6 @@ export const en: Dict = {
             name: "AI for Data Analysis",
             meta: "SoftUni AI · Oct 2026",
             url: certificateLinks.aiDataAnalysis,
-          },
-          {
-            name: "AI for Education and Self-Education",
-            meta: "SoftUni AI · Oct 2026",
-            url: certificateLinks.aiEducation,
           },
         ],
       },
@@ -1342,6 +1342,11 @@ export const en: Dict = {
       {
         title: "AI & Automation",
         items: [
+          {
+            name: "AI for Education and Self-Education",
+            meta: "SoftUni AI · Oct 2026",
+            url: certificateLinks.aiEducation,
+          },
           {
             name: "AI for Images, Video and Audio",
             meta: "SoftUni AI · Sep 2026",
