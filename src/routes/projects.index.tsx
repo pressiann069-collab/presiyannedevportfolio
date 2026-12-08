@@ -43,7 +43,7 @@ function Projects() {
   const label: Record<Filter, string> = isBg
     ? {
         all: "Всички",
-        "case-studies": "Кейс стъдита",
+        "case-studies": "Дигитален маркетинг",
         video: "Видео",
         copywriting: "Копирайтинг",
         ai: "Проекти с AI",
@@ -51,7 +51,7 @@ function Projects() {
       }
     : {
         all: "All",
-        "case-studies": "Case Studies",
+        "case-studies": "Digital Marketing",
         video: "Video",
         copywriting: "Copywriting",
         ai: "AI Projects",
@@ -83,6 +83,7 @@ function Projects() {
 
   const newestStudy =
     en.studies
+      .filter((cs) => cs.theme === "digital")
       .map((cs) => monthKey(cs.date))
       .sort()
       .at(-1) ?? "";
@@ -101,7 +102,9 @@ function Projects() {
     // Digital marketing comes first (my specialism); data analysis always closes the page.
     .sort(
       (a, b) =>
-        Number(a.id === "data") - Number(b.id === "data") || b.newest.localeCompare(a.newest),
+        Number(b.id === "case-studies") - Number(a.id === "case-studies") ||
+        Number(a.id === "data") - Number(b.id === "data") ||
+        b.newest.localeCompare(a.newest),
     );
   const ordered: Filter[] = ["all", ...sections.map((x) => x.id)];
 
@@ -140,23 +143,14 @@ function Projects() {
                   <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
                     {t.caseStudiesPage.note}
                   </p>
-                  <div className="mt-8 space-y-10">
-                    {(["digital", "analytics"] as const).map((theme) => (
-                      <div key={theme}>
-                        <h3 className="label-mono text-primary-soft">
-                          {t.caseStudiesPage.themes[theme]}
-                        </h3>
-                        <div className="mt-4 space-y-4">
-                          {t.studies
-                            .filter((cs) => cs.theme === theme)
-                            .map((cs, i) => (
-                              <Reveal key={cs.slug} delay={i * 50}>
-                                <CaseStudyCard cs={cs} />
-                              </Reveal>
-                            ))}
-                        </div>
-                      </div>
-                    ))}
+                  <div className="mt-8 space-y-4">
+                    {t.studies
+                      .filter((cs) => cs.theme === "digital")
+                      .map((cs, i) => (
+                        <Reveal key={cs.slug} delay={i * 50}>
+                          <CaseStudyCard cs={cs} />
+                        </Reveal>
+                      ))}
                   </div>
                 </section>
               );
@@ -164,6 +158,15 @@ function Projects() {
             return (
               <section key={g.id} id={g.id} className="mb-16 scroll-mt-24">
                 <h2 className="text-2xl font-semibold">{g.title}</h2>
+                {g.id === "data" ? (
+                  <div className="mt-6 space-y-4">
+                    {t.studies
+                      .filter((cs) => cs.theme === "analytics")
+                      .map((cs) => (
+                        <CaseStudyCard key={cs.slug} cs={cs} />
+                      ))}
+                  </div>
+                ) : null}
                 <div className="mt-6 grid gap-4 md:grid-cols-2">
                   {portfolioProjects
                     .filter((p) => p.category === g.category)

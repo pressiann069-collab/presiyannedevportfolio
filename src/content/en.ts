@@ -16,7 +16,7 @@ export const en: Dict = {
     menu: "Menu",
   },
   cta: {
-    caseStudies: "View Case Studies",
+    caseStudies: "View Digital Marketing Projects",
     work: "View My Work",
     cv: "Download CV",
     contact: "Get in Touch",
@@ -63,7 +63,7 @@ export const en: Dict = {
         "Improvement",
       ],
     },
-    featured: { label: "Proof", title: "Selected Case Studies" },
+    featured: { label: "Proof", title: "Selected Digital Marketing Projects" },
     expertise: {
       label: "Breadth",
       title: "Where I Work",
@@ -159,10 +159,10 @@ export const en: Dict = {
     photoAlt: "Presiyan Nedev, Junior Digital Marketing & Analytics Specialist",
   },
   caseStudiesPage: {
-    title: "Case Studies",
+    title: "Digital Marketing",
     intro:
       "Six marketing problems, worked through from business goal to measurement. All are academic or concept work — no client results are claimed. Each page is a 60–90 second read; the full version is in the PDF.",
-    note: "Strategy and analysis work. Where figures appear, they are either real dataset values being analyzed or clearly labelled illustrative targets — never claimed results.",
+    note: "Strategy work, from business goal to measurement. Where figures appear, they are either real dataset values being analyzed or clearly labelled illustrative targets — never claimed results.",
     themes: { digital: "Digital Marketing & Growth", analytics: "Analytics & Data" },
     kinds: { academic: "Academic case study", concept: "Concept strategy" },
     scopeLabel: "Scope",
