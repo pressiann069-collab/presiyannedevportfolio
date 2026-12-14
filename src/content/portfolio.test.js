@@ -18,6 +18,7 @@ describe("Portfolio integrity", () => {
   });
   test("copywriting proposals remain speculative", () => {
     expect(filterPortfolio("Copywriting").map((p) => [p.slug, p.speculative])).toEqual([
+      ["thepact-short-form-scripts", true],
       ["sofia-film-fest", true],
       ["kamenitza", true],
     ]);

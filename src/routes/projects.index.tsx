@@ -186,6 +186,12 @@ function Projects() {
                               className="mb-5 aspect-[3/2] w-full rounded-md border border-border object-cover"
                             />
                           ) : null}
+                          {project.badge ? (
+                            <span className="label-mono mb-3 inline-flex w-fit items-center gap-2 rounded-full border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-amber-200">
+                              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-amber-300" />
+                              {project.badge[lang]}
+                            </span>
+                          ) : null}
                           <h3 className="text-lg font-semibold">{p.title}</h3>
                           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                             {p.summary}

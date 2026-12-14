@@ -13,6 +13,7 @@ import type { StudyPage } from "./studies/solBor";
 import { solBorStudy } from "./studies/solBor";
 import { aiAutomationStudy, aiPrivacyStudy, promptEngineeringStudy } from "./studies/aiProjects";
 import { aiBrandMediaStudy, funnelAuditStudy } from "./studies/aiMediaResearch";
+import { thePactStudy } from "./studies/thePact";
 
 /** Text shown on the Projects page card. */
 export type CardCopy = {
@@ -36,6 +37,8 @@ type BaseProject = {
   speculative: boolean;
   /** YYYY-MM, used only to order projects newest first (not displayed). */
   date: string;
+  /** Small status badge on the card, e.g. work still waiting for a client's answer. */
+  badge?: { en: string; bg: string };
   /** Card cover image per language (path relative to public/files/). */
   cover?: { en: string; bg: string };
   /** Overrides the card summary as the page's meta description. */
@@ -81,6 +84,30 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж кейс стъдито",
     },
     video: capcutVideoCase,
+  },
+  {
+    slug: "thepact-short-form-scripts",
+    date: "2026-12",
+    category: "Copywriting",
+    speculative: true,
+    badge: { en: "Pending", bg: "Очаква отговор" },
+    metaDescription:
+      "14 shoot-ready Reels / TikTok scripts for 7 brands in 7 industries, written for the agency ThePact. Status: pending, awaiting the agency's answer; not yet approved or produced.",
+    en: {
+      title: "ThePact — 14 Short-Form Video Scripts for 7 Brands",
+      summary:
+        "Shoot-ready Reels / TikTok scripts for Fornetti, Cineland, GStroy, TEODOR, Aula, ECOPACK and RE/SHAPE: situational humor, problem → solution, edutainment and ethical communication for a regulated category.",
+      type: "Short-form copywriting · ThePact · Pending: awaiting the agency's answer, not yet approved or produced.",
+      cta: "View Project",
+    },
+    bg: {
+      title: "ThePact — 14 сценария за кратки видеа за 7 бранда",
+      summary:
+        "Готови за снимане Reels / TikTok сценарии за Fornetti, Cineland, GStroy, TEODOR, Aula, ECOPACK и RE/SHAPE: ситуационен хумор, проблем → решение, edutainment и етична комуникация в регулирана категория.",
+      type: "Short-form копирайтинг · ThePact · Очаква отговор от агенцията; още не е одобрено или заснето.",
+      cta: "Виж проекта",
+    },
+    study: thePactStudy,
   },
   {
     slug: "sofia-film-fest",
