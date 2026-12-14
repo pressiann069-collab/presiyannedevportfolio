@@ -91,6 +91,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: "Copywriting",
     speculative: true,
     badge: { en: "Pending", bg: "Очаква отговор" },
+    pdf: file("projects/thepact-short-form-case-study.pdf"),
     metaDescription:
       "14 shoot-ready Reels / TikTok scripts for 7 brands in 7 industries, written for the agency ThePact. Status: pending, awaiting the agency's answer; not yet approved or produced.",
     en: {
@@ -98,14 +99,14 @@ export const portfolioProjects: PortfolioProject[] = [
       summary:
         "Shoot-ready Reels / TikTok scripts for Fornetti, Cineland, GStroy, TEODOR, Aula, ECOPACK and RE/SHAPE: situational humor, problem → solution, edutainment and ethical communication for a regulated category.",
       type: "Short-form copywriting · ThePact · Pending: awaiting the agency's answer, not yet approved or produced.",
-      cta: "View Project",
+      cta: "View Case Study PDF",
     },
     bg: {
       title: "ThePact — 14 сценария за кратки видеа за 7 бранда",
       summary:
         "Готови за снимане Reels / TikTok сценарии за Fornetti, Cineland, GStroy, TEODOR, Aula, ECOPACK и RE/SHAPE: ситуационен хумор, проблем → решение, edutainment и етична комуникация в регулирана категория.",
       type: "Short-form копирайтинг · ThePact · Очаква отговор от агенцията; още не е одобрено или заснето.",
-      cta: "Виж проекта",
+      cta: "Виж PDF кейса",
     },
     study: thePactStudy,
   },
