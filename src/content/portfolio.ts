@@ -464,6 +464,67 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    slug: "excel-data-analysis-part-5",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 32672 },
+    pdf: file("projects/excel-data-analysis-part-5.pdf"),
+    metaDescription:
+      "Excel Scenario Manager, one- and two-variable Data Tables on a stock-option model, and descriptive statistics, a histogram and rank & percentile across 10,636 hourly pay rates.",
+    en: {
+      title:
+        "Excel Data Analysis — Scenario Manager, Data Tables & Descriptive Statistics (Part 5)",
+      summary:
+        "A stock-option what-if model worked three ways (Scenario Manager, one- and two-variable Data Tables), then descriptive statistics, a histogram and rank & percentile across 10,636 hourly pay rates.",
+      type: "Learning portfolio · Three course workbooks built from the blank Problem files · Not a client project.",
+      challenge:
+        "Compare three job offers with stock options, price their upside and downside, and describe 10,636 hourly pay rates well enough to know which number to benchmark on.",
+      strategy:
+        "Build three named scenarios and two What-If Data Tables from blank files on Excel's native engine, then reproduce the Analysis ToolPak's Descriptive Statistics, Histogram and Rank & Percentile outputs as live worksheet formulas (FREQUENCY, CONFIDENCE.NORM, RANK.EQ) that recalculate when the data changes.",
+      contribution:
+        "Built every exercise from the blank Problem workbook and checked it cell for cell against the Solution answer key: all 6 tasks verified, 96 of 96 Data Table cells matching.",
+      deliverables: [
+        "8-page report covering three workbooks",
+        "Scenario Manager: Job 1 $37,500, Job 2 $60,000, Job 3 $30,000 total payout; Job 3 pays fastest ($10,000 a year, vested in 3 years)",
+        "One-variable Data Table: each +$5 in share price adds $12,500 ($2,500 per $1, equal to the option count)",
+        "Two-variable Data Table: the total depends only on the spread; Stock $25 / Grant $30 goes underwater (−$12,500)",
+        "Hourly pay: median $46.00, mean $47.03, skewness 1.24; 91.4% of rates are $75/hr or less",
+        "Histogram (22 bins) and rank & percentile matching the Solution file",
+      ],
+      evaluation:
+        "Figures describe this dataset only. The option model is intrinsic value only: undiscounted, pre-tax and not floored at zero, so it compares offers rather than valuing them. The $391/hr maximum is treated as unverified (likely a daily rate entered as hourly), so the median is used as the benchmark.",
+      evidence:
+        "The closing page of the PDF lists every check against the Solution workbook; the only differences are display rounding in the percentiles and a $0.00005 gap in the confidence margin.",
+      cta: "View Part 5 PDF",
+    },
+    bg: {
+      title: "Excel анализ — Scenario Manager, Data Tables и описателна статистика (Част 5)",
+      summary:
+        "What-if модел за опции върху акции, решен по три начина (Scenario Manager, Data Tables с една и с две променливи), плюс описателна статистика, хистограма и ранг и перцентил за 10 636 почасови ставки.",
+      type: "Учебно портфолио · Три учебни работни книги, изградени от празните Problem файлове · Не е клиентски проект.",
+      challenge:
+        "Да сравня три оферти за работа с опции върху акции, да изчисля потенциала и риска им и да опиша 10 636 почасови ставки така, че да е ясно кое число да се ползва за сравнение.",
+      strategy:
+        "Три именувани сценария и две What-If Data Tables са изградени от празни файлове с вградения механизъм на Excel. Резултатите от Analysis ToolPak (Descriptive Statistics, Histogram, Rank & Percentile) са пресъздадени с живи формули (FREQUENCY, CONFIDENCE.NORM, RANK.EQ), които се преизчисляват при промяна на данните.",
+      contribution:
+        "Изградих всяко упражнение от празната Problem работна книга и го проверих клетка по клетка срещу Solution файла с отговорите: и 6-те задачи са проверени, 96 от 96 клетки в Data Tables съвпадат.",
+      deliverables: [
+        "Доклад от 8 страници за три работни книги",
+        "Scenario Manager: общо изплащане Job 1 $37 500, Job 2 $60 000, Job 3 $30 000; Job 3 изплаща най-бързо ($10 000 годишно, за 3 години)",
+        "Data Table с една променлива: всяко +$5 в цената на акцията добавя $12 500 ($2 500 на $1, колкото е броят опции)",
+        "Data Table с две променливи: общата сума зависи само от разликата; при акция $25 / grant $30 опциите са „под вода“ (−$12 500)",
+        "Почасово заплащане: медиана $46,00, средно $47,03, асиметрия 1,24; 91,4% от ставките са до $75 на час",
+        "Хистограма (22 интервала) и ранг и перцентил, съвпадащи с Solution файла",
+      ],
+      evaluation:
+        "Числата описват само този набор данни. Моделът на опциите е само вътрешна стойност: без дисконтиране, преди данъци и без долна граница нула, затова служи за сравнение на оферти, а не за оценка. Максимумът $391/час е отбелязан като непроверен (вероятно дневна ставка, въведена като почасова), затова за сравнение се ползва медианата.",
+      evidence:
+        "Последната страница на PDF-а изброява всяка проверка срещу Solution файла; единствените разлики са закръгляне на перцентилите и разлика от $0,00005 в доверителния интервал.",
+      cta: "Виж PDF — Част 5",
+    },
+  },
+  {
     slug: "excel-data-analysis-part-4",
     date: "2026-12",
     category: "Data Analytics",
