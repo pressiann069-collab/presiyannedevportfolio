@@ -463,6 +463,124 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж PDF — Част 2",
     },
   },
+  {
+    slug: "excel-data-analysis-part-4",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 32672, salaryEntries: 22036 },
+    pdf: file("projects/excel-data-analysis-part-4.pdf"),
+    metaDescription:
+      "Excel PivotTables, grouping and PivotCharts on 32,672 data-job postings: demand vs. pay, seasonality, role segments and a data audit that restored 4,549 filtered salary records.",
+    en: {
+      title: "Excel Data Analysis — Demand, Pay & Seasonality with PivotTables (Part 4)",
+      summary:
+        "PivotTables, grouping and PivotCharts on 32,672 data-job postings, with a built-in data audit: demand vs. pay, a seasonal hiring calendar, role segments and three hidden-filter risks caught and fixed.",
+      type: "Learning portfolio · Four supplied course workbooks, one PivotTable built from a blank sheet · Not a client project.",
+      challenge:
+        "Which data roles combine high demand with high pay, when do companies hire, and can every headline number be traced back to its source records?",
+      strategy:
+        "Rebuild the workbook's SUMPRODUCT table as a PivotTable from a blank sheet and check it cell for cell, then use multi-measure Values, Report Filters, row hierarchies, Show Details drill-down, date and manual grouping, Show Values As and PivotCharts with a trendline. Every headline figure is reconciled to a control total.",
+      contribution:
+        "Built the Task 01 PivotTable from scratch; the audits, reconciliations, fixes and business interpretation are my own. The source workbooks come from a structured Excel training module.",
+      deliverables: [
+        "8-page case study across four workbooks",
+        "PivotTable validated against 72 manual formula cells (exact match, 30,391 total)",
+        "Demand vs. pay: Data Analyst has the most postings (9,606, 29%) but the lowest hourly pay ($38.12); Senior Data Scientist averages $154,093 from 2,009 postings",
+        "Seasonality: August peak (3,554, +31% vs. the monthly average), November low (1,963, −28%), Q4 only 20.1% of the year",
+        "Data audit: a leftover filter hid 4,549 salary records (20.6%); cleared and reconciled back to 22,036",
+        "Governance: two PivotTables with the same caption covering different populations (US only vs. all countries) identified and explained",
+      ],
+      evaluation:
+        "Figures describe this 2023 dataset only, not the wider labour market. The country field is unreliable (US cities tagged as “Sudan”), so non-US country figures are indicative only, and yearly and hourly pay averages come from different subsets of postings.",
+      evidence:
+        "An audit log in the PDF lists every check against its control total (MATCH, FIXED or EXPLAINED). Exhibits are rebuilt from the PivotTable outputs with English formatting.",
+      cta: "View Part 4 PDF",
+    },
+    bg: {
+      title: "Excel анализ — търсене, заплащане и сезонност с PivotTables (Част 4)",
+      summary:
+        "PivotTables, групиране и PivotCharts върху 32 672 обяви за работа с данни, с вграден одит на данните: търсене срещу заплащане, сезонен календар на наемането, сегменти по роли и три скрити филтъра, открити и поправени.",
+      type: "Учебно портфолио · Четири предоставени учебни работни книги, една PivotTable изградена от празен лист · Не е клиентски проект.",
+      challenge:
+        "Кои роли с данни съчетават високо търсене с високо заплащане, кога компаниите наемат и може ли всяко ключово число да се проследи до изходните записи?",
+      strategy:
+        "Таблицата със SUMPRODUCT е пресъздадена като PivotTable от празен лист и проверена клетка по клетка. След това: няколко мерки във Values, Report Filters, йерархии по редове, Show Details, групиране по дати и ръчно, Show Values As и PivotCharts с линия на тренда. Всяко ключово число е съпоставено с контролна сума.",
+      contribution:
+        "Изградих PivotTable-а от Задача 01 от нулата; одитите, съпоставянията, поправките и бизнес интерпретацията са мои. Изходните работни книги са от структуриран курс по Excel.",
+      deliverables: [
+        "Кейс от 8 страници за четири работни книги",
+        "PivotTable, проверена срещу 72 ръчни формули (пълно съвпадение, общо 30 391)",
+        "Търсене срещу заплащане: Data Analyst има най-много обяви (9 606, 29%), но най-ниско почасово заплащане ($38.12); Senior Data Scientist е средно $154 093 при 2 009 обяви",
+        "Сезонност: връх през август (3 554, +31% над средното за месец), дъно през ноември (1 963, −28%), Q4 е само 20,1% от годината",
+        "Одит на данните: забравен филтър е скривал 4 549 записа за заплати (20,6%); изчистен и съпоставен обратно до 22 036",
+        "Управление на данните: две PivotTables с еднакво име, но различна съвкупност (само САЩ срещу всички държави), открити и обяснени",
+      ],
+      evaluation:
+        "Числата описват само този набор данни за 2023 г., не целия пазар на труда. Полето за държава е ненадеждно (градове в САЩ са отбелязани като „Sudan“), затова данните за държави извън САЩ са ориентировъчни, а годишните и почасовите средни заплати идват от различни подмножества обяви.",
+      evidence:
+        "Одитният дневник в PDF-а изброява всяка проверка спрямо контролна сума (MATCH, FIXED или EXPLAINED). Таблиците и графиките са пресъздадени от резултатите на PivotTables с английско форматиране.",
+      cta: "Виж PDF — Част 4",
+    },
+  },
+  {
+    slug: "excel-data-analysis-part-3",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 32672 },
+    pdf: file("projects/excel-data-analysis-part-3.pdf"),
+    metaDescription:
+      "Excel Tables, structured references, a slicer-driven histogram, conditional-formatting dashboards, dynamic arrays and an error-proofed cross-sheet calculator on 32,672 job postings.",
+    en: {
+      title: "Excel Data Analysis — Tables, Dashboards & Collaboration Tools (Part 3)",
+      summary:
+        "Structured references, a slicer-driven histogram, a heat-map tracker with sparklines, a weighted scorecard with editable weights, dynamic arrays and a cross-sheet calculator a non-technical colleague can use.",
+      type: "Learning portfolio · Three course workbooks on the same 2023 dataset · Not a client project.",
+      challenge:
+        "Turn a 32,672-row job-postings dataset into tools a non-technical user can filter and query without touching a formula.",
+      strategy:
+        "Convert the data into Excel Tables with structured references, build a native histogram with three slicers, two conditional-formatting dashboards (a COUNTIFS heat-map tracker with sparklines and a 45 / 40 / 15 weighted scorecard with data bars and icon sets), UNIQUE / SORT dynamic-array lists, and a defined-name calculator with drop-down validation and IFERROR.",
+      contribution:
+        "Built the formulas, the finished dashboards and the cross-sheet tools, and verified every key figure independently (COUNTIFS recount, scorecard recalculation, calculator tests with blank and misspelled inputs).",
+      deliverables: [
+        "8-page report covering three workbooks",
+        "Slicer histogram: Data Analyst + Full-time = 5,182 of 21,405 salary rows (24.2%)",
+        "Job-count tracker: 30,391 postings across six roles, August peak (3,315), November low (1,800)",
+        "Weighted scorecard: Data Scientist ranks #1 at the default weights; a pay-first 20 / 60 / 20 mix moves Senior Data Scientist to #1",
+        "Dynamic-array role list and an error-proofed median-salary calculator",
+      ],
+      evaluation:
+        "Figures describe this dataset only. The scorecard weights are a business assumption, not a derived fact, which is why they sit in editable input cells. The histogram uses 21,405 salary rows while Part 2 uses 22,036; the 631-row gap is documented rather than hidden, with a single-source recommendation.",
+      evidence:
+        "All worksheet visuals in the PDF are captured from the live Excel files, not mocked up; the closing page lists the independent checks.",
+      cta: "View Part 3 PDF",
+    },
+    bg: {
+      title: "Excel анализ — таблици, табла и инструменти за съвместна работа (Част 3)",
+      summary:
+        "Структурирани референции, хистограма със слайсъри, топлинна карта със спарклайни, претеглена оценъчна таблица с редактируеми тегла, динамични масиви и калкулатор между листовете, който колега без технически опит може да ползва.",
+      type: "Учебно портфолио · Три учебни работни книги върху същия набор данни за 2023 г. · Не е клиентски проект.",
+      challenge:
+        "Да превърна набор от 32 672 обяви в инструменти, които човек без технически опит може да филтрира и използва, без да пипа формула.",
+      strategy:
+        "Данните са превърнати в Excel Tables със структурирани референции. Изградени са: хистограма с три слайсъра, две табла с условно форматиране (топлинна карта с COUNTIFS и спарклайни и претеглена таблица 45 / 40 / 15 с data bars и икони), списъци с динамични масиви UNIQUE / SORT и калкулатор с дефинирани имена, падащ списък и IFERROR.",
+      contribution:
+        "Изградих формулите, финалните табла и инструментите между листовете и проверих независимо всяко ключово число (повторно преброяване с COUNTIFS, преизчисляване на оценките, тестове на калкулатора с празен и грешно изписан вход).",
+      deliverables: [
+        "Доклад от 8 страници за три работни книги",
+        "Хистограма със слайсъри: Data Analyst + Full-time = 5 182 от 21 405 реда със заплата (24,2%)",
+        "Проследяване на обявите: 30 391 обяви за шест роли, връх през август (3 315), дъно през ноември (1 800)",
+        "Претеглена таблица: Data Scientist е №1 при теглата по подразбиране; при приоритет на заплащането 20 / 60 / 20 №1 става Senior Data Scientist",
+        "Списък с роли с динамични масиви и калкулатор за медианна заплата, защитен от грешки",
+      ],
+      evaluation:
+        "Числата описват само този набор данни. Теглата в оценъчната таблица са бизнес допускане, а не изведен факт, затова са в редактируеми клетки. Хистограмата ползва 21 405 реда със заплата, а Част 2 — 22 036; разликата от 631 реда е документирана, а не скрита, с препоръка за един източник на данни.",
+      evidence:
+        "Всички визуализации в PDF-а са заснети от реалните Excel файлове, не са макети; последната страница изброява независимите проверки.",
+      cta: "Виж PDF — Част 3",
+    },
+  },
 ];
 
 export function filterPortfolio(category: PortfolioCategory | "All") {

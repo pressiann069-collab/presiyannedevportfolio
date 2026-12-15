@@ -65,7 +65,9 @@ function ProjectDetail() {
             ? bg
               ? "Копирайтинг и креативни кампании"
               : "Copywriting & Creative Campaigns"
-            : "Data Analysis Portfolio — Parts 1 & 2"
+            : bg
+              ? "Портфолио анализ на данни · Excel серия"
+              : "Data Analysis Portfolio · Excel Series"
         }
         title={p.title}
         intro={p.summary}

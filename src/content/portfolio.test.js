@@ -40,6 +40,8 @@ describe("Portfolio integrity", () => {
       "sol-bor-ai-data-analysis",
       "excel-data-analysis-part-1",
       "excel-data-analysis-part-2",
+      "excel-data-analysis-part-4",
+      "excel-data-analysis-part-3",
     ]);
   });
   test("current German proficiency is A2 in both languages", () => {
