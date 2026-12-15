@@ -464,6 +464,66 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    slug: "excel-data-analysis-part-6",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 32672 },
+    pdf: file("projects/excel-data-analysis-part-6.pdf"),
+    metaDescription:
+      "Excel Power Query: four data sources (file, 12-file folder, 2.77M-row CSV, live web page), unpivot, Append, a FullOuter Merge and hand-written M steps, forming one ETL pipeline of 170,457 rows.",
+    en: {
+      title: "Excel Data Analysis — Power Query: Get, Transform, Append & Merge (Part 6)",
+      summary:
+        "Six Power Query workbooks read as one ETL pipeline: four data sources (a file, a 12-file folder, a 2.77M-row CSV and a live web page), unpivoting, Append, a FullOuter Merge and hand-written M steps, ending in a 170,457-row table.",
+      type: "Learning portfolio · Six supplied course workbooks with ready-built queries, verified and documented · Not a client project.",
+      challenge:
+        "Turn scattered files, a live web page and a multi-million-row CSV into one clean, combined table, and check that every row count reconciles.",
+      strategy:
+        "Trace each query step by step: Excel.Workbook, Folder.Files and Csv.Document imports, Web.BrowserContents for the S&P 500 table, a ×2,080 yearly-equivalent pay column, split-and-unpivot of the skills list, Table.Combine for twelve monthly files, a JoinKind.FullOuter merge on job_id and M steps with no ribbon button.",
+      contribution:
+        "All queries, output tables and PivotTables were already built in the supplied workbooks. My work was verifying and documenting them: re-checking every total, reconciling row counts across tasks, and writing the interpretation and limitations.",
+      deliverables: [
+        "10-page report covering six workbooks",
+        "Append: twelve monthly queries stack into 32,672 rows, matching Parts 2 and 4 exactly (August peak 3,554)",
+        "Unpivot: 167,270 skill mentions; the FullOuter Merge keeps 3,187 postings with no skills, giving 170,457 rows (167,270 + 3,187)",
+        "Pay: hourly × 2,080 trails the posted yearly salary in all 10 roles and all 12 months (average gap −$25,372)",
+        "Skills and pay: Python-tagged postings average $101,431, Word-tagged $83,008 (an $18,423 spread)",
+        "Live web query: 503 S&P 500 companies in 11 sectors from Wikipedia",
+      ],
+      evaluation:
+        "Figures describe this dataset only. Two skill summaries in the supplied files disagree by about four times, two January counts differ by 11 postings, and the combined pay column inherits a ≈$25K downward bias where it falls back to hourly pay. The S&P 500 table changes every time it is refreshed.",
+      evidence:
+        "The closing page of the PDF lists seven independent checks, all matching, and the limitations kept visible rather than adjusted.",
+      cta: "View Part 6 PDF",
+    },
+    bg: {
+      title: "Excel анализ — Power Query: импорт, трансформация, Append и Merge (Част 6)",
+      summary:
+        "Шест работни книги с Power Query, разгледани като един ETL процес: четири източника (файл, папка с 12 файла, CSV с 2,77 млн. реда и уеб страница на живо), unpivot, Append, FullOuter Merge и ръчно писани M стъпки, до таблица от 170 457 реда.",
+      type: "Учебно портфолио · Шест предоставени учебни работни книги с готови заявки, проверени и документирани · Не е клиентски проект.",
+      challenge:
+        "Да се превърнат разпръснати файлове, уеб страница на живо и CSV с милиони редове в една чиста, обединена таблица и да се провери, че всички бройки редове се съпоставят.",
+      strategy:
+        "Всяка заявка е проследена стъпка по стъпка: импорт с Excel.Workbook, Folder.Files и Csv.Document, Web.BrowserContents за таблицата S&P 500, колона с годишен еквивалент на заплащането (×2 080), разделяне и unpivot на списъка с умения, Table.Combine за дванадесет месечни файла, FullOuter Merge по job_id и M стъпки без бутон в менюто.",
+      contribution:
+        "Всички заявки, таблици и PivotTables бяха вече изградени в предоставените работни книги. Моята работа беше да ги проверя и документирам: повторна проверка на всяка сума, съпоставяне на бройките редове между задачите и написване на интерпретацията и ограниченията.",
+      deliverables: [
+        "Доклад от 10 страници за шест работни книги",
+        "Append: дванадесет месечни заявки дават 32 672 реда, точно колкото в Части 2 и 4 (връх през август: 3 554)",
+        "Unpivot: 167 270 споменавания на умения; FullOuter Merge запазва 3 187 обяви без умения, общо 170 457 реда (167 270 + 3 187)",
+        "Заплащане: почасовото × 2 080 е по-ниско от обявената годишна заплата във всичките 10 роли и 12 месеца (средна разлика −$25 372)",
+        "Умения и заплащане: обявите с Python са средно $101 431, с Word — $83 008 (разлика $18 423)",
+        "Заявка към уеб на живо: 503 компании от S&P 500 в 11 сектора от Wikipedia",
+      ],
+      evaluation:
+        "Числата описват само този набор данни. Две обобщения на уменията в предоставените файлове се разминават около четири пъти, два броя за януари се различават с 11 обяви, а комбинираната колона за заплащане носи изместване надолу от ≈$25K там, където се ползва почасовото заплащане. Таблицата S&P 500 се променя при всяко опресняване.",
+      evidence:
+        "Последната страница на PDF-а изброява седем независими проверки, всички съвпадащи, а ограниченията са оставени видими, а не коригирани.",
+      cta: "Виж PDF — Част 6",
+    },
+  },
+  {
     slug: "excel-data-analysis-part-5",
     date: "2026-12",
     category: "Data Analytics",
