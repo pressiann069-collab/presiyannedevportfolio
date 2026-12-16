@@ -1,3 +1,4 @@
+import { CoursivCertificates } from "@/components/CoursivCertificates";
 import { EducationPrograms } from "@/components/EducationPrograms";
 import { createFileRoute } from "@tanstack/react-router";
 import { useLang } from "@/components/LanguageContext";
@@ -59,6 +60,12 @@ function Certifications() {
             </Reveal>
           ))}
         </div>
+
+        <Reveal>
+          <div className="mt-12">
+            <CoursivCertificates />
+          </div>
+        </Reveal>
 
         <div className="mt-12 flex flex-wrap gap-3">
           <ButtonLink to="/projects" hash="case-studies" variant="ghost">
