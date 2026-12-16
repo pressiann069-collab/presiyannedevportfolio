@@ -13,7 +13,7 @@ export type CoursivItem = {
   length?: { en: string; bg: string };
 };
 export type CoursivFolder = {
-  key: "programs" | "challenges" | "business" | "social" | "marketing";
+  key: "programs" | "aiTools" | "challenges" | "business" | "social" | "marketing";
   title: { en: string; bg: string };
   items: CoursivItem[];
 };
@@ -42,6 +42,47 @@ export const coursivFolders: CoursivFolder[] = [
         issued: "2026-05-24",
         id: "XW5R4YSC",
         pdf: pdf("ai-mastery-program"),
+      },
+    ],
+  },
+  {
+    key: "aiTools",
+    title: { en: "AI Tools Mastery", bg: "Овладяване на AI инструменти" },
+    items: [
+      {
+        name: "Master of Stable Diffusion",
+        issued: "2026-08-27",
+        id: "XXUO6T5Q",
+        pdf: pdf("master-of-stable-diffusion"),
+        length: { en: "4 hours", bg: "4 часа" },
+      },
+      {
+        name: "Master of Claude Code",
+        issued: "2026-08-07",
+        id: "ZBUXNO3Q",
+        pdf: pdf("master-of-claude-code"),
+        length: { en: "2 hours", bg: "2 часа" },
+      },
+      {
+        name: "Master of Jasper AI",
+        issued: "2026-05-24",
+        id: "HNBGSEXZ",
+        pdf: pdf("master-of-jasper-ai"),
+        length: { en: "5 hours", bg: "5 часа" },
+      },
+      {
+        name: "Master of Midjourney",
+        issued: "2026-05-04",
+        id: "TDW5S3OA",
+        pdf: pdf("master-of-midjourney"),
+        length: { en: "6 hours", bg: "6 часа" },
+      },
+      {
+        name: "Master of Claude",
+        issued: "2026-04-23",
+        id: "c2aef50c-3c0e-483c-83d9-c2ed956e1f6c",
+        pdf: pdf("master-of-claude"),
+        length: { en: "5 hours", bg: "5 часа" },
       },
     ],
   },

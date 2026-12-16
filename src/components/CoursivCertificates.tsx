@@ -86,7 +86,7 @@ export function CoursivCertificates() {
                 >
                   <div>
                     <p className="text-sm font-medium text-foreground">{item.name}</p>
-                    <p className="mt-0.5 text-xs text-muted-foreground">
+                    <p className="mt-0.5 text-xs break-all text-muted-foreground">
                       Coursiv · {date(item.issued)}
                       {item.length ? ` · ${item.length[lang]}` : ""} · ID {item.id}
                     </p>
