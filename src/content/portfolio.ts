@@ -464,6 +464,66 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    slug: "excel-data-analysis-part-7",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 32672 },
+    pdf: file("projects/excel-data-analysis-part-7.pdf"),
+    metaDescription:
+      "Excel Power Pivot and DAX: a two-table Data Model, a Calendar table, CALCULATE, DIVIDE and CROSSFILTER on 32,672 job postings, plus a skills-per-job total that disagrees between two sheets.",
+    en: {
+      title: "Excel Data Analysis — Power Pivot & DAX (Part 7)",
+      summary:
+        "A two-table Data Model related on job_id, a Calendar dimension and 18 DAX measures (CALCULATE, DIVIDE, CROSSFILTER) on 32,672 postings, plus a skills-per-job ratio that two near-identical sheets report differently.",
+      type: "Learning portfolio · Five supplied course workbooks with a ready-built Data Model, verified and documented · Not a client project.",
+      challenge:
+        "Relate postings and skills without VLOOKUP, compare pay across filter contexts, and check that every ratio holds at every level of a PivotTable.",
+      strategy:
+        "Trace the Data Model (data_jobs_salary and data_jobs_skills related on job_id), compare implicit counts with named measures, use a Calendar table for weekday analysis, CALCULATE for US vs. non-US pay, DIVIDE for safe ratios and CROSSFILTER(Both) for pay per skill.",
+      contribution:
+        "Every Data Model, relationship, measure and PivotTable was already built in the supplied workbooks. My work was verifying and documenting them: recomputing totals, reconciling them with Part 6, and finding one discrepancy the supplied files never reconciled.",
+      deliverables: [
+        "8-page report covering five workbooks",
+        "Data Model totals: 32,672 jobs and 167,270 skill mentions, matching Part 6 exactly",
+        "Skills per job: 167,270 / 32,672 = 5.1; one sheet reports 5.2 at the Grand Total despite identical role ratios",
+        "CALCULATE: median pay $115,000 overall, $118,940 in the US, $111,175 outside it; Machine Learning Engineer swings most ($150,000 vs. $101,029)",
+        "Calendar table: postings peak on Wednesday (4,301) and are lowest on Sunday (1,112) in the 22,036-row salary subset",
+        "CROSSFILTER: Python-tagged postings have the highest median pay ($98,500), Word-tagged the lowest ($80,850)",
+      ],
+      evaluation:
+        "Figures describe this dataset only. Not every workbook uses the full 32,672 rows (the Calendar workbook uses the 22,036-row salary subset), skill-likelihood shares add up to 225% because a posting lists several skills, and a measure with CROSSFILTER(Both) counts different rows from one without it.",
+      evidence:
+        "The closing page of the PDF lists five independent checks, all matching, and the four limitations kept visible.",
+      cta: "View Part 7 PDF",
+    },
+    bg: {
+      title: "Excel анализ — Power Pivot и DAX (Част 7)",
+      summary:
+        "Модел на данни от две таблици, свързани по job_id, календарна таблица и 18 DAX мерки (CALCULATE, DIVIDE, CROSSFILTER) върху 32 672 обяви, плюс съотношение „умения на обява“, което два почти еднакви листа показват различно.",
+      type: "Учебно портфолио · Пет предоставени учебни работни книги с готов модел на данни, проверени и документирани · Не е клиентски проект.",
+      challenge:
+        "Да се свържат обявите и уменията без VLOOKUP, да се сравни заплащането в различен филтров контекст и да се провери, че всяко съотношение е вярно на всяко ниво на PivotTable.",
+      strategy:
+        "Проследен е моделът на данни (data_jobs_salary и data_jobs_skills, свързани по job_id), сравнени са автоматичните бройки с именувани мерки, използвана е календарна таблица за анализ по дни от седмицата, CALCULATE за заплащане в САЩ и извън тях, DIVIDE за безопасни съотношения и CROSSFILTER(Both) за заплащане по умение.",
+      contribution:
+        "Всички модели на данни, връзки, мерки и PivotTables бяха вече изградени в предоставените работни книги. Моята работа беше да ги проверя и документирам: повторно изчисляване на сумите, съпоставяне с Част 6 и откриване на едно разминаване, което предоставените файлове не изясняват.",
+      deliverables: [
+        "Доклад от 8 страници за пет работни книги",
+        "Суми в модела: 32 672 обяви и 167 270 споменавания на умения, точно като в Част 6",
+        "Умения на обява: 167 270 / 32 672 = 5,1; един лист показва 5,2 в общия ред при еднакви стойности по роли",
+        "CALCULATE: медианна заплата $115 000 общо, $118 940 в САЩ и $111 175 извън тях; най-голяма разлика при Machine Learning Engineer ($150 000 срещу $101 029)",
+        "Календарна таблица: най-много обяви в сряда (4 301), най-малко в неделя (1 112) в подмножеството от 22 036 реда със заплата",
+        "CROSSFILTER: обявите с Python имат най-висока медианна заплата ($98 500), с Word — най-ниска ($80 850)",
+      ],
+      evaluation:
+        "Числата описват само този набор данни. Не всяка работна книга ползва всичките 32 672 реда (календарната ползва подмножеството от 22 036 реда със заплата), дяловете по умения дават общо 225%, защото една обява изисква няколко умения, а мярка с CROSSFILTER(Both) брои различни редове от мярка без него.",
+      evidence:
+        "Последната страница на PDF-а изброява пет независими проверки, всички съвпадащи, и четирите ограничения, оставени видими.",
+      cta: "Виж PDF — Част 7",
+    },
+  },
+  {
     slug: "excel-data-analysis-part-6",
     date: "2026-12",
     category: "Data Analytics",
