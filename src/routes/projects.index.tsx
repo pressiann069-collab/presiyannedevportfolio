@@ -3,11 +3,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
 import { ClientWork } from "@/components/ClientWork";
+import { ExcelSeriesFolder } from "@/components/ExcelSeriesFolder";
 import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, PageHeader, Reveal, Section } from "@/components/primitives";
 import { Button } from "@/components/ui/button";
 import { en } from "@/content/en";
-import { portfolioProjects } from "@/content/portfolio";
+import { isExcelPart, portfolioProjects } from "@/content/portfolio";
 
 export const Route = createFileRoute("/projects/")({
   head: () => ({
@@ -167,9 +168,10 @@ function Projects() {
                       ))}
                   </div>
                 ) : null}
+                {g.id === "data" ? <ExcelSeriesFolder /> : null}
                 <div className="mt-6 grid gap-4 md:grid-cols-2">
                   {portfolioProjects
-                    .filter((p) => p.category === g.category)
+                    .filter((p) => p.category === g.category && !isExcelPart(p.slug))
                     .sort((x, y) => y.date.localeCompare(x.date))
                     .map((project) => {
                       const p = project[lang];

@@ -764,6 +764,10 @@ export const portfolioProjects: PortfolioProject[] = [
   },
 ];
 
+/** Excel Data Analysis series parts, shown together as one folder on the Projects page. */
+export const EXCEL_PART_PREFIX = "excel-data-analysis-part-";
+export const isExcelPart = (slug: string) => slug.startsWith(EXCEL_PART_PREFIX);
+
 export function filterPortfolio(category: PortfolioCategory | "All") {
   return category === "All"
     ? portfolioProjects
