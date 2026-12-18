@@ -165,7 +165,26 @@ export const coursivFolders: CoursivFolder[] = [
       },
     ],
   },
-  { key: "challenges", title: { en: "Challenges", bg: "Предизвикателства" }, items: [] },
+  {
+    key: "challenges",
+    title: { en: "Challenges", bg: "Предизвикателства" },
+    items: [
+      {
+        name: "2025 28-Day AI Challenge",
+        issued: "2026-08-23",
+        id: "VMJUCEZP",
+        pdf: pdf("2025-28-day-ai-challenge"),
+        length: { en: "28 days", bg: "28 дни" },
+      },
+      {
+        name: "7-Day Claude Beginner Challenge",
+        issued: "2026-08-06",
+        id: "KJ47KMR6",
+        pdf: pdf("7-day-claude-beginner-challenge"),
+        length: { en: "7 days", bg: "7 дни" },
+      },
+    ],
+  },
   { key: "business", title: { en: "Business Certificates", bg: "Бизнес сертификати" }, items: [] },
   {
     key: "social",
