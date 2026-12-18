@@ -74,6 +74,20 @@ export const coursivFolders: CoursivFolder[] = [
         length: { en: "4 hours", bg: "4 часа" },
       },
       {
+        name: "Master of DeepSeek",
+        issued: "2026-08-16",
+        id: "TKE3O4AQ",
+        pdf: pdf("master-of-deepseek"),
+        length: { en: "5 hours", bg: "5 часа" },
+      },
+      {
+        name: "Master of Gemini",
+        issued: "2026-08-11",
+        id: "YFRHCPJA",
+        pdf: pdf("master-of-gemini"),
+        length: { en: "4 hours", bg: "4 часа" },
+      },
+      {
         name: "Master of Claude Code",
         issued: "2026-08-07",
         id: "ZBUXNO3Q",
@@ -120,6 +134,13 @@ export const coursivFolders: CoursivFolder[] = [
         id: "JWZNMKKW",
         pdf: pdf("master-of-communicating-with-ai"),
         length: { en: "2 hours", bg: "2 часа" },
+      },
+      {
+        name: "Turbocharge Your Productivity with AI",
+        issued: "2026-08-02",
+        id: "JEWX2MLA",
+        pdf: pdf("turbocharge-your-productivity-with-ai"),
+        length: { en: "3 hours", bg: "3 часа" },
       },
       {
         name: "Land Jobs with AI",
