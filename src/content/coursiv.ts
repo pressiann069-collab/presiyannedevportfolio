@@ -11,9 +11,8 @@ export type CoursivItem = {
   id: string;
   pdf: string;
   length?: { en: string; bg: string };
-  /** For a program: the courses completed to earn it, as listed in the Coursiv app.
-   *  Lessons and hours only where the app screenshot shows them. */
-  courses?: { name: string; lessons?: number; hours?: number }[];
+  /** For a program: the courses completed to earn it, as listed in the Coursiv app. */
+  courses?: string[];
 };
 export type CoursivFolder = {
   key: "programs" | "aiTools" | "aiSkills" | "challenges" | "business" | "social" | "marketing";
@@ -34,11 +33,11 @@ export const coursivFolders: CoursivFolder[] = [
         id: "627MPIUJ",
         pdf: pdf("ai-content-social-media-program"),
         courses: [
-          { name: "Jasper AI", lessons: 10, hours: 5 },
-          { name: "Midjourney", lessons: 13, hours: 6 },
-          { name: "AI Copywriting", lessons: 12, hours: 4 },
-          { name: "AI Social Influence & Blogging", lessons: 10, hours: 4 },
-          { name: "AI in SMM", lessons: 10, hours: 4 },
+          "Jasper AI",
+          "Midjourney",
+          "AI Copywriting",
+          "AI Social Influence & Blogging",
+          "AI in SMM",
         ],
       },
       {
@@ -47,11 +46,11 @@ export const coursivFolders: CoursivFolder[] = [
         id: "WAO345ZF",
         pdf: pdf("claude-powered-smm-program"),
         courses: [
-          { name: "Claude", lessons: 10, hours: 5 },
-          { name: "AI in SMM", lessons: 10, hours: 4 },
-          { name: "AI Copywriting", lessons: 12, hours: 4 },
-          { name: "AI Social Influence & Blogging", lessons: 10, hours: 4 },
-          { name: "Marketing Your Business with AI" },
+          "Claude",
+          "AI in SMM",
+          "AI Copywriting",
+          "AI Social Influence & Blogging",
+          "Marketing Your Business with AI",
         ],
       },
       {
@@ -59,13 +58,7 @@ export const coursivFolders: CoursivFolder[] = [
         issued: "2026-05-24",
         id: "XW5R4YSC",
         pdf: pdf("ai-mastery-program"),
-        courses: [
-          { name: "ChatGPT", lessons: 13, hours: 6 },
-          { name: "Claude", lessons: 10, hours: 5 },
-          { name: "Jasper AI", lessons: 10, hours: 5 },
-          { name: "Midjourney", lessons: 13, hours: 6 },
-          { name: "Lovable", hours: 4 },
-        ],
+        courses: ["ChatGPT", "Claude", "Jasper AI", "Midjourney", "Lovable"],
       },
     ],
   },
