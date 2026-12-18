@@ -40,6 +40,7 @@ describe("Portfolio integrity", () => {
       "sol-bor-ai-data-analysis",
       "excel-data-analysis-part-1",
       "excel-data-analysis-part-2",
+      "excel-data-analysis-part-9",
       "excel-data-analysis-part-8",
       "excel-data-analysis-part-7",
       "excel-data-analysis-part-6",

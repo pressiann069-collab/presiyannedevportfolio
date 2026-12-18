@@ -464,6 +464,64 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    slug: "excel-data-analysis-part-9",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 32672 },
+    pdf: file("projects/excel-data-analysis-part-9.pdf"),
+    metaDescription:
+      "Excel capstone 2: Power Query, Power Pivot, DAX and PivotCharts answering four questions about skills and pay in 32,672 data-job postings, plus two discrepancies between the workbook's labels and its data.",
+    en: {
+      title: "Excel Data Analysis — Project 2: Skills, Pay and Four Questions (Part 9)",
+      summary:
+        "A second capstone: Power Query, Power Pivot, DAX and PivotCharts answer four questions (do more skills mean better pay, how pay differs by region, which skills matter most, and what the top 10 skills pay), and surface two discrepancies in the workbook's own labels.",
+      type: "Capstone project · One workbook, a 2-table Data Model and 9 DAX measures · Not a client project.",
+      challenge:
+        "Answer four plain-English questions from the project's README with one workbook: do more skills mean better pay, how does pay differ by region, what skills matter most, and what does each of the ten most common skills pay?",
+      strategy:
+        "Two Power Query queries feed a Data Model related on job_id; DAX measures (MEDIAN, DIVIDE, CALCULATE, CROSSFILTER) drive an XY scatter with a trendline, a US vs. non-US pay table, a skills bar chart and a combo column-and-marker chart of pay against likelihood.",
+      contribution:
+        "My own capstone project. The report documents the analysis as built and surfaces two discrepancies between what the workbook's labels claim and what its data shows.",
+      deliverables: [
+        "6-page report on one workbook",
+        "Skills vs. pay: the trend slopes upward (Senior Data Engineer: $147,500, 8.1 skills), but Senior Data Scientist pays the most ($155,000) with only 5.3 skills per posting",
+        "A measure with two meanings: the plain “Median Salary” carries a CROSSFILTER, so Cloud Engineer reads $197,500, above both its US ($115,000) and non-US ($89,100) figures",
+        "A chart titled “top skills of Data Nerds” is filtered to Data Engineer only (SQL 49%, Python 46%, AWS 30%)",
+        "Top 10 skills: Python pays most ($98,500) but appears in 29% of postings; SQL is the most common (52%) and pays fifth ($92,500)",
+      ],
+      evaluation:
+        "Figures describe this dataset only. Two job titles are missing from the regional table, three columns named “median salary” describe different sets of rows, and several measures are reused from Part 7 rather than built independently.",
+      evidence:
+        "The closing page of the PDF lists four independent checks, including matches with Part 7's figures, and the limitations kept visible.",
+      cta: "View Part 9 PDF",
+    },
+    bg: {
+      title: "Excel анализ — Проект 2: умения, заплащане и четири въпроса (Част 9)",
+      summary:
+        "Втори финален проект: Power Query, Power Pivot, DAX и PivotCharts отговарят на четири въпроса (повече умения ли означават по-високо заплащане, как се различава заплащането по региони, кои умения са най-важни и колко плащат топ 10 уменията) и показват две разминавания в етикетите на самата работна книга.",
+      type: "Финален проект · Една работна книга, модел на данни от 2 таблици и 9 DAX мерки · Не е клиентски проект.",
+      challenge:
+        "Да се отговори с една работна книга на четири въпроса от README на проекта: повече умения ли означават по-високо заплащане, как се различава заплащането по региони, кои умения са най-важни и колко плаща всяко от десетте най-търсени умения?",
+      strategy:
+        "Две заявки в Power Query захранват модел на данни, свързан по job_id; DAX мерки (MEDIAN, DIVIDE, CALCULATE, CROSSFILTER) стоят зад точкова диаграма с тренд, таблица за заплащането в САЩ и извън тях, бар диаграма на уменията и комбинирана диаграма заплащане срещу честота.",
+      contribution:
+        "Моят финален проект. Докладът документира анализа такъв, какъвто е изграден, и показва две разминавания между това, което твърдят етикетите в работната книга, и това, което показват данните.",
+      deliverables: [
+        "Доклад от 6 страници за една работна книга",
+        "Умения срещу заплащане: трендът е възходящ (Senior Data Engineer: $147 500, 8,1 умения), но Senior Data Scientist плаща най-много ($155 000) при само 5,3 умения на обява",
+        "Мярка с две значения: обикновената „Median Salary“ носи CROSSFILTER, затова Cloud Engineer показва $197 500 — над стойностите и за САЩ ($115 000), и извън тях ($89 100)",
+        "Диаграма със заглавие „топ уменията на Data Nerds“ е филтрирана само за Data Engineer (SQL 49%, Python 46%, AWS 30%)",
+        "Топ 10 умения: Python плаща най-много ($98 500), но е в 29% от обявите; SQL е най-честото (52%) и е пето по заплащане ($92 500)",
+      ],
+      evaluation:
+        "Числата описват само този набор данни. Две длъжности липсват от регионалната таблица, три колони с име „median salary“ описват различни редове, а няколко мерки са преизползвани от Част 7, а не изградени наново.",
+      evidence:
+        "Последната страница на PDF-а изброява четири независими проверки, включително съвпадения с числата от Част 7, и ограниченията, оставени видими.",
+      cta: "Виж PDF — Част 9",
+    },
+  },
+  {
     slug: "excel-data-analysis-part-8",
     date: "2026-12",
     category: "Data Analytics",
