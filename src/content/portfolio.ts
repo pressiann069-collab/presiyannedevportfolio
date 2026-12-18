@@ -464,6 +464,64 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    slug: "excel-data-analysis-part-8",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 32672 },
+    pdf: file("projects/excel-data-analysis-part-8.pdf"),
+    metaDescription:
+      "Excel capstone: a one-page interactive salary dashboard where three dropdowns drive a MEDIAN+IF array formula, two bar charts highlight the selection without VBA and a Filled Map shows pay in 112 countries.",
+    en: {
+      title: "Excel Data Analysis — Project 1: The Salary Dashboard (Part 8)",
+      summary:
+        "A one-page interactive dashboard: three dropdowns (job title, country, type) drive one MEDIAN+IF array formula, two bar charts highlight the selection without VBA, and a Filled Map shows median pay across 112 countries.",
+      type: "Capstone project · One workbook, one dashboard page plus five supporting sheets · Not a client project.",
+      challenge:
+        "Pull charts, array formulas and data validation together into one page where a user picks a job title, country and schedule type and sees the median salary straight away.",
+      strategy:
+        "One MEDIAN+IF array formula reads the three input cells through named ranges; UNIQUE, SORT and FILTER build clean dropdown lists from 32,672 rows (removing compound entries like “Full-time and Part-time”); two NA()-masked series highlight the selected bar; and the Filled Map is filtered by the job title and type inputs too.",
+      contribution:
+        "My own capstone dashboard. The report documents its design and includes a live test: the inputs were changed to two new combinations and the results checked against an independently written formula.",
+      deliverables: [
+        "7-page report on one dashboard workbook",
+        "Shipped view: Data Analyst / United States / Full-time = $90,000 median; Senior Data Scientist returns $155,000, the highest of the ten roles",
+        "Clean dropdowns: 10 job titles, 112 countries and exactly 5 schedule types after FILTER removes compound entries",
+        "Bar highlight without VBA: two series masked with NA(), so the selected role or type shows in a different colour",
+        "Live test: Data Scientist / India / Full-time = $114,008 and Senior Data Engineer / United Kingdom / Full-time = $147,500, both matching an independent recomputation",
+      ],
+      evaluation:
+        "Figures describe this dataset only. Countries with no matching postings show #NUM! on the map rather than a blank, Belarus's $400,000 is a single posting rather than a country average, one sheet header was never relabelled, and a Platform sheet is not wired into the dashboard.",
+      evidence:
+        "The closing page of the PDF lists four independent checks and the limitations kept visible.",
+      cta: "View Part 8 PDF",
+    },
+    bg: {
+      title: "Excel анализ — Проект 1: Табло за заплати (Част 8)",
+      summary:
+        "Интерактивно табло на една страница: три падащи менюта (длъжност, държава, вид заетост) управляват една MEDIAN+IF формула, две бар диаграми открояват избора без VBA, а карта показва медианната заплата в 112 държави.",
+      type: "Финален проект · Една работна книга, табло на една страница и пет помощни листа · Не е клиентски проект.",
+      challenge:
+        "Да се съберат диаграми, формули с масиви и валидиране на данни в една страница, където потребителят избира длъжност, държава и вид заетост и веднага вижда медианната заплата.",
+      strategy:
+        "Една MEDIAN+IF формула с масив чете трите клетки за избор чрез именувани диапазони; UNIQUE, SORT и FILTER създават чисти падащи списъци от 32 672 реда (махат съставни записи като „Full-time and Part-time“); две серии, маскирани с NA(), открояват избраната колона; а картата също се филтрира по длъжността и вида заетост.",
+      contribution:
+        "Моят финален проект — таблото е мое. Докладът документира дизайна му и включва тест на живо: изборът е сменен с две нови комбинации, а резултатите са проверени срещу независимо написана формула.",
+      deliverables: [
+        "Доклад от 7 страници за една работна книга с табло",
+        "Изглед по подразбиране: Data Analyst / САЩ / Full-time = медиана $90 000; Senior Data Scientist дава $155 000, най-високата от десетте роли",
+        "Чисти падащи менюта: 10 длъжности, 112 държави и точно 5 вида заетост, след като FILTER махне съставните записи",
+        "Открояване без VBA: две серии, маскирани с NA(), така че избраната роля или вид заетост е в различен цвят",
+        "Тест на живо: Data Scientist / Индия / Full-time = $114 008 и Senior Data Engineer / Великобритания / Full-time = $147 500, и двете съвпадат с независимо изчисление",
+      ],
+      evaluation:
+        "Числата описват само този набор данни. Държави без обяви за избора показват #NUM! на картата вместо празно поле, $400 000 за Беларус е една-единствена обява, а не средно за държавата, заглавието на един лист не е преименувано, а листът Platform не е свързан с таблото.",
+      evidence:
+        "Последната страница на PDF-а изброява четири независими проверки и ограниченията, оставени видими.",
+      cta: "Виж PDF — Част 8",
+    },
+  },
+  {
     slug: "excel-data-analysis-part-7",
     date: "2026-12",
     category: "Data Analytics",

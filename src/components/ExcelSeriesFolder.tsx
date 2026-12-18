@@ -30,8 +30,8 @@ export function ExcelSeriesFolder() {
             </span>
             <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
               {bg
-                ? "Един набор от 32 672 обяви за работа с данни за 2023 г., анализиран в Excel: от формулите до Power Pivot и DAX."
-                : "One 2023 dataset of 32,672 data-job postings analysed in Excel, from core formulas to Power Pivot and DAX."}
+                ? "Един набор от 32 672 обяви за работа с данни за 2023 г., анализиран в Excel: от формулите и Power Pivot до готово интерактивно табло за заплати."
+                : "One 2023 dataset of 32,672 data-job postings analysed in Excel, from core formulas and Power Pivot to a finished interactive salary dashboard."}
             </span>
           </span>
         </span>
