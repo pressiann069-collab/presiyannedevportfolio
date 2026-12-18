@@ -71,6 +71,13 @@ export const coursivFolders: CoursivFolder[] = [
         length: { en: "5 hours", bg: "5 часа" },
       },
       {
+        name: "Master of Lovable",
+        issued: "2026-05-15",
+        id: "VHNM6OZO",
+        pdf: pdf("master-of-lovable"),
+        length: { en: "4 hours", bg: "4 часа" },
+      },
+      {
         name: "Master of Midjourney",
         issued: "2026-05-04",
         id: "TDW5S3OA",
