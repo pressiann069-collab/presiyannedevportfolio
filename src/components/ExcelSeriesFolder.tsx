@@ -3,7 +3,7 @@ import { useLang } from "@/components/LanguageContext";
 import { ButtonLink } from "@/components/primitives";
 import { EXCEL_PART_PREFIX as PREFIX, isExcelPart, portfolioProjects } from "@/content/portfolio";
 
-/** Excel Data Analysis Parts 1–N as one collapsible folder: short description, PDF button,
+/** Excel Data Analysis Parts as one collapsible folder, newest part first: short description, PDF button,
  *  and the title links to the part's page on this site. */
 export function ExcelSeriesFolder() {
   const { lang } = useLang();
@@ -11,7 +11,7 @@ export function ExcelSeriesFolder() {
   const parts = portfolioProjects
     .filter((p) => isExcelPart(p.slug))
     .map((p) => ({ p, n: Number(p.slug.slice(PREFIX.length)) }))
-    .sort((a, b) => a.n - b.n);
+    .sort((a, b) => b.n - a.n); // newest (highest part) first
   if (!parts.length) return null;
 
   return (
