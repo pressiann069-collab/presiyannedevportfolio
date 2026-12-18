@@ -37,6 +37,13 @@ export function CoursivCertificates() {
   const bg = lang === "bg";
   const folders = coursivFolders.filter((f) => f.items.length > 0);
   if (!folders.length) return null;
+  // A course that also has its own "Master of …" certificate links to it.
+  const certByCourse = new Map(
+    coursivFolders
+      .flatMap((f) => f.items)
+      .filter((i) => i.name.startsWith("Master of "))
+      .map((i) => [i.name.slice("Master of ".length), i.pdf] as const),
+  );
   const total = folders.reduce((n, f) => n + f.items.length, 0);
   const date = (d: string) => {
     const [y, m, day] = d.split("-").map(Number);
@@ -94,6 +101,50 @@ export function CoursivCertificates() {
                   <ButtonLink href={item.pdf} variant="ghost">
                     {t.certifications.verify} →
                   </ButtonLink>
+                  {item.courses?.length ? (
+                    <details className="group/c w-full">
+                      <summary className="flex cursor-pointer list-none items-center gap-2 text-xs font-medium text-primary-soft [&::-webkit-details-marker]:hidden">
+                        <span aria-hidden className="transition-transform group-open/c:rotate-90">
+                          ▸
+                        </span>
+                        {bg
+                          ? `${item.courses.length} курса в програмата`
+                          : `${item.courses.length} courses in this program`}
+                      </summary>
+                      <ol className="mt-2 space-y-1.5 border-l border-border pl-4">
+                        {item.courses.map((c) => {
+                          const own = certByCourse.get(c.name);
+                          return (
+                            <li
+                              key={c.name}
+                              className="flex flex-wrap items-baseline gap-x-2 text-xs text-muted-foreground"
+                            >
+                              <span className="text-foreground/90">{c.name}</span>
+                              {c.lessons || c.hours ? (
+                                <span>
+                                  ·{" "}
+                                  {[
+                                    c.lessons ? `${c.lessons} ${bg ? "урока" : "lessons"}` : "",
+                                    c.hours ? `${c.hours} ${bg ? "часа" : "hours"}` : "",
+                                  ]
+                                    .filter(Boolean)
+                                    .join(" · ")}
+                                </span>
+                              ) : null}
+                              {own ? (
+                                <a
+                                  href={own}
+                                  className="rounded-full border border-primary/40 px-2 py-0.5 text-[10px] text-primary-soft hover:bg-primary/10"
+                                >
+                                  {bg ? "✓ отделен сертификат" : "✓ own certificate"}
+                                </a>
+                              ) : null}
+                            </li>
+                          );
+                        })}
+                      </ol>
+                    </details>
+                  ) : null}
                 </li>
               ))}
             </ul>

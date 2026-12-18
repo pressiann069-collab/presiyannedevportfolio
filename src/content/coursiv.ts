@@ -11,6 +11,9 @@ export type CoursivItem = {
   id: string;
   pdf: string;
   length?: { en: string; bg: string };
+  /** For a program: the courses completed to earn it, as listed in the Coursiv app.
+   *  Lessons and hours only where the app screenshot shows them. */
+  courses?: { name: string; lessons?: number; hours?: number }[];
 };
 export type CoursivFolder = {
   key: "programs" | "aiTools" | "aiSkills" | "challenges" | "business" | "social" | "marketing";
@@ -30,18 +33,39 @@ export const coursivFolders: CoursivFolder[] = [
         issued: "2026-08-25",
         id: "627MPIUJ",
         pdf: pdf("ai-content-social-media-program"),
+        courses: [
+          { name: "Jasper AI", lessons: 10, hours: 5 },
+          { name: "Midjourney", lessons: 13, hours: 6 },
+          { name: "AI Copywriting", lessons: 12, hours: 4 },
+          { name: "AI Social Influence & Blogging", lessons: 10, hours: 4 },
+          { name: "AI in SMM", lessons: 10, hours: 4 },
+        ],
       },
       {
         name: "Claude-Powered SMM Program",
         issued: "2026-08-25",
         id: "WAO345ZF",
         pdf: pdf("claude-powered-smm-program"),
+        courses: [
+          { name: "Claude", lessons: 10, hours: 5 },
+          { name: "AI in SMM", lessons: 10, hours: 4 },
+          { name: "AI Copywriting", lessons: 12, hours: 4 },
+          { name: "AI Social Influence & Blogging", lessons: 10, hours: 4 },
+          { name: "Marketing Your Business with AI" },
+        ],
       },
       {
         name: "AI Mastery Certificate Program",
         issued: "2026-05-24",
         id: "XW5R4YSC",
         pdf: pdf("ai-mastery-program"),
+        courses: [
+          { name: "ChatGPT", lessons: 13, hours: 6 },
+          { name: "Claude", lessons: 10, hours: 5 },
+          { name: "Jasper AI", lessons: 10, hours: 5 },
+          { name: "Midjourney", lessons: 13, hours: 6 },
+          { name: "Lovable", hours: 4 },
+        ],
       },
     ],
   },
