@@ -13,7 +13,7 @@ export type CoursivItem = {
   length?: { en: string; bg: string };
 };
 export type CoursivFolder = {
-  key: "programs" | "aiTools" | "challenges" | "business" | "social" | "marketing";
+  key: "programs" | "aiTools" | "aiSkills" | "challenges" | "business" | "social" | "marketing";
   title: { en: string; bg: string };
   items: CoursivItem[];
 };
@@ -90,6 +90,40 @@ export const coursivFolders: CoursivFolder[] = [
         id: "c2aef50c-3c0e-483c-83d9-c2ed956e1f6c",
         pdf: pdf("master-of-claude"),
         length: { en: "5 hours", bg: "5 часа" },
+      },
+    ],
+  },
+  {
+    key: "aiSkills",
+    title: { en: "Skills with AI", bg: "Умения с AI" },
+    items: [
+      {
+        name: "Master of Communicating with AI",
+        issued: "2026-08-06",
+        id: "JWZNMKKW",
+        pdf: pdf("master-of-communicating-with-ai"),
+        length: { en: "2 hours", bg: "2 часа" },
+      },
+      {
+        name: "Land Jobs with AI",
+        issued: "2026-07-31",
+        id: "F5PUJWID",
+        pdf: pdf("land-jobs-with-ai"),
+        length: { en: "2 hours", bg: "2 часа" },
+      },
+      {
+        name: "Build a Strong Portfolio with AI",
+        issued: "2026-07-30",
+        id: "2GBIQJJB",
+        pdf: pdf("build-a-strong-portfolio-with-ai"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
+        name: "Managing Personal Finances with AI",
+        issued: "2026-07-12",
+        id: "HSL45WUH",
+        pdf: pdf("managing-personal-finances-with-ai"),
+        length: { en: "3 hours", bg: "3 часа" },
       },
     ],
   },
