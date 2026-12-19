@@ -24,10 +24,28 @@ export function ClientWork({ className }: { className?: string }) {
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
           {t.home.clients.body}
         </p>
-        <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+        <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {t.home.clients.items.map((c) => (
             <li key={c.name} className="rounded-lg border border-border bg-surface p-4">
-              <p className="text-sm font-semibold">{c.name}</p>
+              {c.tag ? (
+                <span className="label-mono mb-2 inline-block rounded-full border border-primary/40 px-2 py-0.5 text-primary-soft">
+                  {c.tag}
+                </span>
+              ) : null}
+              <p className="text-sm font-semibold">
+                {c.url ? (
+                  <a
+                    href={c.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="underline-offset-4 hover:text-primary-soft hover:underline"
+                  >
+                    {c.name} ↗
+                  </a>
+                ) : (
+                  c.name
+                )}
+              </p>
               <p className="mt-1 text-xs text-muted-foreground">
                 {[c.industry, c.period].filter(Boolean).join(" · ")}
               </p>

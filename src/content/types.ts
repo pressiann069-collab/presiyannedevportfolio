@@ -122,7 +122,15 @@ export type Dict = {
       title: string;
       body: string;
       note: string;
-      items: { name: string; industry: string; scope: string; period: string }[];
+      items: {
+        name: string;
+        industry: string;
+        scope: string;
+        period: string;
+        /** Marks an own project (e.g. personal brand) shown next to clients, not counted as one. */
+        tag?: string;
+        url?: string;
+      }[];
     };
     learning: { label: string; title: string; body: string; items: string[] };
     finalCta: { title: string; body: string };

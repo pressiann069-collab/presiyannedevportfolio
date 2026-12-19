@@ -97,8 +97,8 @@ export const en: Dict = {
     projects: { label: "Initiative", title: "What I'm Building" },
     clients: {
       label: "Current client work",
-      title: "Social Media Management & Content — 2 active clients",
-      body: "Alongside the case studies, I currently manage social media and create content for two companies — planning, content production and community management on their channels.",
+      title: "Social Media Management & Content — 2 active clients + my personal brand",
+      body: "Alongside the case studies, I currently manage social media and create content for two companies — planning, content production and community management on their channels — and run my own personal brand.",
       note: "",
       items: [
         {
@@ -112,6 +112,14 @@ export const en: Dict = {
           industry: "",
           scope: "Social media management & content",
           period: "Present",
+        },
+        {
+          name: "@_press.nedev_",
+          industry: "",
+          scope: "Content creation & social media for my own brand",
+          period: "Present",
+          tag: "Personal brand",
+          url: "https://www.instagram.com/_press.nedev_/",
         },
       ],
     },
