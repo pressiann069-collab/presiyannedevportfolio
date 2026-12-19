@@ -1,16 +1,18 @@
 import { Link } from "@tanstack/react-router";
 import { useLang } from "@/components/LanguageContext";
 import { ButtonLink } from "@/components/primitives";
-import { EXCEL_PART_PREFIX as PREFIX, isExcelPart, portfolioProjects } from "@/content/portfolio";
+import { EXCEL_PART_PREFIX, POWER_BI_PART_PREFIX, portfolioProjects } from "@/content/portfolio";
 
-/** Excel Data Analysis Parts as one collapsible folder, newest part first: short description, PDF button,
- *  and the title links to the part's page on this site. */
-export function ExcelSeriesFolder() {
+type Text = { en: string; bg: string };
+
+/** A series (e.g. Excel or Power BI parts) as one collapsible folder, newest part first:
+ *  short description, PDF button, and the title links to the part's page on this site. */
+function SeriesFolder({ prefix, title, intro }: { prefix: string; title: Text; intro: Text }) {
   const { lang } = useLang();
   const bg = lang === "bg";
   const parts = portfolioProjects
-    .filter((p) => isExcelPart(p.slug))
-    .map((p) => ({ p, n: Number(p.slug.slice(PREFIX.length)) }))
+    .filter((p) => p.slug.startsWith(prefix))
+    .map((p) => ({ p, n: Number(p.slug.slice(prefix.length)) }))
     .sort((a, b) => b.n - a.n); // newest (highest part) first
   if (!parts.length) return null;
 
@@ -25,18 +27,16 @@ export function ExcelSeriesFolder() {
             ▸
           </span>
           <span>
-            <span className="block text-lg font-semibold text-foreground">
-              {bg ? "Excel анализ на данни — серия" : "Excel Data Analysis Series"}
-            </span>
+            <span className="block text-lg font-semibold text-foreground">{title[lang]}</span>
             <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
-              {bg
-                ? "Един набор от 32 672 обяви за работа с данни за 2023 г., анализиран в Excel: от формулите и Power Pivot до готово интерактивно табло за заплати."
-                : "One 2023 dataset of 32,672 data-job postings analysed in Excel, from core formulas and Power Pivot to a finished interactive salary dashboard."}
+              {intro[lang]}
             </span>
           </span>
         </span>
         <span className="rounded-full border border-border px-2.5 py-0.5 font-mono text-xs text-muted-foreground">
-          {bg ? `${parts.length} части` : `${parts.length} parts`}
+          {bg
+            ? `${parts.length} ${parts.length === 1 ? "част" : "части"}`
+            : `${parts.length} ${parts.length === 1 ? "part" : "parts"}`}
         </span>
       </summary>
       <ol className="divide-y divide-border/70 border-t border-border/70">
@@ -69,5 +69,31 @@ export function ExcelSeriesFolder() {
         })}
       </ol>
     </details>
+  );
+}
+
+export function ExcelSeriesFolder() {
+  return (
+    <SeriesFolder
+      prefix={EXCEL_PART_PREFIX}
+      title={{ en: "Excel Data Analysis Series", bg: "Excel анализ на данни — серия" }}
+      intro={{
+        en: "One 2023 dataset of 32,672 data-job postings analysed in Excel, from core formulas and Power Pivot to two finished capstone projects.",
+        bg: "Един набор от 32 672 обяви за работа с данни за 2023 г., анализиран в Excel: от формулите и Power Pivot до два готови финални проекта.",
+      }}
+    />
+  );
+}
+
+export function PowerBiSeriesFolder() {
+  return (
+    <SeriesFolder
+      prefix={POWER_BI_PART_PREFIX}
+      title={{ en: "Power BI Data Analysis Series", bg: "Power BI анализ на данни — серия" }}
+      intro={{
+        en: "The same job-postings analysis scaled up in Power BI: 478,895 postings from 2024, a star-schema model, DAX measures and executive dashboards.",
+        bg: "Същият анализ на обявите, разширен в Power BI: 478 895 обяви за 2024 г., звезден модел, DAX мерки и табла за ръководство.",
+      }}
+    />
   );
 }

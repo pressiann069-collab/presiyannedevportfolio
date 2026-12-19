@@ -464,6 +464,64 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    slug: "power-bi-data-analysis-part-1",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 478895 },
+    pdf: file("projects/power-bi-data-analysis-part-1.pdf"),
+    metaDescription:
+      "Power BI: a star-schema model of 478,895 data-job postings from 2024, DAX measures tested in the query view, a data-quality audit and a one-page executive dashboard of demand and pay.",
+    en: {
+      title: "Power BI Data Analysis — From Spreadsheet to Interactive Report (Part 1)",
+      summary:
+        "The job-postings analysis moves from Excel to Power BI: a star schema of 478,895 postings from 2024, DAX measures tested in the query view, a data-quality audit that fixed two broken KPIs, and a one-page executive dashboard.",
+      type: "Power BI learning portfolio · Two .pbix files, 2024 job-postings extract · Not a client project.",
+      challenge:
+        "How big is the data-jobs market, what does it pay and where is the demand, with numbers a stakeholder can trace, audit and refresh?",
+      strategy:
+        "Prototype measures in the DAX query view, rebuild a flat 17-column table as a star schema (one fact table, three dimensions) in Power Query, add a DAX date table, replace implicit aggregations with a named measure pack, fix the “Sudan” location anomaly with one documented rule, and redesign the dashboard around three questions.",
+      contribution:
+        "Built the star schema, the Power Query cleaning, the DAX measure pack and the redesigned dashboard, and audited the original KPI card.",
+      deliverables: [
+        "13-page report covering two .pbix files",
+        "Star schema: fact_job_postings (478,895 rows) with dim_job_title, dim_country and dim_date",
+        "Data-quality audit: the original “Job Count” card showed a job title instead of 339,524, and the “average” salary was a $1.73 billion sum instead of $115,536",
+        "Location cleaning: 7,310 postings tagged “Sudan” were US jobs; after cleaning the US holds 33.3% of demand and Sudan 28 postings",
+        "Pay: median yearly salary $110,000 ($5,536 below the mean), interquartile band $81K–$139K; Data Engineer is the largest role (38.0%)",
+      ],
+      evaluation:
+        "Figures describe this 2024 extract only. Just 4.4% of postings publish a yearly salary and 87.6% of those are US postings, so the pay KPIs are effectively US benchmarks; 0.8% of in-scope postings stay unresolved by location; the 4-row Salary_Data table is illustrative.",
+      evidence:
+        "The PDF documents every Power Query step, the DAX measures and date table, and a closing page with methodology, limitations and next steps.",
+      cta: "View Part 1 PDF",
+    },
+    bg: {
+      title: "Power BI анализ на данни — от таблица до интерактивен отчет (Част 1)",
+      summary:
+        "Анализът на обявите за работа преминава от Excel в Power BI: звезден модел от 478 895 обяви за 2024 г., DAX мерки, тествани в DAX query view, одит на данните, поправил два грешни KPI, и табло за ръководство на една страница.",
+      type: "Учебно портфолио по Power BI · Два .pbix файла, извадка от обяви за 2024 г. · Не е клиентски проект.",
+      challenge:
+        "Колко голям е пазарът на работа с данни, колко плаща и къде е търсенето — с числа, които всеки може да проследи, провери и опресни?",
+      strategy:
+        "Мерките са тествани първо в DAX query view; плоска таблица от 17 колони е преработена в звезден модел (една таблица с факти и три измерения) в Power Query; добавена е DAX календарна таблица; автоматичните агрегации са заменени с именувани мерки; аномалията „Sudan“ е поправена с едно документирано правило; таблото е преработено около три въпроса.",
+      contribution:
+        "Изградих звездния модел, почистването в Power Query, пакета DAX мерки и новото табло и одитирах оригиналната KPI карта.",
+      deliverables: [
+        "Доклад от 13 страници за два .pbix файла",
+        "Звезден модел: fact_job_postings (478 895 реда) с dim_job_title, dim_country и dim_date",
+        "Одит на данните: оригиналната карта „Job Count“ показваше длъжност вместо 339 524, а „средната“ заплата беше сума от $1,73 млрд. вместо $115 536",
+        "Почистване на локациите: 7 310 обяви с „Sudan“ се оказаха в САЩ; след почистването САЩ държат 33,3% от търсенето, а Судан — 28 обяви",
+        "Заплащане: медианна годишна заплата $110 000 ($5 536 под средната), междуквартилен диапазон $81K–$139K; Data Engineer е най-голямата роля (38,0%)",
+      ],
+      evaluation:
+        "Числата описват само тази извадка за 2024 г. Само 4,4% от обявите показват годишна заплата, а 87,6% от тях са в САЩ, така че KPI-тата за заплати на практика са за САЩ; 0,8% от обявите остават без определена държава; таблицата Salary_Data от 4 реда е само илюстративна.",
+      evidence:
+        "PDF-ът документира всяка стъпка в Power Query, DAX мерките и календарната таблица, плюс заключителна страница с методология, ограничения и следващи стъпки.",
+      cta: "Виж PDF — Част 1",
+    },
+  },
+  {
     slug: "excel-data-analysis-part-9",
     date: "2026-12",
     category: "Data Analytics",
@@ -882,7 +940,11 @@ export const portfolioProjects: PortfolioProject[] = [
 
 /** Excel Data Analysis series parts, shown together as one folder on the Projects page. */
 export const EXCEL_PART_PREFIX = "excel-data-analysis-part-";
+export const POWER_BI_PART_PREFIX = "power-bi-data-analysis-part-";
 export const isExcelPart = (slug: string) => slug.startsWith(EXCEL_PART_PREFIX);
+export const isPowerBiPart = (slug: string) => slug.startsWith(POWER_BI_PART_PREFIX);
+/** Parts of a series are shown inside their series folder, not as separate cards. */
+export const isSeriesPart = (slug: string) => isExcelPart(slug) || isPowerBiPart(slug);
 
 export function filterPortfolio(category: PortfolioCategory | "All") {
   return category === "All"
