@@ -24,7 +24,7 @@ export function ClientWork({ className }: { className?: string }) {
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
           {t.home.clients.body}
         </p>
-        <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+        <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {t.home.clients.items.map((c) => (
             <li key={c.name} className="rounded-lg border border-border bg-surface p-4">
               {c.tag ? (

@@ -96,11 +96,23 @@ export const en: Dict = {
     },
     projects: { label: "Initiative", title: "What I'm Building" },
     clients: {
-      label: "Current work",
-      title: "Social Media & Content — my personal brand",
-      body: "Alongside the case studies, I create content and run social media for my own brand. My freelance strategy work for Digistart and Andvel is listed under Experience in my CV.",
+      label: "Current client work",
+      title: "Social Media & Content — 2 active clients + my personal brand",
+      body: "I work with CSKA Armwrestling and the Bulgarian Armwrestling Federation on short-form video content, and I run my own personal brand. My earlier freelance strategy work for Digistart and Andvel is listed under Experience in my CV.",
       note: "",
       items: [
+        {
+          name: "CSKA Armwrestling",
+          industry: "Sport · armwrestling club",
+          scope: "Short-form video content strategy",
+          period: "Dec 2026 – Present",
+        },
+        {
+          name: "Bulgarian Armwrestling Federation",
+          industry: "Sport · national federation",
+          scope: "Short-form video content strategy",
+          period: "Dec 2026 – Present",
+        },
         {
           name: "@_press.nedev_",
           industry: "",

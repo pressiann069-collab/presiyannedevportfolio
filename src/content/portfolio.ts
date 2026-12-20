@@ -143,22 +143,22 @@ export const portfolioProjects: PortfolioProject[] = [
     date: "2026-12",
     category: "Copywriting",
     speculative: true,
-    badge: { en: "Sent · Awaiting reply", bg: "Изпратено · Очаква отговор" },
+    badge: { en: "Agreed · Pilot starting", bg: "Договорено · Стартира пилот" },
     pdf: file("projects/cska-armwrestling-90-videos.pdf"),
     metaDescription:
-      "A 90-video short-form content plan for CSKA Armwrestling and Bulgarian Armwrestling: four-week pilot, shooting sheets, an inquiry process from comment to first practice and a sponsor mini-offer. Proposal sent to CSKA, awaiting reply; no results claimed.",
+      "A 90-video short-form content plan for CSKA Armwrestling and Bulgarian Armwrestling: four-week pilot, shooting sheets, an inquiry process from comment to first practice and a sponsor mini-offer. Agreed with CSKA in December 2026; the pilot is starting, so no results are claimed yet.",
     en: {
       title: "CSKA Armwrestling — 90 Short-Form Videos",
       summary:
         "A short-form content plan for CSKA Armwrestling and the Bulgarian Armwrestling profile: 90 video ideas in 11 rubrics, a four-week pilot with eight shooting sheets, a comment-to-first-practice inquiry process and a three-package sponsor offer.",
-      type: "Short-form content strategy · Working plan v2.1 · Sent to CSKA, awaiting their reply; the pilot has not been filmed yet.",
+      type: "Short-form content strategy · Working plan v2.1 · Agreed with CSKA in December 2026; the pilot is starting.",
       cta: "View Plan PDF",
     },
     bg: {
       title: "ЦСКА Армрестлинг — 90 кратки видеа",
       summary:
         "План за кратко видео съдържание за ЦСКА Армрестлинг и профила Bulgarian Armwrestling: 90 идеи в 11 рубрики, четириседмичен пилот с осем сценария за снимане, процес от коментар до първа тренировка и спонсорска оферта с три пакета.",
-      type: "Стратегия за кратко видео · Работен план v2.1 · Изпратено на ЦСКА, очаква отговор; пилотът още не е заснет.",
+      type: "Стратегия за кратко видео · Работен план v2.1 · Договорено с ЦСКА през декември 2026 г.; пилотът стартира.",
       cta: "Виж плана (PDF)",
     },
     study: cskaStudy,
