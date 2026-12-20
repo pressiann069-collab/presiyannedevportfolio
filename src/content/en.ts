@@ -96,23 +96,11 @@ export const en: Dict = {
     },
     projects: { label: "Initiative", title: "What I'm Building" },
     clients: {
-      label: "Current client work",
-      title: "Social Media Management & Content — 2 active clients + my personal brand",
-      body: "Alongside the case studies, I currently manage social media and create content for two companies — planning, content production and community management on their channels — and run my own personal brand.",
+      label: "Current work",
+      title: "Social Media & Content — my personal brand",
+      body: "Alongside the case studies, I create content and run social media for my own brand. My freelance strategy work for Digistart and Andvel is listed under Experience in my CV.",
       note: "",
       items: [
-        {
-          name: "Digistart",
-          industry: "",
-          scope: "Social media management & content",
-          period: "Present",
-        },
-        {
-          name: "Andvel",
-          industry: "",
-          scope: "Social media management & content",
-          period: "Present",
-        },
         {
           name: "@_press.nedev_",
           industry: "",
@@ -1217,6 +1205,14 @@ export const en: Dict = {
     ],
     experienceTitle: "Experience",
     experience: [
+      {
+        role: "Freelance Social Media Strategist",
+        org: "Freelance — Digistart, Andvel",
+        period: "Nov 2026 – Dec 2026",
+        place: "Sofia, Bulgaria",
+        hard: "1-month engagement: social media strategy for 2 client companies · Content planning & production · Community management · Strategy handed over so both teams now run it themselves",
+        soft: "Client communication · Ownership · Strategic thinking",
+      },
       {
         role: "Digital Marketing Projects",
         org: "Independent Projects",
