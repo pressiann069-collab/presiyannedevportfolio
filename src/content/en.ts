@@ -1206,20 +1206,20 @@ export const en: Dict = {
     experienceTitle: "Experience",
     experience: [
       {
-        role: "Freelance Social Media Strategist",
-        org: "Freelance — Digistart, Andvel",
-        period: "Nov 2026 – Dec 2026",
-        place: "Sofia, Bulgaria",
-        hard: "1-month engagement: social media strategy for 2 client companies · Content planning & production · Community management · Strategy handed over so both teams now run it themselves",
-        soft: "Client communication · Ownership · Strategic thinking",
-      },
-      {
         role: "Digital Marketing Projects",
         org: "Independent Projects",
         period: "Jan 2026 – Present",
         place: "Sofia, Bulgaria",
         hard: "SEO strategy (Glamira) · Google Ads strategy (Praktiker) · Email marketing in Brevo · Content strategy · GA4 analysis",
         soft: "Strategic thinking · Customer focus · Self-directed learning",
+      },
+      {
+        role: "Freelance Social Media Strategist",
+        org: "Freelance — Digistart, Andvel",
+        period: "Nov 2026 – Dec 2026",
+        place: "Sofia, Bulgaria",
+        hard: "1-month engagement: social media strategy for 2 client companies · Content planning & production · Community management · Strategy handed over so both teams now run it themselves",
+        soft: "Client communication · Ownership · Strategic thinking",
       },
       {
         role: "Economist",
