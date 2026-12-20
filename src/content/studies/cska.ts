@@ -4,11 +4,11 @@ import type { StudyPage } from "./solBor";
 // It is a proposal: the pilot-results table in the PDF is still blank, so no results are claimed.
 
 const en: StudyPage = {
-  eyebrow: "Short-Form Content Strategy · Proposal",
+  eyebrow: "Short-Form Content Strategy · Sent to CSKA",
   subtitle:
     "A 90-video short-form plan for CSKA Armwrestling and the Bulgarian Armwrestling profile: a four-week pilot, shoot-ready sheets, an inquiry process that turns comments into first practices, and a sponsor mini-offer.",
   status:
-    "Status: proposal (working plan v2.1). The four-week pilot has not been filmed yet and the pilot-results table in the PDF is still empty, so no views, members or sponsor results are claimed.",
+    "Status: proposal sent to CSKA, awaiting their reply (working plan v2.1). The four-week pilot has not been filmed yet and the pilot-results table in the PDF is still empty, so no views, members or sponsor results are claimed.",
   meta: [
     ["Role", "Content strategy, scriptwriting, production plan"],
     ["For", "CSKA Armwrestling × Bulgarian Armwrestling"],
@@ -200,11 +200,11 @@ const en: StudyPage = {
 };
 
 const bg: StudyPage = {
-  eyebrow: "Стратегия за кратко видео съдържание · Предложение",
+  eyebrow: "Стратегия за кратко видео съдържание · Изпратено на ЦСКА",
   subtitle:
     "План за 90 кратки видеа за ЦСКА Армрестлинг и профила Bulgarian Armwrestling: четириседмичен пилот, готови сценарии за снимане, процес, който превръща коментарите в първи тренировки, и мини оферта за спонсори.",
   status:
-    "Статус: предложение (работен план v2.1). Четириседмичният пилот още не е заснет, а таблицата с резултатите в PDF-а е празна, така че не се твърдят гледания, нови членове или спонсорски резултати.",
+    "Статус: предложението е изпратено на ЦСКА и очаква отговор (работен план v2.1). Четириседмичният пилот още не е заснет, а таблицата с резултатите в PDF-а е празна, така че не се твърдят гледания, нови членове или спонсорски резултати.",
   meta: [
     ["Роля", "Контент стратегия, сценарии, продукционен план"],
     ["За", "ЦСКА Армрестлинг × Bulgarian Armwrestling"],
