@@ -25,7 +25,7 @@ export const Route = createFileRoute("/projects/")({
 });
 
 // One page for all work. Sections and items are ordered newest first.
-const filters = ["all", "case-studies", "video", "copywriting", "ai", "data"] as const;
+const filters = ["all", "case-studies", "decisions", "video", "copywriting", "ai", "data"] as const;
 type Filter = (typeof filters)[number];
 
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -45,6 +45,7 @@ function Projects() {
     ? {
         all: "Всички",
         "case-studies": "Дигитален маркетинг",
+        decisions: "Бизнес решения",
         video: "Видео",
         copywriting: "Копирайтинг",
         ai: "Проекти с AI",
@@ -53,6 +54,7 @@ function Projects() {
     : {
         all: "All",
         "case-studies": "Digital Marketing",
+        decisions: "Business Decisions",
         video: "Video",
         copywriting: "Copywriting",
         ai: "AI Projects",
@@ -60,6 +62,11 @@ function Projects() {
       };
 
   const groups = [
+    {
+      id: "decisions" as const,
+      category: "Business Decisions",
+      title: isBg ? "Бизнес решения" : "Business Decisions",
+    },
     {
       id: "video" as const,
       category: "Video Editing",
@@ -104,6 +111,7 @@ function Projects() {
     .sort(
       (a, b) =>
         Number(b.id === "case-studies") - Number(a.id === "case-studies") ||
+        Number(b.id === "decisions") - Number(a.id === "decisions") ||
         Number(a.id === "data") - Number(b.id === "data") ||
         b.newest.localeCompare(a.newest),
     );

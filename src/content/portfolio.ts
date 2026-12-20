@@ -4,6 +4,7 @@ export const portfolioCategories = [
   "Copywriting",
   "AI/Automation",
   "Video Editing",
+  "Business Decisions",
 ] as const;
 export type PortfolioCategory = (typeof portfolioCategories)[number];
 import type { VideoCase } from "./videoCase";
@@ -15,6 +16,7 @@ import { aiAutomationStudy, aiPrivacyStudy, promptEngineeringStudy } from "./stu
 import { aiBrandMediaStudy, funnelAuditStudy } from "./studies/aiMediaResearch";
 import { thePactStudy } from "./studies/thePact";
 import { cskaStudy } from "./studies/cska";
+import { businessDecision001 } from "./studies/businessDecisions";
 
 /** Text shown on the Projects page card. */
 export type CardCopy = {
@@ -85,6 +87,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж кейс стъдито",
     },
     video: capcutVideoCase,
+  },
+  {
+    slug: "business-decision-001-january-sales",
+    date: "2026-12",
+    category: "Business Decisions",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/business-decision-001-january-sales.pdf"),
+    metaDescription:
+      "Business Decisions, Case 001: a butcher shop's January sales fell 35% and the owner blames the ads. How I would handle the call, what I would check first and the next decision. A simulation.",
+    en: {
+      title: "Case 001 — January Sales Fell 35%. Now What?",
+      summary:
+        "An owner blames the ads after a slow January he was warned about. My decision: mention the forecast once, ask what the 35% is measured against, split revenue into orders and order value, and propose a capped November test judged on profit.",
+      type: "Client communication · Marketing & client management · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 001 — продажбите през януари паднаха с 35%. И сега какво?",
+      summary:
+        "Собственик обвинява рекламите за слаб януари, за който е бил предупреден. Моето решение: споменавам прогнозата веднъж, питам спрямо какво са 35%, разделям приходите на брой поръчки и стойност и предлагам тест през ноември с таван на разходите, оценен по печалбата.",
+      type: "Комуникация с клиента · Маркетинг и работа с клиенти · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision001,
   },
   {
     slug: "cska-armwrestling-90-videos",
