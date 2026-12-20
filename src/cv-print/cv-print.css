@@ -59,7 +59,7 @@ h1 {
   flex-shrink: 0;
 }
 section {
-  margin-top: 4.5mm;
+  margin-top: 3.6mm;
 }
 h2 {
   margin: 0 0 1.8mm;
@@ -83,7 +83,7 @@ p {
   margin: 0 0 1.2mm;
 }
 .item {
-  margin-bottom: 2.4mm;
+  margin-bottom: 1.8mm;
   break-inside: avoid;
 }
 .row {
@@ -142,8 +142,8 @@ p {
   break-inside: avoid;
 }
 .foot {
-  margin-top: 6mm;
-  padding-top: 2mm;
+  margin-top: 3mm;
+  padding-top: 1.5mm;
   border-top: 1px solid #e2e2ea;
   color: #8a8a99;
   font-size: 7.6pt;
