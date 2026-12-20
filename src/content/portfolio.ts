@@ -16,7 +16,7 @@ import { aiAutomationStudy, aiPrivacyStudy, promptEngineeringStudy } from "./stu
 import { aiBrandMediaStudy, funnelAuditStudy } from "./studies/aiMediaResearch";
 import { thePactStudy } from "./studies/thePact";
 import { cskaStudy } from "./studies/cska";
-import { businessDecision001 } from "./studies/businessDecisions";
+import { businessDecision001, businessDecision002 } from "./studies/businessDecisions";
 
 /** Text shown on the Projects page card. */
 export type CardCopy = {
@@ -87,6 +87,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж кейс стъдито",
     },
     video: capcutVideoCase,
+  },
+  {
+    slug: "business-decision-002-800-rate",
+    date: "2026-12",
+    category: "Business Decisions",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/business-decision-002-800-rate.pdf"),
+    metaDescription:
+      "Business Decisions, Case 002: a referral expects a long-standing client's $800 rate while new clients pay $1,600. Whether I would honour it and what I would say to both people. A simulation.",
+    en: {
+      title: "Case 002 — Would I Honour the $800 Rate?",
+      summary:
+        "A referral expects an old client's $800 rate; new clients now pay $1,600. My decision: quote $1,600 on the first call, tell the referring client the new rate without changing hers, offer a smaller scope instead of a discount, and review the old rate at renewal.",
+      type: "Pricing strategy · Marketing & client management · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 002 — бих ли приел цена от $800?",
+      summary:
+        "Нов клиент по препоръка очаква старата цена от $800, а новите клиенти вече плащат $1 600. Моето решение: казвам $1 600 още при първия разговор, съобщавам новата цена на клиентката, която ме препоръча, без да променям нейната, предлагам по-малък обхват вместо отстъпка и преглеждам старата цена при подновяване.",
+      type: "Ценова стратегия · Маркетинг и работа с клиенти · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision002,
   },
   {
     slug: "business-decision-001-january-sales",
