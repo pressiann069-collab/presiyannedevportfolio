@@ -45,7 +45,7 @@ export const en: Dict = {
       "I build funnels, analyze behavior, and turn marketing problems into structured, measurable strategy. The case studies below show the thinking, not just the claims.",
     skillLine: ["Meta Ads", "GA4", "Google Ads", "Email Marketing", "SEO", "Content Strategy"],
     credibility: [
-      "12 portfolio projects",
+      "{projects} portfolio projects",
       "6 marketing disciplines",
       "SoftUni qualification in progress",
       "Marketing @ UNWE",
@@ -1217,6 +1217,14 @@ export const en: Dict = {
     ],
     experienceTitle: "Experience",
     experience: [
+      {
+        role: "Short-Form Video Content Strategist",
+        org: "CSKA Armwrestling · Bulgarian Armwrestling Federation",
+        period: "Dec 2026 – Present",
+        place: "Sofia, Bulgaria",
+        hard: "90-video short-form content plan · 4-week pilot with shooting sheets · Inquiry process from comment to first practice · Sponsor mini-offer",
+        soft: "Client communication · Planning · Ownership",
+      },
       {
         role: "Digital Marketing Projects",
         org: "Independent Projects",

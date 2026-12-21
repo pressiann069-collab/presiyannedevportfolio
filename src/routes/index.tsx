@@ -7,6 +7,10 @@ import { cvUrl, site } from "@/content/site";
 import { SocialLinks } from "@/components/SocialLinks";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
 import { ClientWork } from "@/components/ClientWork";
+import { portfolioProjects } from "@/content/portfolio";
+
+/** Every project page on the site: marketing case studies plus all portfolio projects. */
+const projectCount = en.studies.length + portfolioProjects.length;
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -63,7 +67,7 @@ function Home() {
                   {i > 0 ? (
                     <span aria-hidden className="hidden h-1 w-1 rounded-full bg-border sm:block" />
                   ) : null}
-                  <span>{item}</span>
+                  <span>{item.replace("{projects}", String(projectCount))}</span>
                 </li>
               ))}
             </ul>
