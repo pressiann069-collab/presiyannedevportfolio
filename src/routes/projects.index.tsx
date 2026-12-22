@@ -226,6 +226,8 @@ function Projects() {
                   <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
                     {t.caseStudiesPage.note}
                   </p>
+                  {/* Newer marketing projects (e.g. course tasks) come first, above the case studies. */}
+                  {projectGrid("Digital Marketing")}
                   <div className="mt-8 space-y-4">
                     {t.studies
                       .filter((cs) => cs.theme === "digital")
@@ -235,7 +237,6 @@ function Projects() {
                         </Reveal>
                       ))}
                   </div>
-                  {projectGrid("Digital Marketing")}
                 </section>
               );
             const g = groups.find((x) => x.id === sec.id)!;
