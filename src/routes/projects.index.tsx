@@ -25,7 +25,16 @@ export const Route = createFileRoute("/projects/")({
 });
 
 // One page for all work. Sections and items are ordered newest first.
-const filters = ["all", "case-studies", "decisions", "video", "copywriting", "ai", "data"] as const;
+const filters = [
+  "all",
+  "case-studies",
+  "decisions",
+  "seo",
+  "video",
+  "copywriting",
+  "ai",
+  "data",
+] as const;
 type Filter = (typeof filters)[number];
 
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -46,6 +55,7 @@ function Projects() {
         all: "Всички",
         "case-studies": "Дигитален маркетинг",
         decisions: "Бизнес решения",
+        seo: "SEO одити",
         video: "Видео",
         copywriting: "Копирайтинг",
         ai: "Проекти с AI",
@@ -55,6 +65,7 @@ function Projects() {
         all: "All",
         "case-studies": "Digital Marketing",
         decisions: "Business Decisions",
+        seo: "SEO Audits",
         video: "Video",
         copywriting: "Copywriting",
         ai: "AI Projects",
@@ -66,6 +77,11 @@ function Projects() {
       id: "decisions" as const,
       category: "Business Decisions",
       title: isBg ? "Бизнес решения" : "Business Decisions",
+    },
+    {
+      id: "seo" as const,
+      category: "SEO Audits",
+      title: isBg ? "SEO одити" : "SEO Audits",
     },
     {
       id: "video" as const,
@@ -112,6 +128,7 @@ function Projects() {
       (a, b) =>
         Number(b.id === "case-studies") - Number(a.id === "case-studies") ||
         Number(b.id === "decisions") - Number(a.id === "decisions") ||
+        Number(b.id === "seo") - Number(a.id === "seo") ||
         Number(a.id === "data") - Number(b.id === "data") ||
         b.newest.localeCompare(a.newest),
     );

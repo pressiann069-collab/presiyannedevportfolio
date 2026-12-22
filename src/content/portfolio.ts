@@ -5,6 +5,7 @@ export const portfolioCategories = [
   "AI/Automation",
   "Video Editing",
   "Business Decisions",
+  "SEO Audits",
 ] as const;
 export type PortfolioCategory = (typeof portfolioCategories)[number];
 import type { VideoCase } from "./videoCase";
@@ -17,6 +18,7 @@ import { aiBrandMediaStudy, funnelAuditStudy } from "./studies/aiMediaResearch";
 import { thePactStudy } from "./studies/thePact";
 import { cskaStudy } from "./studies/cska";
 import { businessDecision001, businessDecision002 } from "./studies/businessDecisions";
+import { seoAudit001 } from "./studies/seoAudits";
 
 /** Text shown on the Projects page card. */
 export type CardCopy = {
@@ -87,6 +89,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж кейс стъдито",
     },
     video: capcutVideoCase,
+  },
+  {
+    slug: "seo-audit-001-dental-clinic",
+    date: "2026-12",
+    category: "SEO Audits",
+    speculative: true,
+    badge: { en: "Simulated case", bg: "Симулиран казус" },
+    pdf: file("projects/seo-audit-001-dental-clinic.pdf"),
+    metaDescription:
+      "SEO Audit 001: a dental clinic's organic traffic rose 60% but bookings stayed flat. Search intent first, a GSC → GA4 → CRM audit plan, and illustrative SEO unit economics. A simulated case.",
+    en: {
+      title: "SEO Audit 001 — Dental Clinic: More Traffic, Flat Revenue",
+      summary:
+        "Organic traffic up 60%, bookings flat. Search intent first; then a GSC → GA4 → CRM & POS plan from search to paid appointment, two scenarios that change the fix, and the unit economics of whether SEO pays for itself.",
+      type: "Local SEO · Simulated case adapted from Real World App's Daily Puzzle; audit plan and calculations by me.",
+      cta: "View Audit PDF",
+    },
+    bg: {
+      title: "SEO одит 001 — стоматологична клиника: повече трафик, същите приходи",
+      summary:
+        "Органичният трафик расте с 60%, записванията не. Първо намерението при търсене; после план GSC → GA4 → CRM и каса от търсенето до платения час, два сценария, които променят решението, и сметката дали SEO се изплаща.",
+      type: "Локално SEO · Симулиран казус, адаптиран от Daily Puzzle на Real World App; планът и изчисленията са мои.",
+      cta: "Виж одита (PDF)",
+    },
+    study: seoAudit001,
   },
   {
     slug: "business-decision-002-800-rate",
