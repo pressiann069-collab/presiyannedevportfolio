@@ -349,3 +349,175 @@ const case002Bg: StudyPage = {
 };
 
 export const businessDecision002 = { en: case002En, bg: case002Bg };
+
+// Source: "Business Decisions — Case 003" (PDF). A simulated client situation, not a real client.
+
+const case003En: StudyPage = {
+  eyebrow: "Case 003 · Sales Qualification · Simulation",
+  subtitle:
+    "“Went with someone else but your proposal was really helpful.” Five hours of proposal and projections, for a client who already had a marketer on the job. Was Vince ever in the running, and what I would ask before writing a single page.",
+  status:
+    "Simulation: a realistic client scenario used to show my reasoning. It is not a real client, and no results are claimed.",
+  meta: [
+    ["Situation", "Mobile bartending business · proposal lost to an existing marketer"],
+    ["Skill", "Qualifying a lead before doing free work"],
+    ["Format", "One decision, two scripts, a free estimate, a paid option"],
+    ["Series", "Business Decisions · Marketing & Client Management"],
+  ],
+  tags: ["Sales qualification", "Proposals", "Client communication", "Forecasting", "Pricing"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · The situation",
+      title: "Was Vince ever in the running?",
+      blocks: [
+        {
+          t: "p",
+          text: "Vince spent four hours writing a proposal for a mobile bartending business and another hour breaking down his ad management fee. Then he added monthly projections. After the owner turned him down, Vince learned another marketer had already been on the job for three weeks.",
+        },
+      ],
+    },
+    {
+      label: "02 · My decision",
+      title: "Find out what the owner is hiring for first",
+      blocks: [
+        {
+          t: "p",
+          text: "I doubt Vince was the first choice. I'd check what the owner was hiring for before spending four hours on a proposal. The owner had asked for a timeline in the proposal but had never said when he wanted Vince to start. He could have been comparing fees or looking for extra help. I'd ask which role was still open.",
+        },
+        {
+          t: "keyValue",
+          rows: [
+            {
+              k: "On the first call",
+              v: "“Who's handling your ads right now? Are you looking for someone to take over, or do you need help filling specific dates? When would you want me to start?”",
+            },
+            {
+              k: "When asked for projections",
+              v: "“I can estimate how many enquiries you'd need to fill those dates. How many dates are open next month? Of your last ten enquiries, how many led to a booking? Could we review the numbers together on Friday?”",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · What I'd share for free",
+      title: "One estimate, on one page",
+      blocks: [
+        {
+          t: "callout",
+          label: "Example · the owner usually turns 3 out of 10 enquiries into bookings",
+          text: "6 open dates ÷ 30% booking rate ≈ 20 enquiries needed",
+        },
+        {
+          t: "p",
+          text: "I'd include this estimate, my fee and what it covers in a one-page proposal.",
+        },
+      ],
+    },
+    {
+      label: "04 · When I'd charge for the work",
+      title: "A forecast is a paid review",
+      blocks: [
+        {
+          t: "p",
+          text: "If the owner planned to keep his marketer and wanted a forecast for their next campaign, I'd offer a paid review of past ad spend, enquiries and confirmed bookings. We'd agree on the fee and the questions the forecast should answer before I started.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Need someone who qualifies the lead before writing the proposal?",
+  closing:
+    "I ask who is doing the work today and what the client is really hiring for, keep the free part to one page, and charge for the forecast.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Case PDF",
+};
+
+const case003Bg: StudyPage = {
+  eyebrow: "Казус 003 · Квалифициране на клиент · Симулация",
+  subtitle:
+    "„Избрахме друг, но предложението ти беше много полезно.“ Пет часа предложение и прогнози за клиент, който вече е имал маркетолог. Имал ли е Винс изобщо шанс и какво бих попитал, преди да напиша и една страница.",
+  status:
+    "Симулация: реалистичен казус с клиент, който показва как разсъждавам. Не е реален клиент и не се твърдят резултати.",
+  meta: [
+    ["Ситуация", "Мобилен бар за събития · предложението губи от вече нает маркетолог"],
+    ["Умение", "Квалифициране на клиента преди безплатна работа"],
+    ["Формат", "Едно решение, две реплики, безплатна оценка, платен вариант"],
+    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+  ],
+  tags: [
+    "Квалифициране на клиенти",
+    "Предложения",
+    "Комуникация с клиенти",
+    "Прогнози",
+    "Ценообразуване",
+  ],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Ситуацията",
+      title: "Имал ли е Винс изобщо шанс?",
+      blocks: [
+        {
+          t: "p",
+          text: "Винс прекарва четири часа в писане на предложение за мобилен бар за събития и още час в разбивка на таксата си за управление на реклами. После добавя и месечни прогнози. След като собственикът му отказва, Винс разбира, че друг маркетолог вече работи по проекта от три седмици.",
+        },
+      ],
+    },
+    {
+      label: "02 · Моето решение",
+      title: "Първо разбирам за какво точно наема собственикът",
+      blocks: [
+        {
+          t: "p",
+          text: "Съмнявам се, че Винс е бил първият избор. Преди да отделя четири часа за предложение, бих проверил за какво наема собственикът. Той е поискал срокове в предложението, но никога не е казал кога иска Винс да започне. Може да е сравнявал цени или да е търсил допълнителна помощ. Бих попитал коя роля всъщност е свободна.",
+        },
+        {
+          t: "keyValue",
+          rows: [
+            {
+              k: "При първия разговор",
+              v: "„Кой се занимава с рекламите ви в момента? Търсите ли някой, който да поеме, или ви трябва помощ за конкретни дати? Кога бихте искали да започна?“",
+            },
+            {
+              k: "Когато поиска прогнози",
+              v: "„Мога да преценя колко запитвания ви трябват, за да запълните тези дати. Колко дати са свободни следващия месец? От последните ви десет запитвания колко станаха резервации? Можем ли да прегледаме числата заедно в петък?“",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · Какво бих дал безплатно",
+      title: "Една оценка, на една страница",
+      blocks: [
+        {
+          t: "callout",
+          label: "Пример · собственикът обикновено превръща 3 от 10 запитвания в резервации",
+          text: "6 свободни дати ÷ 30% резервации ≈ 20 нужни запитвания",
+        },
+        {
+          t: "p",
+          text: "Бих включил тази оценка, таксата си и какво покрива в предложение от една страница.",
+        },
+      ],
+    },
+    {
+      label: "04 · Кога бих взел пари за работата",
+      title: "Прогнозата е платен преглед",
+      blocks: [
+        {
+          t: "p",
+          text: "Ако собственикът смята да задържи своя маркетолог и иска прогноза за следващата им кампания, бих предложил платен преглед на досегашния рекламен бюджет, запитванията и потвърдените резервации. Преди да започна, бихме се договорили за таксата и за въпросите, на които прогнозата трябва да отговори.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Нужен ви е човек, който проверява клиента, преди да пише предложение?",
+  closing:
+    "Питам кой върши работата днес и за какво всъщност наема клиентът, държа безплатната част на една страница и вземам пари за прогнозата.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж казуса (PDF)",
+};
+
+export const businessDecision003 = { en: case003En, bg: case003Bg };

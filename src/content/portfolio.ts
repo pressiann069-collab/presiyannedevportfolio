@@ -17,7 +17,11 @@ import { aiAutomationStudy, aiPrivacyStudy, promptEngineeringStudy } from "./stu
 import { aiBrandMediaStudy, funnelAuditStudy } from "./studies/aiMediaResearch";
 import { thePactStudy } from "./studies/thePact";
 import { cskaStudy } from "./studies/cska";
-import { businessDecision001, businessDecision002 } from "./studies/businessDecisions";
+import {
+  businessDecision001,
+  businessDecision002,
+  businessDecision003,
+} from "./studies/businessDecisions";
 import { seoAudit001 } from "./studies/seoAudits";
 
 /** Text shown on the Projects page card. */
@@ -114,6 +118,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж одита (PDF)",
     },
     study: seoAudit001,
+  },
+  {
+    slug: "business-decision-003-sales-qualification",
+    date: "2026-12",
+    category: "Business Decisions",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/business-decision-003-sales-qualification.pdf"),
+    metaDescription:
+      "Business Decisions, Case 003: five hours of proposal and projections for a client who already had a marketer. How I would qualify the lead first, what I would share for free and when I would charge. A simulation.",
+    en: {
+      title: "Case 003 — Was Vince Ever in the Running?",
+      summary:
+        "Five hours of proposal for a client who already had a marketer on the job. My decision: ask who runs the ads today and when they'd want me to start, share one free estimate (6 dates ÷ 30% ≈ 20 enquiries) on one page, and charge for the forecast.",
+      type: "Sales qualification · Marketing & client management · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 003 — имал ли е Винс изобщо шанс?",
+      summary:
+        "Пет часа предложение за клиент, който вече е имал маркетолог. Моето решение: питам кой води рекламите днес и кога би искал да започна, давам една безплатна оценка (6 дати ÷ 30% ≈ 20 запитвания) на една страница и вземам пари за прогнозата.",
+      type: "Квалифициране на клиенти · Маркетинг и работа с клиенти · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision003,
   },
   {
     slug: "business-decision-002-800-rate",
