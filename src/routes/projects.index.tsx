@@ -134,6 +134,63 @@ function Projects() {
     );
   const ordered: Filter[] = ["all", ...sections.map((x) => x.id)];
 
+  const projectGrid = (category: string) => {
+    const items = portfolioProjects.filter((p) => p.category === category && !isSeriesPart(p.slug));
+    if (!items.length) return null;
+    return (
+      <div className="mt-6 grid gap-4 md:grid-cols-2">
+        {portfolioProjects
+          .filter((p) => p.category === category && !isSeriesPart(p.slug))
+          .sort((x, y) => y.date.localeCompare(x.date))
+          .map((project) => {
+            const p = project[lang];
+            return (
+              <article
+                key={project.slug}
+                className="flex flex-col rounded-lg border border-border bg-surface p-6"
+              >
+                {project.cover ? (
+                  <img
+                    src={file(project.cover[lang])}
+                    alt=""
+                    loading="lazy"
+                    className="mb-5 aspect-video w-full rounded-md border border-border object-cover"
+                  />
+                ) : null}
+                {project.badge ? (
+                  <span className="label-mono mb-3 inline-flex w-fit items-center gap-2 rounded-full border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-amber-200">
+                    <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-amber-300" />
+                    {project.badge[lang]}
+                  </span>
+                ) : null}
+                <h3 className="text-lg font-semibold">{p.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{p.summary}</p>
+                <p className="mt-4 text-xs leading-relaxed text-muted-foreground">{p.type}</p>
+                <div className="mt-auto flex flex-wrap gap-3 pt-6">
+                  {project.pdf ? (
+                    <>
+                      <ButtonLink
+                        to="/projects/$slug"
+                        params={{ slug: project.slug }}
+                        variant="ghost"
+                      >
+                        {isBg ? "Виж проекта" : "View Project"} →
+                      </ButtonLink>
+                      <ButtonLink href={project.pdf}>{p.cta}</ButtonLink>
+                    </>
+                  ) : (
+                    <ButtonLink to="/projects/$slug" params={{ slug: project.slug }}>
+                      {p.cta} →
+                    </ButtonLink>
+                  )}
+                </div>
+              </article>
+            );
+          })}
+      </div>
+    );
+  };
+
   return (
     <>
       <PageHeader title={t.projects.title} intro={t.projects.distinction} />
@@ -178,6 +235,7 @@ function Projects() {
                         </Reveal>
                       ))}
                   </div>
+                  {projectGrid("Digital Marketing")}
                 </section>
               );
             const g = groups.find((x) => x.id === sec.id)!;
@@ -199,60 +257,7 @@ function Projects() {
                     <ExcelSeriesFolder />
                   </>
                 ) : null}
-                <div className="mt-6 grid gap-4 md:grid-cols-2">
-                  {portfolioProjects
-                    .filter((p) => p.category === g.category && !isSeriesPart(p.slug))
-                    .sort((x, y) => y.date.localeCompare(x.date))
-                    .map((project) => {
-                      const p = project[lang];
-                      return (
-                        <article
-                          key={project.slug}
-                          className="flex flex-col rounded-lg border border-border bg-surface p-6"
-                        >
-                          {project.cover ? (
-                            <img
-                              src={file(project.cover[lang])}
-                              alt=""
-                              loading="lazy"
-                              className="mb-5 aspect-[3/2] w-full rounded-md border border-border object-cover"
-                            />
-                          ) : null}
-                          {project.badge ? (
-                            <span className="label-mono mb-3 inline-flex w-fit items-center gap-2 rounded-full border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-amber-200">
-                              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-amber-300" />
-                              {project.badge[lang]}
-                            </span>
-                          ) : null}
-                          <h3 className="text-lg font-semibold">{p.title}</h3>
-                          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                            {p.summary}
-                          </p>
-                          <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
-                            {p.type}
-                          </p>
-                          <div className="mt-auto flex flex-wrap gap-3 pt-6">
-                            {project.pdf ? (
-                              <>
-                                <ButtonLink
-                                  to="/projects/$slug"
-                                  params={{ slug: project.slug }}
-                                  variant="ghost"
-                                >
-                                  {isBg ? "Виж проекта" : "View Project"} →
-                                </ButtonLink>
-                                <ButtonLink href={project.pdf}>{p.cta}</ButtonLink>
-                              </>
-                            ) : (
-                              <ButtonLink to="/projects/$slug" params={{ slug: project.slug }}>
-                                {p.cta} →
-                              </ButtonLink>
-                            )}
-                          </div>
-                        </article>
-                      );
-                    })}
-                </div>
+                {projectGrid(g.category)}
               </section>
             );
           })}

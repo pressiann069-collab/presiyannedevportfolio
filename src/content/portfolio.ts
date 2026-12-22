@@ -23,6 +23,7 @@ import {
   businessDecision003,
 } from "./studies/businessDecisions";
 import { seoAudit001 } from "./studies/seoAudits";
+import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
 
 /** Text shown on the Projects page card. */
 export type CardCopy = {
@@ -93,6 +94,34 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж кейс стъдито",
     },
     video: capcutVideoCase,
+  },
+  {
+    slug: "canva-founders-comic-shelf",
+    date: "2026-12",
+    category: "Digital Marketing",
+    speculative: true,
+    cover: {
+      en: "projects/canva-comic-shelf/slide-01.jpg",
+      bg: "projects/canva-comic-shelf/slide-01.jpg",
+    },
+    pdf: file("projects/canva-founders-comic-shelf.pdf"),
+    metaDescription:
+      "Canva with AI course task: brand and launch campaign for The Founder's Comic Shelf, a library of business-book comics. Strategy, palette and type, Instagram, LinkedIn and Story formats, and an A/B banner test.",
+    en: {
+      title: "The Founder's Comic Shelf — Brand & Launch Campaign in Canva",
+      summary:
+        "A brand and launch campaign for an online library of business-book comics: one-idea strategy, a four-colour visual identity, Instagram, LinkedIn and Story formats each with its own metric, and an A/B banner test.",
+      type: "Canva with AI course task · SoftUni Digital · 2026 · Concept brand; the campaign has not run.",
+      cta: "View Deck PDF",
+    },
+    bg: {
+      title: "The Founder's Comic Shelf — бранд и кампания за старт в Canva",
+      summary:
+        "Бранд и кампания за старт на онлайн библиотека с комикси по бизнес книги: стратегия с една идея, визуална идентичност в четири цвята, формати за Instagram, LinkedIn и Stories със свой показател и A/B тест на банери.",
+      type: "Курсова задача Canva with AI · SoftUni Digital · 2026 · Концептуален бранд; кампанията не е пускана.",
+      cta: "Виж презентацията (PDF)",
+    },
+    study: canvaComicShelfStudy,
   },
   {
     slug: "seo-audit-001-dental-clinic",
