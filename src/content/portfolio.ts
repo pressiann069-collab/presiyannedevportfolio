@@ -1121,6 +1121,15 @@ export const MARKETING_FUNDAMENTALS_SLUGS = [
 export const isMarketingFundamentals = (slug: string) =>
   (MARKETING_FUNDAMENTALS_SLUGS as readonly string[]).includes(slug);
 
+/** SoftUni Digital module "AI Content Creation for Social Media": CapCut, TikTok Marketing,
+ *  Canva with AI. Its work is shown together in one folder (newest first). */
+export const AI_CONTENT_MODULE = {
+  projects: ["canva-founders-comic-shelf", "capcut-short-form-video"],
+  studies: ["tiktok-marketing-pn-digital"],
+} as const;
+export const isAiContentModule = (slug: string) =>
+  ([...AI_CONTENT_MODULE.projects, ...AI_CONTENT_MODULE.studies] as string[]).includes(slug);
+
 export function filterPortfolio(category: PortfolioCategory | "All") {
   return category === "All"
     ? portfolioProjects

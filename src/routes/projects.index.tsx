@@ -8,7 +8,16 @@ import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, PageHeader, Reveal, Section } from "@/components/primitives";
 import { Button } from "@/components/ui/button";
 import { en } from "@/content/en";
-import { isMarketingFundamentals, isSeriesPart, portfolioProjects } from "@/content/portfolio";
+import {
+  AI_CONTENT_MODULE,
+  isAiContentModule,
+  isMarketingFundamentals,
+  isSeriesPart,
+  portfolioProjects,
+  type PortfolioProject,
+} from "@/content/portfolio";
+import { ModuleFolder } from "@/components/ModuleFolder";
+import { programs } from "@/content/education";
 import { MarketingFundamentalsFolder } from "@/components/MarketingFundamentalsFolder";
 
 export const Route = createFileRoute("/projects/")({
@@ -106,6 +115,9 @@ function Projects() {
     },
   ];
 
+  /** Shown on the page: not a series part and not inside a module folder. */
+  const visible = (p: PortfolioProject) => !isSeriesPart(p.slug) && !isAiContentModule(p.slug);
+
   const newestStudy =
     en.studies
       .filter((cs) => cs.theme === "digital")
@@ -114,15 +126,21 @@ function Projects() {
       .at(-1) ?? "";
   const sections = [
     { id: "case-studies" as const, newest: newestStudy },
-    ...groups.map((g) => ({
-      id: g.id,
-      newest:
-        portfolioProjects
-          .filter((p) => p.category === g.category)
-          .map((p) => p.date)
-          .sort()
-          .at(-1) ?? "",
-    })),
+    ...groups
+      // A section with nothing left to show (e.g. all its work sits in a module folder) is hidden.
+      .filter(
+        (g) =>
+          g.id === "data" || portfolioProjects.some((p) => p.category === g.category && visible(p)),
+      )
+      .map((g) => ({
+        id: g.id,
+        newest:
+          portfolioProjects
+            .filter((p) => p.category === g.category)
+            .map((p) => p.date)
+            .sort()
+            .at(-1) ?? "",
+      })),
   ]
     // Digital marketing comes first (my specialism); data analysis always closes the page.
     .sort(
@@ -135,62 +153,88 @@ function Projects() {
     );
   const ordered: Filter[] = ["all", ...sections.map((x) => x.id)];
 
-  const projectGrid = (category: string) => {
-    const items = portfolioProjects.filter((p) => p.category === category && !isSeriesPart(p.slug));
-    if (!items.length) return null;
+  const projectCard = (project: PortfolioProject) => {
+    const p = project[lang];
     return (
-      <div className="mt-6 grid gap-4 md:grid-cols-2">
-        {portfolioProjects
-          .filter((p) => p.category === category && !isSeriesPart(p.slug))
-          .sort((x, y) => y.date.localeCompare(x.date))
-          .map((project) => {
-            const p = project[lang];
-            return (
-              <article
-                key={project.slug}
-                className="flex flex-col rounded-lg border border-border bg-surface p-6"
-              >
-                {project.cover ? (
-                  <img
-                    src={file(project.cover[lang])}
-                    alt=""
-                    loading="lazy"
-                    className="mb-5 aspect-video w-full rounded-md border border-border object-cover"
-                  />
-                ) : null}
-                {project.badge ? (
-                  <span className="label-mono mb-3 inline-flex w-fit items-center gap-2 rounded-full border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-amber-200">
-                    <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-amber-300" />
-                    {project.badge[lang]}
-                  </span>
-                ) : null}
-                <h3 className="text-lg font-semibold">{p.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{p.summary}</p>
-                <p className="mt-4 text-xs leading-relaxed text-muted-foreground">{p.type}</p>
-                <div className="mt-auto flex flex-wrap gap-3 pt-6">
-                  {project.pdf ? (
-                    <>
-                      <ButtonLink
-                        to="/projects/$slug"
-                        params={{ slug: project.slug }}
-                        variant="ghost"
-                      >
-                        {isBg ? "Виж проекта" : "View Project"} →
-                      </ButtonLink>
-                      <ButtonLink href={project.pdf}>{p.cta}</ButtonLink>
-                    </>
-                  ) : (
-                    <ButtonLink to="/projects/$slug" params={{ slug: project.slug }}>
-                      {p.cta} →
-                    </ButtonLink>
-                  )}
-                </div>
-              </article>
-            );
-          })}
-      </div>
+      <article
+        key={project.slug}
+        className="flex flex-col rounded-lg border border-border bg-surface p-6"
+      >
+        {project.cover ? (
+          <img
+            src={file(project.cover[lang])}
+            alt=""
+            loading="lazy"
+            className="mb-5 aspect-video w-full rounded-md border border-border object-cover"
+          />
+        ) : null}
+        {project.badge ? (
+          <span className="label-mono mb-3 inline-flex w-fit items-center gap-2 rounded-full border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-amber-200">
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-amber-300" />
+            {project.badge[lang]}
+          </span>
+        ) : null}
+        <h3 className="text-lg font-semibold">{p.title}</h3>
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{p.summary}</p>
+        <p className="mt-4 text-xs leading-relaxed text-muted-foreground">{p.type}</p>
+        <div className="mt-auto flex flex-wrap gap-3 pt-6">
+          {project.pdf ? (
+            <>
+              <ButtonLink to="/projects/$slug" params={{ slug: project.slug }} variant="ghost">
+                {isBg ? "Виж проекта" : "View Project"} →
+              </ButtonLink>
+              <ButtonLink href={project.pdf}>{p.cta}</ButtonLink>
+            </>
+          ) : (
+            <ButtonLink to="/projects/$slug" params={{ slug: project.slug }}>
+              {p.cta} →
+            </ButtonLink>
+          )}
+        </div>
+      </article>
     );
   };
+
+  const projectGrid = (category: string) => {
+    const items = portfolioProjects
+      .filter((p) => p.category === category && visible(p))
+      .sort((x, y) => y.date.localeCompare(x.date));
+    if (!items.length) return null;
+    return <div className="mt-6 grid gap-4 md:grid-cols-2">{items.map(projectCard)}</div>;
+  };
+
+  const aiModule = programs.find((x) => x.id === "ai-content");
+  const aiContentFolder = (
+    <ModuleFolder
+      title="AI Content Creation for Social Media · SoftUni Digital"
+      subtitle={
+        isBg
+          ? "Модул от 3 курса · Canva with AI беше последният"
+          : "A three-course module · Canva with AI was the last one"
+      }
+      chips={["CapCut", "TikTok Marketing", "Canva with AI"]}
+      link={
+        aiModule && "url" in aiModule
+          ? { label: isBg ? "Модулът" : "Module", href: aiModule.url }
+          : undefined
+      }
+      count={isBg ? "3 проекта" : "3 projects"}
+    >
+      <div className="grid gap-4 md:grid-cols-2">
+        {AI_CONTENT_MODULE.projects
+          .map((slug) => portfolioProjects.find((p) => p.slug === slug))
+          .filter((p): p is PortfolioProject => Boolean(p))
+          .map(projectCard)}
+      </div>
+      <div className="mt-4 space-y-4">
+        {t.studies
+          .filter((cs) => (AI_CONTENT_MODULE.studies as readonly string[]).includes(cs.slug))
+          .map((cs) => (
+            <CaseStudyCard key={cs.slug} cs={cs} />
+          ))}
+      </div>
+    </ModuleFolder>
+  );
 
   return (
     <>
@@ -227,11 +271,17 @@ function Projects() {
                   <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
                     {t.caseStudiesPage.note}
                   </p>
-                  {/* Newer marketing projects (e.g. course tasks) come first, above the case studies. */}
+                  {/* Newest first: the AI content module (Dec 2026), then other projects and case studies. */}
+                  {aiContentFolder}
                   {projectGrid("Digital Marketing")}
                   <div className="mt-8 space-y-4">
                     {t.studies
-                      .filter((cs) => cs.theme === "digital" && !isMarketingFundamentals(cs.slug))
+                      .filter(
+                        (cs) =>
+                          cs.theme === "digital" &&
+                          !isMarketingFundamentals(cs.slug) &&
+                          !isAiContentModule(cs.slug),
+                      )
                       .map((cs, i) => (
                         <Reveal key={cs.slug} delay={i * 50}>
                           <CaseStudyCard cs={cs} />
