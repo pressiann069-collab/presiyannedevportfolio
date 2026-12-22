@@ -8,7 +8,8 @@ import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, PageHeader, Reveal, Section } from "@/components/primitives";
 import { Button } from "@/components/ui/button";
 import { en } from "@/content/en";
-import { isSeriesPart, portfolioProjects } from "@/content/portfolio";
+import { isMarketingFundamentals, isSeriesPart, portfolioProjects } from "@/content/portfolio";
+import { MarketingFundamentalsFolder } from "@/components/MarketingFundamentalsFolder";
 
 export const Route = createFileRoute("/projects/")({
   head: () => ({
@@ -230,13 +231,14 @@ function Projects() {
                   {projectGrid("Digital Marketing")}
                   <div className="mt-8 space-y-4">
                     {t.studies
-                      .filter((cs) => cs.theme === "digital")
+                      .filter((cs) => cs.theme === "digital" && !isMarketingFundamentals(cs.slug))
                       .map((cs, i) => (
                         <Reveal key={cs.slug} delay={i * 50}>
                           <CaseStudyCard cs={cs} />
                         </Reveal>
                       ))}
                   </div>
+                  <MarketingFundamentalsFolder />
                 </section>
               );
             const g = groups.find((x) => x.id === sec.id)!;
@@ -246,7 +248,7 @@ function Projects() {
                 {g.id === "data" ? (
                   <div className="mt-6 space-y-4">
                     {t.studies
-                      .filter((cs) => cs.theme === "analytics")
+                      .filter((cs) => cs.theme === "analytics" && !isMarketingFundamentals(cs.slug))
                       .map((cs) => (
                         <CaseStudyCard key={cs.slug} cs={cs} />
                       ))}

@@ -1109,6 +1109,18 @@ export const isPowerBiPart = (slug: string) => slug.startsWith(POWER_BI_PART_PRE
 /** Parts of a series are shown inside their series folder, not as separate cards. */
 export const isSeriesPart = (slug: string) => isExcelPart(slug) || isPowerBiPart(slug);
 
+/** SoftUni Digital "Marketing Fundamentals" case studies (one per module), shown together as one folder. */
+export const MARKETING_FUNDAMENTALS_SLUGS = [
+  "meta-facebook-marketing-strategy",
+  "google-ads-praktiker",
+  "email-marketing-brevo",
+  "seo-glamira",
+  "content-marketing",
+  "ga4-marketing-analytics",
+] as const;
+export const isMarketingFundamentals = (slug: string) =>
+  (MARKETING_FUNDAMENTALS_SLUGS as readonly string[]).includes(slug);
+
 export function filterPortfolio(category: PortfolioCategory | "All") {
   return category === "All"
     ? portfolioProjects
