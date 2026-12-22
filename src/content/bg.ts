@@ -106,12 +106,14 @@ export const bg: Dict = {
           industry: "Спорт · клуб по армрестлинг",
           scope: "Стратегия за кратко видео съдържание",
           period: "Дек 2026 – настояще",
+          url: "https://www.instagram.com/cska_armwrestling/",
         },
         {
           name: "Българска федерация по армрестлинг",
           industry: "Спорт · национална федерация",
           scope: "Стратегия за кратко видео съдържание",
           period: "Дек 2026 – настояще",
+          url: "https://www.instagram.com/bulgarian_armwrestling/",
         },
         {
           name: "@_press.nedev_",
