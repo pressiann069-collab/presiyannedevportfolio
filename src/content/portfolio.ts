@@ -24,6 +24,7 @@ import {
 } from "./studies/businessDecisions";
 import { seoAudit001 } from "./studies/seoAudits";
 import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
+import { implementingAiStudy } from "./studies/implementingAi";
 
 /** Text shown on the Projects page card. */
 export type CardCopy = {
@@ -375,6 +376,30 @@ export const portfolioProjects: PortfolioProject[] = [
         "Курсово портфолио от 5 страници. Само за пълнолетни лица на законна възраст за консумация; без таргетиране на непълнолетни или насърчаване на прекомерна консумация. Преди акцентирано представяне на бранд концепцията е необходим преглед на правилата за реклама на алкохол.",
       cta: "Виж PDF на концепцията",
     },
+  },
+  {
+    slug: "implementing-ai-in-business-shoptech",
+    date: "2026-11",
+    category: "AI/Automation",
+    speculative: true,
+    pdf: file("projects/implementing-ai-in-business-shoptech.pdf"),
+    metaDescription:
+      "Implementing AI in Business, ShopTech case: readiness scorecard, use-case backlog and scoring, vendor choice, a grounded RAG assistant, AI policy, an 8-week controlled pilot, a 3-year ROI model and a 12-month roadmap.",
+    en: {
+      title: "Implementing AI in Business — ShopTech, From Readiness to Roadmap",
+      summary:
+        "An 11-task AI implementation case for an online electronics store: readiness 2.0/5, a scored backlog (draft replies win at 4.45/5), Gemini chosen on a weighted scorecard, a source-only assistant, an 8-week controlled pilot and a 3-year business case (86.7% ROI in the realistic scenario).",
+      type: "Implementing AI in Business course project · SoftUni AI · November 2026 · ShopTech training case; figures are assumptions.",
+      cta: "View Exam PDF",
+    },
+    bg: {
+      title: "Implementing AI in Business — ShopTech, от готовност до пътна карта",
+      summary:
+        "Казус от 11 задачи по внедряване на AI за онлайн магазин за електроника: готовност 2,0/5, оценен списък с идеи (черновите на отговори печелят с 4,45/5), Gemini избран по претеглена оценка, асистент само с източници, контролиран пилот за 8 седмици и бизнес казус за 3 години (86,7% ROI в реалистичния сценарий).",
+      type: "Курсов проект Implementing AI in Business · SoftUni AI · ноември 2026 · учебен казус ShopTech; числата са допускания.",
+      cta: "Виж изпита (PDF)",
+    },
+    study: implementingAiStudy,
   },
   {
     slug: "ai-brand-identity-studio-visuals",
@@ -1130,9 +1155,10 @@ export const AI_CONTENT_MODULE = {
 export const isAiContentModule = (slug: string) =>
   ([...AI_CONTENT_MODULE.projects, ...AI_CONTENT_MODULE.studies] as string[]).includes(slug);
 
-/** SoftUni AI module "AI Fundamentals" (6 courses): the course projects that came out of it,
+/** SoftUni AI module "AI Fundamentals" (7 courses): the course projects that came out of it,
  *  shown together in one folder (newest first). */
 export const AI_FUNDAMENTALS_PROJECTS = [
+  "implementing-ai-in-business-shoptech",
   "sol-bor-ai-data-analysis",
   "booking-funnel-audit-ai-knowledge-assistant",
   "ai-brand-identity-studio-visuals",

@@ -246,8 +246,8 @@ function Projects() {
       title="AI Fundamentals · SoftUni AI"
       subtitle={
         isBg
-          ? "Апр – Окт 2026 · модул от 6 курса, завършен · курсовите проекти"
-          : "Apr – Oct 2026 · six-course module, completed · the course projects"
+          ? "Апр – Ноем 2026 · модул от 7 курса, завършен · курсовите проекти"
+          : "Apr – Nov 2026 · seven-course module, completed · the course projects"
       }
       chips={[
         "Prompt Engineering",
@@ -256,6 +256,7 @@ function Projects() {
         "AI for Images, Video and Audio",
         "AI for Education and Self-Education",
         "AI for Data Analysis",
+        "Implementing AI in Business",
       ]}
       link={{
         label: isBg ? "Учебна програма" : "Curriculum",

@@ -1352,8 +1352,13 @@ export const bg: Dict = {
       },
       {
         title: "AI Fundamentals · SoftUni AI",
-        folder: "Апр – Окт 2026 · завършени и шестте курса от модула",
+        folder: "Апр – Ноем 2026 · завършени и седемте курса от модула",
         items: [
+          {
+            name: "Implementing AI in Business",
+            meta: "SoftUni AI · Ноем 2026",
+            url: certificateLinks.aiInBusiness,
+          },
           {
             name: "AI for Data Analysis",
             meta: "SoftUni AI · Окт 2026",
@@ -1422,11 +1427,6 @@ export const bg: Dict = {
       {
         title: "AI и автоматизации",
         items: [
-          {
-            name: "Implementing AI in Business",
-            meta: "SoftUni AI · Ноем 2026",
-            url: certificateLinks.aiInBusiness,
-          },
           { name: "AI Apps Basics", meta: "SoftUni AI · Авг 2026", url: certificateLinks.aiApps },
           { name: "AI Mastery", meta: "Coursiv · Май 2026" },
           { name: "Основи на AI", meta: "SoftUni · Ноем 2025", url: certificateLinks.aiBasics },

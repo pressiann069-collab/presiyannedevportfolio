@@ -44,11 +44,11 @@ export const programs = [
     en: "AI Fundamentals",
     bg: "AI Fundamentals",
     org: "SoftUni AI",
-    period: "Apr – Oct 2026",
-    periodBg: "Апр – Окт 2026",
-    note: "Six-course module, all six certificates earned: Prompt Engineering, AI Automation, AI Privacy, Security and Regulations, AI for Images, Video and Audio, AI for Education and Self-Education, AI for Data Analysis.",
+    period: "Apr – Nov 2026",
+    periodBg: "Апр – Ноем 2026",
+    note: "Seven-course module, all seven certificates earned: Prompt Engineering, AI Automation, AI Privacy, Security and Regulations, AI for Images, Video and Audio, AI for Education and Self-Education, AI for Data Analysis, Implementing AI in Business.",
     noteBg:
-      "Модул от шест курса, и шестте сертификата са придобити: Prompt Engineering, AI Automation, AI Privacy, Security and Regulations, AI for Images, Video and Audio, AI for Education and Self-Education, AI for Data Analysis.",
+      "Модул от седем курса, и седемте сертификата са придобити: Prompt Engineering, AI Automation, AI Privacy, Security and Regulations, AI for Images, Video and Audio, AI for Education and Self-Education, AI for Data Analysis, Implementing AI in Business.",
     url: "https://ai.softuni.bg/curriculum",
   },
 ] as const;
