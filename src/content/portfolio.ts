@@ -730,6 +730,66 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    slug: "power-bi-data-analysis-part-2",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 478895 },
+    pdf: file("projects/power-bi-data-analysis-part-2.pdf"),
+    metaDescription:
+      "Power BI Part 2: an independent file-level audit of a 12-page Power BI chart gallery (124 visuals), checked against its 478,895-row 2024 source dataset in pandas. Finds the Sudan artefact, mislabelled fields and a KPI that can never miss.",
+    en: {
+      title: "Power BI Data Analysis — A Tour of Power BI's Visuals (Part 2)",
+      summary:
+        "An independent audit of a 12-page Power BI chart gallery: the .pbix was unpacked and its 124 visuals checked against all 478,895 source rows in pandas. It finds a Sudan spike that is mostly US jobs, a “Job Count” that counts salaries, a KPI that can never miss its goal and a saved filter hiding four job titles.",
+      type: "Power BI learning portfolio · Course .pbix file, 2024 job-postings extract · Audit is my own work · Not a client project.",
+      challenge:
+        "A chart gallery looks right, but does each visual say what the data says? Which chart type suits which question, and where do bindings, titles and saved filters mislead?",
+      strategy:
+        "Unpack 2_Visualizations.pbix and parse its Report/Layout JSON for every page, visual, field binding, title and saved filter; recompute every figure from all 478,895 rows of job_postings_flat.csv in pandas; compare the two and record each mismatch.",
+      contribution:
+        "Carried out the whole audit: the file parsing, the pandas recomputation, the charts drawn from those results and the recommended fixes. The course supplied the .pbix and the CSV files.",
+      deliverables: [
+        "13-page report covering all 12 report pages and 124 visual containers, one task per page type",
+        "Sudan artefact: 10,688 postings tagged Sudan, but 68.9% list a US job location and only 36 name Sudan",
+        "Thin, US-heavy pay data: yearly pay on 4.2% of rows and hourly on 2.1%; the US is 29.3% of postings but 86.1% of hourly-pay rows",
+        "Mislabelled fields: “Country1” is search_location, the multi-row card's “Job Count” counts salaries (20,335 vs. 478,895 postings), and “Job Rating” is median salary restated as stars",
+        "Configuration issues: a KPI whose goal equals its indicator, a scatter with no Y field, a “Relative Date” slicer saved as a fixed range, and a waterfall still titled “Column Chart” hidden behind another",
+        "Saved filters that change the answer: the Column & Bar page keeps 6 of 10 titles (85.0% of rows); the treemap lifts Full-time from 82.1% to 90.4%",
+      ],
+      evaluation:
+        "A file-level audit without Power BI Desktop: bindings and filters come from the file and numbers are the dataset's own answer, but the live rendering was not observed. This is 2024 data, so its figures are not interchangeable with the Excel series' 2023 snapshot.",
+      evidence:
+        "The PDF documents each page's bindings, the recomputed figures and charts drawn from the pandas results (not screenshots), plus a closing page with methodology, limitations and recommended fixes to the .pbix.",
+      cta: "View Part 2 PDF",
+    },
+    bg: {
+      title: "Power BI анализ на данни — обиколка на визуализациите в Power BI (Част 2)",
+      summary:
+        "Независим одит на галерия от диаграми в Power BI с 12 страници: .pbix файлът е разопакован, а 124-те визуализации са проверени спрямо всички 478 895 реда в pandas. Открити са пик „Sudan“, който всъщност е предимно обяви в САЩ, „Job Count“, който брои заплати, KPI, който не може да не изпълни целта си, и запазен филтър, който скрива четири длъжности.",
+      type: "Учебно портфолио по Power BI · .pbix файл от курса, извадка от обяви за 2024 г. · Одитът е моя работа · Не е клиентски проект.",
+      challenge:
+        "Галерията с диаграми изглежда наред, но казва ли всяка визуализация това, което казват данните? Кой тип диаграма за кой въпрос е подходящ и къде връзките, заглавията и запазените филтри подвеждат?",
+      strategy:
+        "Разопаковах 2_Visualizations.pbix и прочетох Report/Layout JSON за всяка страница, визуализация, поле, заглавие и запазен филтър; преизчислих всяко число от всички 478 895 реда на job_postings_flat.csv в pandas; сравних двете и записах всяко разминаване.",
+      contribution:
+        "Направих целия одит: разчитането на файла, преизчисленията в pandas, диаграмите от тези резултати и препоръчаните поправки. Курсът предостави .pbix файла и CSV файловете.",
+      deliverables: [
+        "Доклад от 13 страници за всичките 12 страници на отчета и 124 визуализации, по една задача за всеки тип страница",
+        "Аномалията „Sudan“: 10 688 обяви са с „Sudan“, но 68,9% са с локация в САЩ и само 36 посочват Судан",
+        "Малко данни за заплати, предимно от САЩ: годишна заплата при 4,2% от редовете и часова при 2,1%; САЩ са 29,3% от обявите, но 86,1% от редовете с часова ставка",
+        "Грешно именувани полета: „Country1“ е search_location, „Job Count“ в multi-row картата брои заплати (20 335 срещу 478 895 обяви), а „Job Rating“ е медианната заплата, превърната в звезди",
+        "Грешки в настройките: KPI с цел, равна на показателя, scatter без поле по Y, слайсър „Relative Date“, запазен като фиксиран период, и waterfall със заглавие „Column Chart“, скрит зад друг",
+        "Запазени филтри, които променят отговора: страницата Column & Bar показва 6 от 10 длъжности (85,0% от редовете); в treemap делът на Full-time става 90,4% вместо 82,1%",
+      ],
+      evaluation:
+        "Одит на ниво файл без Power BI Desktop: полетата и филтрите са от файла, а числата са отговорът на самите данни, но живото изобразяване не е наблюдавано. Данните са за 2024 г., затова не са сравними с извадката за 2023 г. от Excel поредицата.",
+      evidence:
+        "PDF-ът документира полетата на всяка страница, преизчислените числа и диаграми, начертани от резултатите в pandas (не са екранни снимки), плюс заключителна страница с методология, ограничения и препоръчани поправки на .pbix файла.",
+      cta: "Виж PDF — Част 2",
+    },
+  },
+  {
     slug: "power-bi-data-analysis-part-1",
     date: "2026-12",
     category: "Data Analytics",
