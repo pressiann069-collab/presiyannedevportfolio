@@ -1130,6 +1130,17 @@ export const AI_CONTENT_MODULE = {
 export const isAiContentModule = (slug: string) =>
   ([...AI_CONTENT_MODULE.projects, ...AI_CONTENT_MODULE.studies] as string[]).includes(slug);
 
+/** SoftUni AI module "AI Fundamentals" (6 courses): the course projects that came out of it,
+ *  shown together in one folder (newest first). */
+export const AI_FUNDAMENTALS_PROJECTS = [
+  "sol-bor-ai-data-analysis",
+  "ai-privacy-regulations-talentmatch",
+  "ai-automation-workflows",
+  "prompt-engineering-case-studies",
+] as const;
+export const isAiFundamentals = (slug: string) =>
+  (AI_FUNDAMENTALS_PROJECTS as readonly string[]).includes(slug);
+
 export function filterPortfolio(category: PortfolioCategory | "All") {
   return category === "All"
     ? portfolioProjects

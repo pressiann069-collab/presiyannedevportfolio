@@ -208,6 +208,8 @@ export type Dict = {
     verify: string;
     categories: {
       title: string;
+      /** Shown as a collapsible folder, with this line under the title. */
+      folder?: string;
       items: { name: string; meta: string; url?: string; note?: string }[];
     }[];
   };

@@ -8,12 +8,12 @@ describe("Portfolio integrity", () => {
   test("professional qualification is in progress", () => {
     expect(programs.find((p) => p.id === "digital-marketing")?.status).toBe("in-progress");
   });
-  test("all four named programs remain in progress", () => {
+  test("named programs keep their recorded status", () => {
     expect(programs.map((p) => [p.id, p.status])).toEqual([
       ["marketing-ba", "in-progress"],
       ["digital-marketing", "in-progress"],
       ["ai-content", "in-progress"],
-      ["ai-fundamentals", "in-progress"],
+      ["ai-fundamentals", "completed"],
     ]);
   });
   test("copywriting proposals remain speculative", () => {

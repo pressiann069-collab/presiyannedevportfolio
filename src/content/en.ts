@@ -1314,24 +1314,60 @@ export const en: Dict = {
     verify: "View Credential",
     categories: [
       {
-        // Only the 3 newest certificates. When Content Management drops out, delete it:
-        // it is covered by the Content Creation & Management group below.
+        // Only the 3 newest certificates. Content Management dropped out and was removed:
+        // it is covered by the Content Creation & Management group.
         title: "New Earned Certificates",
         items: [
+          {
+            name: "Implementing AI in Business",
+            meta: "SoftUni AI · Nov 2026",
+            url: certificateLinks.aiInBusiness,
+          },
           {
             name: "TikTok Marketing",
             meta: "SoftUni Digital · Oct 2026",
             url: certificateLinks.tiktokMarketing,
           },
           {
-            name: "Content Management",
-            meta: "SoftUni Digital · Oct 2026",
-            url: certificateLinks.contentManagement,
+            name: "AI for Data Analysis",
+            meta: "SoftUni AI · Oct 2026",
+            url: certificateLinks.aiDataAnalysis,
           },
+        ],
+      },
+      {
+        title: "AI Fundamentals · SoftUni AI",
+        folder: "Apr – Oct 2026 · all 6 courses of the module completed",
+        items: [
           {
             name: "AI for Data Analysis",
             meta: "SoftUni AI · Oct 2026",
             url: certificateLinks.aiDataAnalysis,
+          },
+          {
+            name: "AI for Education and Self-Education",
+            meta: "SoftUni AI · Oct 2026",
+            url: certificateLinks.aiEducation,
+          },
+          {
+            name: "AI for Images, Video and Audio",
+            meta: "SoftUni AI · Sep 2026",
+            url: certificateLinks.aiMedia,
+          },
+          {
+            name: "AI Privacy, Security and Regulations",
+            meta: "SoftUni AI · Jun 2026",
+            url: certificateLinks.aiPrivacy,
+          },
+          {
+            name: "AI Automation",
+            meta: "SoftUni · Jun 2026",
+            url: certificateLinks.aiAutomation,
+          },
+          {
+            name: "Prompt Engineering",
+            meta: "SoftUni · Apr 2026",
+            url: certificateLinks.promptEngineering,
           },
         ],
       },
@@ -1372,28 +1408,12 @@ export const en: Dict = {
         title: "AI & Automation",
         items: [
           {
-            name: "AI for Education and Self-Education",
-            meta: "SoftUni AI · Oct 2026",
-            url: certificateLinks.aiEducation,
-          },
-          {
-            name: "AI for Images, Video and Audio",
-            meta: "SoftUni AI · Sep 2026",
-            url: certificateLinks.aiMedia,
+            name: "Implementing AI in Business",
+            meta: "SoftUni AI · Nov 2026",
+            url: certificateLinks.aiInBusiness,
           },
           { name: "AI Apps Basics", meta: "SoftUni AI · Aug 2026", url: certificateLinks.aiApps },
-          { name: "AI Automation", meta: "SoftUni · Jun 2026", url: certificateLinks.aiAutomation },
-          {
-            name: "AI Privacy, Security and Regulations",
-            meta: "SoftUni AI · Jun 2026",
-            url: certificateLinks.aiPrivacy,
-          },
           { name: "AI Mastery", meta: "Coursiv · May 2026" },
-          {
-            name: "Prompt Engineering",
-            meta: "SoftUni · Apr 2026",
-            url: certificateLinks.promptEngineering,
-          },
           { name: "AI Basics", meta: "SoftUni · Nov 2025", url: certificateLinks.aiBasics },
         ],
       },

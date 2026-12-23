@@ -47,9 +47,19 @@ const today = new Date().toLocaleDateString(lang === "bg" ? "bg-BG" : "en-GB", {
 function CV() {
   const c = t.cv;
   // Skip the languages list (shown separately) and groups without dated certificates.
-  const certCategories = t.certifications.categories.filter(
+  // A certificate listed in several groups on the site (e.g. "New Earned" and a folder) is printed
+  // once, in its last group.
+  const allCats = t.certifications.categories.filter(
     (cat) => !L.skipCerts.includes(cat.title) && cat.items.some((it) => /\d{4}/.test(it.meta)),
   );
+  const certCategories = allCats
+    .map((cat, ci) => ({
+      ...cat,
+      items: cat.items.filter(
+        (it) => !allCats.slice(ci + 1).some((later) => later.items.some((x) => x.name === it.name)),
+      ),
+    }))
+    .filter((cat) => cat.items.length > 0);
   return (
     <main className="cv">
       <header className="head">

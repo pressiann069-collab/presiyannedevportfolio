@@ -10,6 +10,8 @@ import { Button } from "@/components/ui/button";
 import { en } from "@/content/en";
 import {
   AI_CONTENT_MODULE,
+  AI_FUNDAMENTALS_PROJECTS,
+  isAiFundamentals,
   isAiContentModule,
   isMarketingFundamentals,
   isSeriesPart,
@@ -116,7 +118,8 @@ function Projects() {
   ];
 
   /** Shown on the page: not a series part and not inside a module folder. */
-  const visible = (p: PortfolioProject) => !isSeriesPart(p.slug) && !isAiContentModule(p.slug);
+  const visible = (p: PortfolioProject) =>
+    !isSeriesPart(p.slug) && !isAiContentModule(p.slug) && !isAiFundamentals(p.slug);
 
   const newestStudy =
     en.studies
@@ -236,6 +239,40 @@ function Projects() {
     </ModuleFolder>
   );
 
+  const aiFundamentalsFolder = (
+    <ModuleFolder
+      title="AI Fundamentals · SoftUni AI"
+      subtitle={
+        isBg
+          ? "Апр – Окт 2026 · модул от 6 курса, завършен · курсовите проекти"
+          : "Apr – Oct 2026 · six-course module, completed · the course projects"
+      }
+      chips={[
+        "Prompt Engineering",
+        "AI Automation",
+        "AI Privacy, Security and Regulations",
+        "AI for Images, Video and Audio",
+        "AI for Education and Self-Education",
+        "AI for Data Analysis",
+      ]}
+      link={{
+        label: isBg ? "Учебна програма" : "Curriculum",
+        href: "https://ai.softuni.bg/curriculum",
+      }}
+      count={
+        isBg
+          ? `${AI_FUNDAMENTALS_PROJECTS.length} проекта`
+          : `${AI_FUNDAMENTALS_PROJECTS.length} projects`
+      }
+    >
+      <div className="grid gap-4 md:grid-cols-2">
+        {AI_FUNDAMENTALS_PROJECTS.map((slug) => portfolioProjects.find((p) => p.slug === slug))
+          .filter((p): p is PortfolioProject => Boolean(p))
+          .map(projectCard)}
+      </div>
+    </ModuleFolder>
+  );
+
   return (
     <>
       <PageHeader title={t.projects.title} intro={t.projects.distinction} />
@@ -310,6 +347,7 @@ function Projects() {
                     <ExcelSeriesFolder />
                   </>
                 ) : null}
+                {g.id === "ai" ? aiFundamentalsFolder : null}
                 {projectGrid(g.category)}
               </section>
             );

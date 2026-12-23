@@ -52,6 +52,7 @@ export const certificateLinks = {
   marketingFolder:
     "https://drive.google.com/drive/folders/1ZFFGmZWDnK1baMjzBfPVH0s8MTSMD1WA?usp=sharing",
   aiAutomation: "https://ai.softuni.bg/Certificates/Details/16960/35caaef1",
+  aiInBusiness: "https://ai.softuni.bg/Certificates/Details/19377/18fe6cd7",
   promptEngineering: "https://ai.softuni.bg/Certificates/Details/16187/6546f3dd",
 };
 
