@@ -229,3 +229,228 @@ const audit001Bg: StudyPage = {
 };
 
 export const seoAudit001 = { en: audit001En, bg: audit001Bg };
+
+// Source: "SEO Audits 002 — Customer Retention" (PDF). Simulated lifecycle case; the audit framework
+// and the illustrative calculations are Presiyan's.
+
+const audit002En: StudyPage = {
+  eyebrow: "SEO Audit 002 · Customer Lifecycle · Simulated Case",
+  subtitle:
+    "A landscaping and garden maintenance business wins new customers, but few rebook after their first visit. More acquisition alone will not fix retention: what happens after that first visit, and how SEO, email, ads and sales turn it into the next booking.",
+  status:
+    "Simulated lifecycle case. The audit framework and the illustrative calculations are mine; the £120 visit value, three visits, margin and acquisition cost are assumptions, not client data.",
+  meta: [
+    ["Situation", "Landscaping & garden maintenance · first bookings, few repeat visits"],
+    ["Focus", "Retention and the path from discovery to repeat revenue"],
+    ["Channels", "SEO, email, Meta Ads retargeting, sales follow-up, CRM"],
+    ["Series", "SEO Audits"],
+  ],
+  tags: ["Retention", "Customer lifecycle", "CLV", "Email", "Retargeting", "Local SEO"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · The situation",
+      title: "First booking. No second visit.",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            { title: "Discovery", body: "Organic search and relevant ads" },
+            { title: "First visit", body: "The customer books garden care" },
+            { title: "Repeat", body: "A seasonal reminder and a repeat visit" },
+          ],
+        },
+        {
+          t: "callout",
+          label: "First check · Retention",
+          text: "Why are customers not returning? Segment past customers by service and last visit date, find the natural seasonal intervals, and test personalised follow-ups instead of sending the same promotion to everyone.",
+        },
+      ],
+    },
+    {
+      label: "02 · Four decisions",
+      title: "Each one covers a part of the customer's year",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Email · seasonal follow-up",
+              body: "Follow up based on the last service: a spring lawn-care customer may need an autumn reminder, a garden design client ongoing maintenance. No daily generic promotions.",
+              meta: "Past clients",
+            },
+            {
+              title: "CLV · £360",
+              body: "£120 a visit × three seasonal visits = £360 across the relationship. This is revenue-based CLV, not profit, acquisition cost or ad spend.",
+              meta: "Customer value",
+            },
+            {
+              title: "Meta Ads · retarget interest",
+              body: "Retarget people who viewed a seasonal service page with that same service, exclude recently booked customers, and measure confirmed bookings rather than clicks.",
+              meta: "Maintenance",
+            },
+            {
+              title: "Sales · find the next need",
+              body: "Follow up after each visit: satisfaction, timing, related work. Offer a relevant service instead of blanket discounts or only chasing new prospects.",
+              meta: "Existing clients",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · The retention audit",
+      title: "Measure the value after the click",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Data · seasonal searches to rebookings",
+              body: "Map queries like “autumn lawn care” to dedicated service pages and compare organic customers' repeat rates in the CRM.",
+            },
+            {
+              title: "Test · season-based sequences",
+              body: "Link permitted reminders to those pages; track rebookings, unsubscribes and lift against a holdout group.",
+            },
+            {
+              title: "Sales · a follow-up process",
+              body: "Set follow-up dates, log garden needs, record repeat revenue, and deduplicate bookings across CRM and ad reports.",
+            },
+          ],
+        },
+        {
+          t: "keyValue",
+          title: "Customer economics · illustrative assumptions",
+          rows: [
+            { k: "CLV (revenue)", v: "£120 × 3 visits = £360" },
+            { k: "Contribution at a 40% margin", v: "£360 × 40% = £144" },
+            { k: "After £60 acquisition cost", v: "£144 − £60 = £84 before overhead" },
+            { k: "One visit only", v: "£48 contribution, £12 short of the acquisition cost" },
+          ],
+        },
+        {
+          t: "p",
+          text: "CLV is not profit. One visit does not pay back what it cost to win the customer, which is why the second booking matters more than another new one.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "One visit is a start. Build the next booking.",
+  closing:
+    "I connect what SEO and ads bring in with what email, sales and the CRM do after the first visit, so retention is measured in repeat bookings.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Audit PDF",
+};
+
+const audit002Bg: StudyPage = {
+  eyebrow: "SEO одит 002 · Жизнен цикъл на клиента · Симулиран казус",
+  subtitle:
+    "Фирма за озеленяване и поддръжка на градини привлича нови клиенти, но малко от тях се записват отново след първото посещение. Повече реклама сама по себе си няма да оправи задържането: какво се случва след първото посещение и как SEO, имейл, реклами и продажби го превръщат в следващо записване.",
+  status:
+    "Симулиран казус за жизнения цикъл на клиента. Рамката на одита и примерните изчисления са мои; стойността от £120 на посещение, трите посещения, маржът и цената за привличане са допускания, а не данни от клиент.",
+  meta: [
+    ["Ситуация", "Озеленяване и поддръжка на градини · първи записвания, малко повторни"],
+    ["Фокус", "Задържане и пътят от откриването до повторния приход"],
+    ["Канали", "SEO, имейл, ретаргетинг в Meta Ads, проследяване от продажби, CRM"],
+    ["Поредица", "SEO одити"],
+  ],
+  tags: ["Задържане", "Жизнен цикъл на клиента", "CLV", "Имейл", "Ретаргетинг", "Локално SEO"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Ситуацията",
+      title: "Първо записване. Второ посещение няма.",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            { title: "Откриване", body: "Органично търсене и релевантни реклами" },
+            { title: "Първо посещение", body: "Клиентът записва поддръжка на градината" },
+            { title: "Повторно", body: "Сезонно напомняне и ново посещение" },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Първа проверка · Задържане",
+          text: "Защо клиентите не се връщат? Разделяш досегашните клиенти по услуга и дата на последното посещение, намираш естествените сезонни интервали и тестваш лични напомняния, вместо една и съща промоция за всички.",
+        },
+      ],
+    },
+    {
+      label: "02 · Четири решения",
+      title: "Всяко покрива част от годината на клиента",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Имейл · сезонно напомняне",
+              body: "Напомняш според последната услуга: клиент с пролетна грижа за тревата може да има нужда от есенно напомняне, а клиент с проект за градина — от редовна поддръжка. Без ежедневни общи промоции.",
+              meta: "Досегашни клиенти",
+            },
+            {
+              title: "CLV · £360",
+              body: "£120 на посещение × три сезонни посещения = £360 за цялата връзка с клиента. Това е стойност по приходи, а не печалба, цена за привличане или рекламен разход.",
+              meta: "Стойност на клиента",
+            },
+            {
+              title: "Meta Ads · ретаргетинг на интерес",
+              body: "Показваш на хора, разгледали сезонна услуга, същата услуга, изключваш наскоро записаните и мериш потвърдени записвания, а не кликове.",
+              meta: "Поддръжка",
+            },
+            {
+              title: "Продажби · следващата нужда",
+              body: "Свързваш се след всяко посещение: доволство, време, свързана работа. Предлагаш подходяща услуга вместо общи отстъпки или само търсене на нови клиенти.",
+              meta: "Настоящи клиенти",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · Одитът за задържане",
+      title: "Мери стойността след клика",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Данни · от сезонни търсения до повторни записвания",
+              body: "Свързваш заявки като „есенна грижа за тревата“ със специални страници за услугите и сравняваш колко често се връщат органичните клиенти в CRM.",
+            },
+            {
+              title: "Тест · последователности по сезон",
+              body: "Свързваш разрешените напомняния с тези страници и следиш повторните записвания, отписванията и ефекта спрямо контролна група.",
+            },
+            {
+              title: "Продажби · процес за проследяване",
+              body: "Задаваш дати за обаждане, записваш нуждите на градината, отчиташ повторния приход и махаш дублираните записвания между CRM и рекламните отчети.",
+            },
+          ],
+        },
+        {
+          t: "keyValue",
+          title: "Икономика на клиента · примерни допускания",
+          rows: [
+            { k: "CLV (по приходи)", v: "£120 × 3 посещения = £360" },
+            { k: "Принос при 40% марж", v: "£360 × 40% = £144" },
+            { k: "След £60 за привличане", v: "£144 − £60 = £84 преди общите разходи" },
+            { k: "Само едно посещение", v: "£48 принос, с £12 по-малко от цената за привличане" },
+          ],
+        },
+        {
+          t: "p",
+          text: "CLV не е печалба. Едно посещение не връща парите, похарчени за спечелване на клиента, затова второто записване е по-важно от още едно ново.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Едно посещение е начало. Изгради следващото записване.",
+  closing:
+    "Свързвам това, което носят SEO и рекламите, с това, което имейлът, продажбите и CRM правят след първото посещение, така че задържането се мери в повторни записвания.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж одита (PDF)",
+};
+
+export const seoAudit002 = { en: audit002En, bg: audit002Bg };

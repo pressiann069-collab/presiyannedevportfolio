@@ -23,7 +23,7 @@ import {
   businessDecision003,
   businessDecision004,
 } from "./studies/businessDecisions";
-import { seoAudit001 } from "./studies/seoAudits";
+import { seoAudit001, seoAudit002 } from "./studies/seoAudits";
 import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
 import { implementingAiStudy } from "./studies/implementingAi";
 
@@ -124,6 +124,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж презентацията (PDF)",
     },
     study: canvaComicShelfStudy,
+  },
+  {
+    slug: "seo-audit-002-customer-retention",
+    date: "2026-12",
+    category: "SEO Audits",
+    speculative: true,
+    badge: { en: "Simulated case", bg: "Симулиран казус" },
+    pdf: file("projects/seo-audit-002-customer-retention.pdf"),
+    metaDescription:
+      "SEO Audit 002: a landscaping business wins first bookings but few customers return. Four retention decisions, a retention audit from seasonal searches to rebookings, and illustrative CLV economics. A simulated case.",
+    en: {
+      title: "SEO Audit 002 — Customer Retention: First Booking, No Second Visit",
+      summary:
+        "A landscaping business wins first bookings, but few customers return. Four retention decisions (seasonal email, CLV, Meta retargeting, sales follow-up), a retention audit from seasonal searches to rebookings, and why one visit does not pay back acquisition.",
+      type: "Customer lifecycle · Simulated case; audit framework and calculations by me.",
+      cta: "View Audit PDF",
+    },
+    bg: {
+      title: "SEO одит 002 — задържане на клиенти: първо записване, второ посещение няма",
+      summary:
+        "Фирма за поддръжка на градини печели първи записвания, но малко клиенти се връщат. Четири решения за задържане (сезонен имейл, CLV, ретаргетинг в Meta, проследяване от продажби), одит от сезонните търсения до повторните записвания и защо едно посещение не връща цената за привличане.",
+      type: "Жизнен цикъл на клиента · Симулиран казус; рамката и изчисленията са мои.",
+      cta: "Виж одита (PDF)",
+    },
+    study: seoAudit002,
   },
   {
     slug: "seo-audit-001-dental-clinic",
