@@ -37,16 +37,7 @@ export const Route = createFileRoute("/projects/")({
 });
 
 // One page for all work. Sections and items are ordered newest first.
-const filters = [
-  "all",
-  "case-studies",
-  "decisions",
-  "seo",
-  "video",
-  "copywriting",
-  "ai",
-  "data",
-] as const;
+const filters = ["all", "case-studies", "practice", "video", "copywriting", "ai", "data"] as const;
 type Filter = (typeof filters)[number];
 
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -66,8 +57,7 @@ function Projects() {
     ? {
         all: "Всички",
         "case-studies": "Дигитален маркетинг",
-        decisions: "Бизнес решения",
-        seo: "SEO одити",
+        practice: "Казуси и практика",
         video: "Видео",
         copywriting: "Копирайтинг",
         ai: "Проекти с AI",
@@ -76,24 +66,39 @@ function Projects() {
     : {
         all: "All",
         "case-studies": "Digital Marketing",
-        decisions: "Business Decisions",
-        seo: "SEO Audits",
+        practice: "Case Practice",
         video: "Video",
         copywriting: "Copywriting",
         ai: "AI Projects",
         data: "Data Analysis",
       };
 
-  const groups = [
+  /** Case-practice series: each becomes a folder in the "Case Practice" section, newest case first. */
+  const practiceSeries = [
     {
-      id: "decisions" as const,
       category: "Business Decisions",
       title: isBg ? "Бизнес решения" : "Business Decisions",
+      chips: isBg
+        ? ["Комуникация с клиенти", "Ценообразуване", "Квалифициране на клиенти"]
+        : ["Client communication", "Pricing", "Sales qualification"],
+      noun: isBg ? ["казус", "казуса"] : ["case", "cases"],
     },
     {
-      id: "seo" as const,
       category: "SEO Audits",
       title: isBg ? "SEO одити" : "SEO Audits",
+      chips: isBg
+        ? ["Локално SEO", "Намерение при търсене", "ROI"]
+        : ["Local SEO", "Search intent", "ROI"],
+      noun: isBg ? ["одит", "одита"] : ["audit", "audits"],
+    },
+  ];
+
+  const groups = [
+    {
+      // Short simulated cases, one folder per series (Business Decisions, SEO Audits, …).
+      id: "practice" as const,
+      category: "Case Practice",
+      title: isBg ? "Казуси и практика" : "Case Practice",
     },
     {
       id: "video" as const,
@@ -135,6 +140,10 @@ function Projects() {
         (g) =>
           g.id === "data" ||
           g.id === "ai" /* holds the AI Fundamentals folder */ ||
+          (g.id === "practice" &&
+            practiceSeries.some((sr) =>
+              portfolioProjects.some((p) => p.category === sr.category),
+            )) ||
           portfolioProjects.some((p) => p.category === g.category && visible(p)),
       )
       .map((g) => ({
@@ -151,8 +160,7 @@ function Projects() {
     .sort(
       (a, b) =>
         Number(b.id === "case-studies") - Number(a.id === "case-studies") ||
-        Number(b.id === "decisions") - Number(a.id === "decisions") ||
-        Number(b.id === "seo") - Number(a.id === "seo") ||
+        Number(b.id === "practice") - Number(a.id === "practice") ||
         Number(a.id === "data") - Number(b.id === "data") ||
         b.newest.localeCompare(a.newest),
     );
@@ -276,6 +284,29 @@ function Projects() {
     </ModuleFolder>
   );
 
+  const practiceFolders = (
+    <>
+      {practiceSeries.map((sr) => {
+        const items = portfolioProjects
+          .filter((p) => p.category === sr.category)
+          .sort((x, y) => y.date.localeCompare(x.date));
+        const latest = items[0];
+        if (!latest) return null;
+        return (
+          <ModuleFolder
+            key={sr.category}
+            title={sr.title}
+            subtitle={`${isBg ? "Последен" : "Latest"}: ${latest[lang].title}`}
+            chips={sr.chips}
+            count={`${items.length} ${items.length === 1 ? sr.noun[0] : sr.noun[1]}`}
+          >
+            <div className="grid gap-4 md:grid-cols-2">{items.map(projectCard)}</div>
+          </ModuleFolder>
+        );
+      })}
+    </>
+  );
+
   return (
     <>
       <PageHeader title={t.projects.title} intro={t.projects.distinction} />
@@ -351,6 +382,7 @@ function Projects() {
                   </>
                 ) : null}
                 {g.id === "ai" ? aiFundamentalsFolder : null}
+                {g.id === "practice" ? practiceFolders : null}
                 {projectGrid(g.category)}
               </section>
             );
