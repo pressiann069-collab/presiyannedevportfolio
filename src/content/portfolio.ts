@@ -378,7 +378,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "ai-brand-identity-studio-visuals",
-    date: "2026-11",
+    date: "2026-09",
     category: "AI/Automation",
     speculative: false,
     cover: { en: "projects/pn-office-after.jpg", bg: "projects/pn-office-after.jpg" },
@@ -388,21 +388,21 @@ export const portfolioProjects: PortfolioProject[] = [
       title: "Brand Identity, Studio Interior Concept & AI Video Production",
       summary:
         "A complete brand look for a digital agency, a photorealistic architectural transformation of an office space and automated short-form video for social media.",
-      type: "AI Design & Media · Playground AI · ArchiVinci · Revid.ai · OpusClip",
+      type: "AI for Images, Video and Audio course project · SoftUni AI · September 2026 · Playground AI · ArchiVinci · Revid.ai · OpusClip",
       cta: "View Project",
     },
     bg: {
       title: "Визуална идентичност, интериорна студио концепция и AI видео продукция",
       summary:
         "Създаване на цялостна бранд визия за дигитална агенция, фотореалистична архитектурна трансформация на офис пространство и автоматизирана видео продукция за социални мрежи.",
-      type: "AI Design & Media · Playground AI · ArchiVinci · Revid.ai · OpusClip",
+      type: "Курсов проект AI for Images, Video and Audio · SoftUni AI · септември 2026 · Playground AI · ArchiVinci · Revid.ai · OpusClip",
       cta: "Виж проекта",
     },
     study: aiBrandMediaStudy,
   },
   {
     slug: "booking-funnel-audit-ai-knowledge-assistant",
-    date: "2026-11",
+    date: "2026-10",
     category: "AI/Automation",
     speculative: false,
     cover: { en: "projects/booking-funnel-en.svg", bg: "projects/booking-funnel-bg.svg" },
@@ -412,7 +412,7 @@ export const portfolioProjects: PortfolioProject[] = [
       title: "Booking Funnel Audit & an AI Assistant That Cites Its Sources",
       summary:
         "A method for finding where customers drop off when booking a service online, and a closed AI knowledge base built on verified technical documentation.",
-      type: "UX Research & AI Systems · OpenAI Deep Research · Google NotebookLM · GA4",
+      type: "AI for Education and Self-Education course project · SoftUni AI · October 2026 · OpenAI Deep Research · Google NotebookLM · GA4",
       cta: "View Project",
     },
     bg: {
@@ -420,7 +420,7 @@ export const portfolioProjects: PortfolioProject[] = [
         "Одит на онлайн резервационна фуния и AI асистент, който цитира източници без халюцинации",
       summary:
         "Методология за откриване на загуби на клиенти при онлайн записване за услуги и изграждане на затворени AI бази знания по проверена техническа документация.",
-      type: "UX Research & AI Systems · OpenAI Deep Research · Google NotebookLM · GA4",
+      type: "Курсов проект AI for Education and Self-Education · SoftUni AI · октомври 2026 · OpenAI Deep Research · Google NotebookLM · GA4",
       cta: "Виж проекта",
     },
     study: funnelAuditStudy,
@@ -1134,6 +1134,8 @@ export const isAiContentModule = (slug: string) =>
  *  shown together in one folder (newest first). */
 export const AI_FUNDAMENTALS_PROJECTS = [
   "sol-bor-ai-data-analysis",
+  "booking-funnel-audit-ai-knowledge-assistant",
+  "ai-brand-identity-studio-visuals",
   "ai-privacy-regulations-talentmatch",
   "ai-automation-workflows",
   "prompt-engineering-case-studies",

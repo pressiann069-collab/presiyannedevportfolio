@@ -13,11 +13,11 @@ const links = {
 /* ─────────────── AI Brand Identity, Studio Visuals & AI Media ─────────────── */
 
 const brandEn: StudyPage = {
-  eyebrow: "AI Design & Media · Practical AI Project",
+  eyebrow: "AI for Images, Video and Audio · SoftUni AI · Course Project",
   subtitle:
     "A complete brand look for a digital agency, a photorealistic transformation of an empty office into a working studio, and automated short-form video for social media.",
   status:
-    "Practical AI project for my own brand concept, PN Digital Services. The office render is an AI concept visualisation of an empty room, not a finished fit-out; no client or business results are claimed.",
+    "Course project for AI for Images, Video and Audio (SoftUni AI, September 2026), built around my own brand concept, PN Digital Services. The office render is an AI concept visualisation of an empty room, not a finished fit-out; no client or business results are claimed.",
   meta: [
     ["Role", "Concept, prompting, art direction, selection"],
     ["Tools", "Playground AI, ArchiVinci, Revid.ai, OpusClip"],
@@ -150,11 +150,11 @@ const brandEn: StudyPage = {
 };
 
 const brandBg: StudyPage = {
-  eyebrow: "AI Design & Media · Практически AI проект",
+  eyebrow: "AI for Images, Video and Audio · SoftUni AI · Курсов проект",
   subtitle:
     "Цялостна бранд визия за дигитална агенция, фотореалистична трансформация на празен офис в работно студио и автоматизирана видео продукция за социални мрежи.",
   status:
-    "Практически AI проект за моя бранд концепция PN Digital Services. Рендерът на офиса е AI визуализация на концепция за празно помещение, а не реално обзавеждане; не се твърдят клиентски или бизнес резултати.",
+    "Курсов проект за AI for Images, Video and Audio (SoftUni AI, септември 2026 г.), изграден около моя бранд концепция PN Digital Services. Рендерът на офиса е AI визуализация на концепция за празно помещение, а не реално обзавеждане; не се твърдят клиентски или бизнес резултати.",
   meta: [
     ["Роля", "Концепция, промптове, арт дирекция, подбор"],
     ["Инструменти", "Playground AI, ArchiVinci, Revid.ai, OpusClip"],
@@ -289,11 +289,11 @@ const brandBg: StudyPage = {
 /* ───────── Conversion Funnel Audit & Grounded AI Knowledge Assistant ───────── */
 
 const funnelEn: StudyPage = {
-  eyebrow: "UX Research & AI Systems · Practical AI Project",
+  eyebrow: "AI for Education and Self-Education · SoftUni AI · Course Project",
   subtitle:
     "A method for finding where customers drop off when they book a service online, and a closed AI knowledge base built only on verified documentation.",
   status:
-    "Practical AI project. It describes a methodology; no real client data, conversion rates or results are shown. The funnel diagram is illustrative.",
+    "Course project for AI for Education and Self-Education (SoftUni AI, October 2026). It describes a methodology; no real client data, conversion rates or results are shown. The funnel diagram is illustrative.",
   meta: [
     ["Role", "Research, audit method, knowledge-base design"],
     ["Tools", "OpenAI Deep Research, Google NotebookLM, GA4 Funnel Exploration"],
@@ -395,11 +395,11 @@ const funnelEn: StudyPage = {
 };
 
 const funnelBg: StudyPage = {
-  eyebrow: "UX Research & AI Systems · Практически AI проект",
+  eyebrow: "AI for Education and Self-Education · SoftUni AI · Курсов проект",
   subtitle:
     "Методология за откриване на загуби на клиенти при онлайн записване за услуги и изграждане на затворена AI база знания само по проверена документация.",
   status:
-    "Практически AI проект. Описва методология; не се показват реални клиентски данни, конверсии или резултати. Диаграмата на фунията е илюстративна.",
+    "Курсов проект за AI for Education and Self-Education (SoftUni AI, октомври 2026 г.). Описва методология; не се показват реални клиентски данни, конверсии или резултати. Диаграмата на фунията е илюстративна.",
   meta: [
     ["Роля", "Проучване, метод за одит, дизайн на базата знания"],
     ["Инструменти", "OpenAI Deep Research, Google NotebookLM, GA4 Funnel Exploration"],

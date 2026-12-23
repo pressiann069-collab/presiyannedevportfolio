@@ -133,7 +133,9 @@ function Projects() {
       // A section with nothing left to show (e.g. all its work sits in a module folder) is hidden.
       .filter(
         (g) =>
-          g.id === "data" || portfolioProjects.some((p) => p.category === g.category && visible(p)),
+          g.id === "data" ||
+          g.id === "ai" /* holds the AI Fundamentals folder */ ||
+          portfolioProjects.some((p) => p.category === g.category && visible(p)),
       )
       .map((g) => ({
         id: g.id,
