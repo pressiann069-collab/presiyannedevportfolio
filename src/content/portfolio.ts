@@ -6,6 +6,7 @@ export const portfolioCategories = [
   "Video Editing",
   "Business Decisions",
   "SEO Audits",
+  "Profit Systems",
 ] as const;
 export type PortfolioCategory = (typeof portfolioCategories)[number];
 import type { VideoCase } from "./videoCase";
@@ -24,6 +25,7 @@ import {
   businessDecision004,
 } from "./studies/businessDecisions";
 import { seoAudit001, seoAudit002 } from "./studies/seoAudits";
+import { profitSystem001 } from "./studies/profitSystems";
 import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
 import { implementingAiStudy } from "./studies/implementingAi";
 
@@ -124,6 +126,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж презентацията (PDF)",
     },
     study: canvaComicShelfStudy,
+  },
+  {
+    slug: "profit-systems-001-content-engine",
+    date: "2026-12",
+    category: "Profit Systems",
+    speculative: true,
+    badge: { en: "Framework", bg: "Рамка" },
+    pdf: file("projects/profit-systems-001-content-engine.pdf"),
+    metaDescription:
+      "Profit Systems 001, The Audience-Led Content Engine: turn real audience questions into a weekly content loop and judge it on inquiries, visits and contribution. Illustrative barbershop pilot figures.",
+    en: {
+      title: "Profit Systems 001 — The Audience-Led Content Engine",
+      summary:
+        "Turn real audience questions into content that brings qualified demand: a signal log from comments and reviews, a weekly Gather → Prioritise → Produce → Distribute → Learn loop, and an illustrative barbershop model from inquiries to net contribution.",
+      type: "Marketing system framework · Illustrative figures, not client results.",
+      cta: "View System PDF",
+    },
+    bg: {
+      title: "Profit Systems 001 — система за съдържание, водена от аудиторията",
+      summary:
+        "Превърни реалните въпроси на аудиторията в съдържание, което носи качествено търсене: дневник на сигналите от коментари и отзиви, седмичен цикъл Събиране → Приоритет → Създаване → Разпространение → Учене и примерен модел за бръснарница от запитвания до нетен принос.",
+      type: "Рамка за маркетингова система · Примерни числа, а не резултати на клиент.",
+      cta: "Виж системата (PDF)",
+    },
+    study: profitSystem001,
   },
   {
     slug: "seo-audit-002-customer-retention",

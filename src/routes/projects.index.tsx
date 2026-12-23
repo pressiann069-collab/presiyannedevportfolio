@@ -96,6 +96,14 @@ function Projects() {
         : ["Local SEO", "Search intent", "Customer retention", "ROI & CLV"],
       noun: isBg ? ["одит", "одита"] : ["audit", "audits"],
     },
+    {
+      category: "Profit Systems",
+      title: "Profit Systems",
+      chips: isBg
+        ? ["Контент стратегия", "Проучване на аудиторията", "Икономика на единица"]
+        : ["Content strategy", "Audience research", "Unit economics"],
+      noun: isBg ? ["система", "системи"] : ["system", "systems"],
+    },
   ];
 
   const groups = [
