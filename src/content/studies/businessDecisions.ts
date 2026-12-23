@@ -521,3 +521,169 @@ const case003Bg: StudyPage = {
 };
 
 export const businessDecision003 = { en: case003En, bg: case003Bg };
+
+// Source: "Business Decisions — Case 004" (PDF). A simulated client situation, not a real client.
+
+const case004En: StudyPage = {
+  eyebrow: "Case 004 · Client Conflict · Simulation",
+  subtitle:
+    "A laser tag arena's SEO and ads strategy ranks on page one and revenue is up 55%. Now its biggest rival offers twice the fee for the same strategy, and there is no non-compete clause. Would you trade trust for $3,500?",
+  status:
+    "Simulation: a realistic client scenario used to show my reasoning. It is not a real client, and no results are claimed.",
+  meta: [
+    ["Situation", "Two laser tag arenas in one metro area · rival offers 2× the fee"],
+    ["Skill", "Handling a conflict of interest"],
+    ["Format", "One decision, the risk, one script, the next step with the client"],
+    ["Series", "Business Decisions · Marketing & Client Management"],
+  ],
+  tags: ["Conflict of interest", "Client trust", "Local SEO", "Paid search", "Agency policy"],
+  headline: [
+    { value: "$1,750", label: "Current monthly fee" },
+    { value: "$3,500", label: "Rival's monthly offer" },
+  ],
+  sections: [
+    {
+      label: "01 · The situation",
+      title: "Would you trade trust for $3,500?",
+      blocks: [
+        {
+          t: "p",
+          text: "Reid built a local SEO and ads strategy for a laser tag arena. It ranks on page one for every local keyword and revenue is up 55%. Now its biggest rival wants the same strategy for twice his fee. Both arenas serve one metro area with limited laser tag demand, so a search position or ad click won by one is lost by the other. There is no non-compete clause.",
+        },
+      ],
+    },
+    {
+      label: "02 · My decision",
+      title: "Decline if the purpose is to copy the current client's campaign",
+      blocks: [
+        {
+          t: "p",
+          text: "The contract may not prohibit it, but the commercial conflict is obvious: both arenas compete for the same local searches, ad auctions and customers.",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "What I would lose",
+              body: "The extra $3,500 a month is attractive, but it puts the existing $1,750 retainer, future referrals and my reputation at risk. If both clients leave, fees from this niche fall to $0. The upside is capped at one retainer; the downside is the agency's long-term equity.",
+            },
+            {
+              title: "Why a different strategy is not enough",
+              body: "In one local niche, both bidding algorithms chase the same conversion signals and inflate each other's costs. I would never reuse confidential campaign data. A genuinely separate scope would need disclosure first and the existing client's informed consent.",
+            },
+          ],
+        },
+        {
+          t: "quote",
+          text: "“Thank you for the offer. I maintain category exclusivity as a matter of agency policy, and my local entertainment slot is currently filled, so I must decline. I would be happy to refer you to another qualified marketer.”",
+        },
+      ],
+    },
+    {
+      label: "03 · The existing client",
+      title: "No leverage, a separate pricing conversation",
+      blocks: [
+        {
+          t: "p",
+          text: "I would not use the rival's offer as a threat to raise my fee. If the results and workload justify a higher rate, I would discuss pricing separately, based on expanded scope, ROI benchmarks and the value of proactively offering category exclusivity.",
+        },
+        {
+          t: "callout",
+          label: "The principle",
+          text: "A short-term revenue opportunity is not worth undermining the trust that made it possible.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Need a marketer who protects your position, not just your rankings?",
+  closing:
+    "I keep one client per local category, never reuse campaign data, and talk about price on the merits.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Case PDF",
+};
+
+const case004Bg: StudyPage = {
+  eyebrow: "Казус 004 · Конфликт с клиент · Симулация",
+  subtitle:
+    "SEO и рекламната стратегия на зала за лазертаг я извеждат на първа страница, а приходите са с 55% нагоре. Сега най-големият конкурент предлага двойна такса за същата стратегия, а клауза за неконкуренция няма. Би ли заменил доверието за $3 500?",
+  status:
+    "Симулация: реалистичен казус с клиент, който показва как разсъждавам. Не е реален клиент и не се твърдят резултати.",
+  meta: [
+    ["Ситуация", "Две зали за лазертаг в един град · конкурентът предлага 2× таксата"],
+    ["Умение", "Справяне с конфликт на интереси"],
+    ["Формат", "Едно решение, рискът, една реплика, следващата стъпка с клиента"],
+    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+  ],
+  tags: [
+    "Конфликт на интереси",
+    "Доверие на клиента",
+    "Локално SEO",
+    "Платено търсене",
+    "Политика на агенцията",
+  ],
+  headline: [
+    { value: "$1 750", label: "Сегашна месечна такса" },
+    { value: "$3 500", label: "Месечна оферта на конкурента" },
+  ],
+  sections: [
+    {
+      label: "01 · Ситуацията",
+      title: "Би ли заменил доверието за $3 500?",
+      blocks: [
+        {
+          t: "p",
+          text: "Рийд изгражда стратегия за локално SEO и реклами за зала за лазертаг. Тя е на първа страница за всяка местна ключова дума, а приходите са с 55% нагоре. Сега най-големият конкурент иска същата стратегия за двойна такса. Двете зали обслужват един град с ограничено търсене на лазертаг, така че позиция в търсачката или клик по реклама, спечелени от едната, са загубени за другата. Клауза за неконкуренция няма.",
+        },
+      ],
+    },
+    {
+      label: "02 · Моето решение",
+      title: "Отказвам, ако целта е да се копира кампанията на сегашния клиент",
+      blocks: [
+        {
+          t: "p",
+          text: "Договорът може и да не го забранява, но търговският конфликт е очевиден: двете зали се борят за едни и същи местни търсения, рекламни търгове и клиенти.",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Какво бих загубил",
+              body: "Допълнителните $3 500 на месец са примамливи, но рискуват сегашните $1 750, бъдещите препоръки и репутацията ми. Ако и двата клиента си тръгнат, таксите от тази ниша падат до $0. Ползата е най-много една такса; рискът е дългосрочната стойност на агенцията.",
+            },
+            {
+              title: "Защо различна стратегия не стига",
+              body: "В една местна ниша двата алгоритъма за наддаване гонят едни и същи сигнали за конверсия и вдигат цените си взаимно. Никога не бих използвал повторно поверителни данни от кампании. Наистина отделен обхват би изисквал първо да кажа за конфликта и информирано съгласие от сегашния клиент.",
+            },
+          ],
+        },
+        {
+          t: "quote",
+          text: "„Благодаря за офертата. Като политика на агенцията работя с един клиент в категория, а мястото за местни развлечения в момента е заето, затова трябва да откажа. С удоволствие ще ви препоръчам друг квалифициран маркетолог.“",
+        },
+      ],
+    },
+    {
+      label: "03 · Сегашният клиент",
+      title: "Без натиск, отделен разговор за цената",
+      blocks: [
+        {
+          t: "p",
+          text: "Не бих използвал офертата на конкурента като заплаха, за да вдигна таксата си. Ако резултатите и работата оправдават по-висока цена, бих обсъдил цената отделно, на базата на по-широк обхват, сравнения за възвръщаемост и стойността да предложа сам ексклузивност в категорията.",
+        },
+        {
+          t: "callout",
+          label: "Принципът",
+          text: "Краткосрочна възможност за приход не си струва да подкопае доверието, което я е направило възможна.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Нужен ви е маркетолог, който пази позицията ви, а не само класирането?",
+  closing:
+    "Работя с един клиент в местна категория, никога не използвам повторно данни от кампании и говоря за цена по същество.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж казуса (PDF)",
+};
+
+export const businessDecision004 = { en: case004En, bg: case004Bg };

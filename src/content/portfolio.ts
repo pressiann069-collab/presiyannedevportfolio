@@ -21,6 +21,7 @@ import {
   businessDecision001,
   businessDecision002,
   businessDecision003,
+  businessDecision004,
 } from "./studies/businessDecisions";
 import { seoAudit001 } from "./studies/seoAudits";
 import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
@@ -148,6 +149,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж одита (PDF)",
     },
     study: seoAudit001,
+  },
+  {
+    slug: "business-decision-004-client-conflict",
+    date: "2026-12",
+    category: "Business Decisions",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/business-decision-004-client-conflict.pdf"),
+    metaDescription:
+      "Business Decisions, Case 004: a laser tag arena's rival offers twice the fee for the same local SEO and ads strategy, with no non-compete clause. Why I would decline and how I would handle both. A simulation.",
+    en: {
+      title: "Case 004 — Would You Trade Trust for $3,500?",
+      summary:
+        "A client's biggest local rival offers twice the fee ($3,500 vs. $1,750) for the same strategy, and there is no non-compete. My decision: decline, keep category exclusivity, never reuse campaign data, and discuss the current fee separately on its merits.",
+      type: "Client conflict · Marketing & client management · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 004 — би ли заменил доверието за $3 500?",
+      summary:
+        "Най-големият местен конкурент на клиент предлага двойна такса ($3 500 срещу $1 750) за същата стратегия, а клауза за неконкуренция няма. Моето решение: отказвам, пазя ексклузивност в категорията, никога не използвам повторно данни от кампании и обсъждам сегашната такса отделно, по същество.",
+      type: "Конфликт с клиент · Маркетинг и работа с клиенти · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision004,
   },
   {
     slug: "business-decision-003-sales-qualification",

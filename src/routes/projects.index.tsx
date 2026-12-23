@@ -79,8 +79,13 @@ function Projects() {
       category: "Business Decisions",
       title: isBg ? "Бизнес решения" : "Business Decisions",
       chips: isBg
-        ? ["Комуникация с клиенти", "Ценообразуване", "Квалифициране на клиенти"]
-        : ["Client communication", "Pricing", "Sales qualification"],
+        ? [
+            "Комуникация с клиенти",
+            "Ценообразуване",
+            "Квалифициране на клиенти",
+            "Конфликт на интереси",
+          ]
+        : ["Client communication", "Pricing", "Sales qualification", "Conflicts of interest"],
       noun: isBg ? ["казус", "казуса"] : ["case", "cases"],
     },
     {
