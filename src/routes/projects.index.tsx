@@ -99,8 +99,14 @@ function Projects() {
       category: "SEO Audits",
       title: isBg ? "SEO одити" : "SEO Audits",
       chips: isBg
-        ? ["Локално SEO", "Намерение при търсене", "Задържане на клиенти", "ROI и CLV"]
-        : ["Local SEO", "Search intent", "Customer retention", "ROI & CLV"],
+        ? [
+            "Локално SEO",
+            "Намерение при търсене",
+            "Задържане на клиенти",
+            "Търсене по име",
+            "ROI и CLV",
+          ]
+        : ["Local SEO", "Search intent", "Customer retention", "Branded search", "ROI & CLV"],
       noun: isBg ? ["одит", "одита"] : ["audit", "audits"],
     },
     {

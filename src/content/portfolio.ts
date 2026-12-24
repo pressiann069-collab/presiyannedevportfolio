@@ -25,7 +25,7 @@ import {
   businessDecision004,
   businessDecision005,
 } from "./studies/businessDecisions";
-import { seoAudit001, seoAudit002 } from "./studies/seoAudits";
+import { seoAudit001, seoAudit002, seoAudit003 } from "./studies/seoAudits";
 import { profitSystem001 } from "./studies/profitSystems";
 import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
 import { implementingAiStudy } from "./studies/implementingAi";
@@ -152,6 +152,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж системата (PDF)",
     },
     study: profitSystem001,
+  },
+  {
+    slug: "seo-audit-003-referral-growth",
+    date: "2026-12",
+    category: "SEO Audits",
+    speculative: true,
+    badge: { en: "Simulated case", bg: "Симулиран казус" },
+    pdf: file("projects/seo-audit-003-referral-growth.pdf"),
+    metaDescription:
+      "SEO Audit 003: an SEO agency has happy clients but few referrals. Four decisions that earn introductions, a branded-search and partner-link audit, and illustrative referral economics. A simulated case.",
+    en: {
+      title: "SEO Audit 003 — Referral Growth: Happy Clients, No Referrals",
+      summary:
+        "Referred prospects may Google you before they reply. Four decisions that earn introductions, an audit of branded search, partner links and CRM records, and an illustrative model of what ten introductions are worth.",
+      type: "Branded search · Simulated case adapted from Real World App's Daily Puzzle; audit plan and calculations by me.",
+      cta: "View Audit PDF",
+    },
+    bg: {
+      title: "SEO одит 003 — растеж чрез препоръки: доволни клиенти, никакви препоръки",
+      summary:
+        "Препоръчаният човек може да те потърси в Google, преди да отговори. Четири решения, които печелят запознанства, одит на търсенето по име, партньорските линкове и записите в CRM и примерна сметка колко струват десет запознанства.",
+      type: "Търсене по име · Симулиран казус, адаптиран от Daily Puzzle на Real World App; планът и изчисленията са мои.",
+      cta: "Виж одита (PDF)",
+    },
+    study: seoAudit003,
   },
   {
     slug: "seo-audit-002-customer-retention",

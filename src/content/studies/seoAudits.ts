@@ -454,3 +454,231 @@ const audit002Bg: StudyPage = {
 };
 
 export const seoAudit002 = { en: audit002En, bg: audit002Bg };
+
+// Source: "SEO Audits 003 — Referral Growth" (PDF). Simulated case adapted from Real World App's
+// Daily Puzzle; the audit plan and the illustrative calculations are Presiyan's.
+
+const audit003En: StudyPage = {
+  eyebrow: "SEO Audit 003 · Referrals & Branded Search · Simulated Case",
+  subtitle:
+    "An SEO agency does good work, but clients rarely introduce it to others. When they do, the prospect may Google its name before replying. How to earn the introduction and make sure search backs it up.",
+  status:
+    "Simulated case adapted from Real World App's Daily Puzzle. The audit plan and the illustrative calculations are mine; the introductions, close rate, fee, margin and rewards are assumptions, not client results.",
+  meta: [
+    ["Situation", "SEO agency · happy clients, few referrals"],
+    ["Focus", "The path from introduction to branded search to signed client"],
+    ["Tools", "Google Search Console, GA4, Business Profile, CRM"],
+    ["Series", "SEO Audits"],
+  ],
+  tags: ["Branded search", "Referrals", "Partnerships", "Link building", "GSC", "CRM"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · The situation",
+      title: "Happy clients. No referrals.",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            { title: "Trust", body: "The client is happy with the results" },
+            { title: "Introduction", body: "The client introduces a company they know" },
+            { title: "Search & book", body: "The prospect Googles the agency, then books" },
+          ],
+        },
+        {
+          t: "callout",
+          label: "First check · Branded search",
+          text: "What does a referred prospect see? Google the agency's name in a private window and look for a clear homepage, recent reviews and a relevant case study. Then list the happy clients nobody has asked for an introduction.",
+        },
+      ],
+    },
+    {
+      label: "02 · Four decisions",
+      title: "Earn the introduction, then back it up in search",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Ask after a proven result",
+              body: "Launch a referral programme with a clear incentive and ask right after a strong 90-day report. Request a Google review separately, with no reward attached.",
+              meta: "Referrals",
+            },
+            {
+              title: "Follow up with one useful finding",
+              body: "After an event, write personally about what you discussed and add one specific observation, such as a service page missing from Google. No instant proposal, no bulk mailing list.",
+              meta: "Networking",
+            },
+            {
+              title: "Send proof with the introduction",
+              body: "Ask the client to introduce you and get permission to make contact. Give them one link to forward: a case study from the prospect's sector.",
+              meta: "Introduction",
+            },
+            {
+              title: "Build search assets with partners",
+              body: "Team up with web designers and developers who serve the same clients. Co-write a niche guide that earns introductions, visits and relevant links.",
+              meta: "Partners",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · The referral audit",
+      title: "Audit the path to “yes”",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Brand SERP · own page one for your name",
+              body: "Check the homepage, Business Profile, reviews and case studies, and track branded queries in Search Console.",
+            },
+            {
+              title: "Partners · measure links and referral visits",
+              body: "List partner pages that link to you, compare their visits and enquiries in GA4, and fix broken links.",
+            },
+            {
+              title: "CRM · record who referred each enquiry",
+              body: "Ask “Who recommended us?” and “Did you look us up?”, then log referrer, date and outcome.",
+            },
+          ],
+        },
+        {
+          t: "keyValue",
+          title: "Referral economics · illustrative assumptions",
+          rows: [
+            { k: "New clients", v: "10 introductions × 20% = 2" },
+            { k: "Revenue over three months", v: "2 × £500 × 3 = £3,000" },
+            { k: "Contribution at a 40% margin", v: "£3,000 × 40% = £1,200" },
+            { k: "After two £100 referral rewards", v: "£1,200 − £200 = £1,000" },
+          ],
+        },
+        {
+          t: "p",
+          text: "The remaining £1,000 is before overhead and the time spent networking.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Would your search results win the referral?",
+  closing:
+    "I check what a recommended prospect finds when they search for you, and connect introductions, partner links and branded queries to signed clients.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Audit PDF",
+};
+
+const audit003Bg: StudyPage = {
+  eyebrow: "SEO одит 003 · Препоръки и търсене по име · Симулиран казус",
+  subtitle:
+    "SEO агенция работи добре, но клиентите ѝ рядко я препоръчват. А когато го направят, човекът отсреща може да потърси името ѝ в Google, преди да отговори. Как се печели препоръката и как търсенето да я потвърди.",
+  status:
+    "Симулиран казус, адаптиран от Daily Puzzle на Real World App. Планът за одит и примерните изчисления са мои; броят запознанства, успеваемостта, таксата, маржът и наградите са допускания, а не резултати на клиент.",
+  meta: [
+    ["Ситуация", "SEO агенция · доволни клиенти, малко препоръки"],
+    ["Фокус", "Пътят от запознанството през търсенето по име до подписания клиент"],
+    ["Инструменти", "Google Search Console, GA4, Business Profile, CRM"],
+    ["Поредица", "SEO одити"],
+  ],
+  tags: ["Търсене по име", "Препоръки", "Партньорства", "Линк билдинг", "GSC", "CRM"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Ситуацията",
+      title: "Доволни клиенти. Никакви препоръки.",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            { title: "Доверие", body: "Клиентът е доволен от резултатите" },
+            { title: "Запознанство", body: "Клиентът те свързва с фирма, която познава" },
+            {
+              title: "Търсене и среща",
+              body: "Човекът проверява агенцията в Google и записва среща",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Първа проверка · Търсене по име",
+          text: "Какво вижда човек, на когото са те препоръчали? Потърси името на агенцията в частен прозорец и провери за ясна начална страница, скорошни отзиви и подходящ казус. После направи списък на доволните клиенти, които никой не е молил за препоръка.",
+        },
+      ],
+    },
+    {
+      label: "02 · Четири решения",
+      title: "Спечели препоръката и я потвърди в търсачката",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Помоли след доказан резултат",
+              body: "Пускаш програма за препоръки с ясен стимул и питаш веднага след силен 90-дневен отчет. Отзив в Google искаш отделно и без награда.",
+              meta: "Препоръки",
+            },
+            {
+              title: "Пиши с една полезна находка",
+              body: "След събитие пишеш лично за това, което сте обсъдили, и добавяш едно конкретно наблюдение, например страница за услуга, която липсва в Google. Без моментална оферта и без масов списък.",
+              meta: "Нетуъркинг",
+            },
+            {
+              title: "Прати доказателство със запознанството",
+              body: "Молиш клиента да ви запознае и взимаш разрешение за контакт. Даваш му един линк за препращане: казус от бранша на новия човек.",
+              meta: "Запознанство",
+            },
+            {
+              title: "Създай съдържание за търсачката с партньори",
+              body: "Работиш с уеб дизайнери и разработчици, които обслужват същите клиенти. Пишете заедно нишово ръководство, което носи запознанства, посещения и подходящи линкове.",
+              meta: "Партньори",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · Одитът на препоръките",
+      title: "Провери пътя до „да“",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Резултати по име · първата страница да е твоя",
+              body: "Проверяваш началната страница, Business Profile, отзивите и казусите и следиш търсенията по име в Search Console.",
+            },
+            {
+              title: "Партньори · линкове и посещения",
+              body: "Описваш партньорските страници, които водят към теб, сравняваш посещенията и запитванията от тях в GA4 и поправяш счупените линкове.",
+            },
+            {
+              title: "CRM · кой е препоръчал всяко запитване",
+              body: "Питаш „Кой ни препоръча?“ и „Потърсихте ли ни?“ и записваш кой е препоръчал, датата и резултата.",
+            },
+          ],
+        },
+        {
+          t: "keyValue",
+          title: "Сметката на препоръките · примерни допускания",
+          rows: [
+            { k: "Нови клиенти", v: "10 запознанства × 20% = 2" },
+            { k: "Приход за три месеца", v: "2 × £500 × 3 = £3,000" },
+            { k: "Принос при марж 40%", v: "£3,000 × 40% = £1,200" },
+            { k: "След две награди по £100", v: "£1,200 − £200 = £1,000" },
+          ],
+        },
+        {
+          t: "p",
+          text: "Оставащите £1,000 са преди режийните разходи и времето за нетуъркинг.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Биха ли резултатите в Google спечелили препоръката?",
+  closing:
+    "Проверявам какво намира препоръчаният човек, когато те потърси, и свързвам запознанствата, партньорските линкове и търсенията по име с подписани клиенти.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж одита (PDF)",
+};
+
+export const seoAudit003 = { en: audit003En, bg: audit003Bg };
