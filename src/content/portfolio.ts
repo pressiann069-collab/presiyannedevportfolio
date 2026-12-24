@@ -730,6 +730,66 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    slug: "power-bi-data-analysis-part-4",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 478895 },
+    pdf: file("projects/power-bi-data-analysis-part-4.pdf"),
+    metaDescription:
+      "Power BI Part 4: the DAX of three .pbix files, recovered and tested against 478,895 job postings in pandas. Finds a US pay ranking flip caused by one employer and a what-if slider that stops at 49%.",
+    en: {
+      title: "Power BI Data Analysis — DAX: Measures, Calculated Columns and Parameters (Part 4)",
+      summary:
+        "An audit of three DAX files down to their formulas, checked against 478,895 postings in pandas. It finds a US pay ranking flip that comes from one employer's repeated ads, a skills-to-pay link that nearly vanishes within a role, and a what-if slider that never reaches its 50% limit.",
+      type: "Power BI learning portfolio · Three course .pbix files, 2024 job-postings extract · Audit is my own work · Not a client project.",
+      challenge:
+        "A measure can be correct and still mislead. What do these measures, calculated columns and parameters really compute, and do the conclusions they suggest hold up in the data?",
+      strategy:
+        "Read the DAX, relationships and stored tables from each file's DataModel with the open-source pbixray library, reproduce the results in pandas, match them to the source CSVs, and test the headline medians for a single dominant source.",
+      contribution:
+        "Carried out the whole audit: recovering the DAX, the pandas recomputation, the charts and the recommended fixes. The course supplied the .pbix and data files.",
+      deliverables: [
+        "6-page report covering three .pbix files, with DAX excerpts and charts",
+        "US pay: Machine Learning Engineer overtakes Senior Data Scientist by $31,388, but 68 of its 229 US salaries come from one recruiter; without them it falls behind",
+        "Skills vs. pay: the rank correlation is 0.79 across ten job titles but only 0.18 across individual postings",
+        "Parameters: the deduction-rate series stores 50 values and stops at 49% because of accumulated rounding",
+        "Blended salary: the safer COALESCE column is built in 4.1, then dropped in favour of one that joins numbers as text",
+        "Five recommended fixes to the .pbix files",
+      ],
+      evaluation:
+        "A file-level audit without Power BI Desktop, so the live rendering was not observed and the DAX results were reproduced in pandas. Only 4.2% of postings carry a yearly salary, and Cloud Engineer has just 13 in the US.",
+      evidence:
+        "The PDF quotes the DAX from the files, shows the recomputed figures beside it, and closes with methodology, limitations and recommended fixes. Charts are drawn from the pandas results, not screenshots.",
+      cta: "View Part 4 PDF",
+    },
+    bg: {
+      title: "Power BI анализ на данни — DAX: мерки, изчислени колони и параметри (Част 4)",
+      summary:
+        "Одит на три DAX файла до самите формули, проверен спрямо 478 895 обяви в pandas. Открити са размяна в класацията по заплащане в САЩ, която идва от повтарящите се обяви на един работодател, връзка между умения и заплата, която почти изчезва в рамките на една длъжност, и what-if плъзгач, който никога не стига до 50%.",
+      type: "Учебно портфолио по Power BI · Три .pbix файла от курса, извадка от обяви за 2024 г. · Одитът е моя работа · Не е клиентски проект.",
+      challenge:
+        "Една мярка може да е вярна и пак да подвежда. Какво наистина изчисляват тези мерки, изчислени колони и параметри и издържат ли изводите от тях на проверка в данните?",
+      strategy:
+        "Прочетох DAX кода, връзките и записаните таблици от DataModel на всеки файл с библиотеката с отворен код pbixray, възпроизведох резултатите в pandas, сверих ги с изходните CSV файлове и проверих дали зад водещите медиани не стои един-единствен източник.",
+      contribution:
+        "Направих целия одит: извличането на DAX кода, преизчисленията в pandas, диаграмите и препоръчаните поправки. Курсът предостави .pbix файловете и данните.",
+      deliverables: [
+        "Доклад от 6 страници за три .pbix файла с откъси от DAX кода и диаграми",
+        "Заплащане в САЩ: Machine Learning Engineer изпреварва Senior Data Scientist с $31 388, но 68 от 229-те заплати в САЩ са от една агенция за подбор; без тях длъжността остава назад",
+        "Умения и заплата: ранговата корелация е 0,79 между десетте длъжности, но само 0,18 между отделните обяви",
+        "Параметри: серията за процента удръжки съдържа 50 стойности и спира на 49% заради натрупана грешка от закръгляне",
+        "Обединена заплата: по-сигурната колона с COALESCE е създадена в 4.1, но след това отпада за сметка на колона, която слепва числата като текст",
+        "Пет препоръчани поправки на .pbix файловете",
+      ],
+      evaluation:
+        "Одит на ниво файл без Power BI Desktop, затова живото изобразяване не е наблюдавано, а резултатите от DAX са възпроизведени в pandas. Само 4,2% от обявите имат годишна заплата, а за Cloud Engineer в САЩ те са едва 13.",
+      evidence:
+        "PDF-ът цитира DAX кода от файловете, показва до него преизчислените числа и завършва с методология, ограничения и препоръчани поправки. Диаграмите са начертани от резултатите в pandas, не са екранни снимки.",
+      cta: "Виж PDF — Част 4",
+    },
+  },
+  {
     slug: "power-bi-data-analysis-part-3",
     date: "2026-12",
     category: "Data Analytics",
