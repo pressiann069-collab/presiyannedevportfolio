@@ -756,6 +756,66 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    slug: "power-bi-data-analysis-part-6",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 478895 },
+    pdf: file("projects/power-bi-data-analysis-part-6.pdf"),
+    metaDescription:
+      "Power BI Part 6: a one-page dashboard audited from its DAX to its screen against 478,895 job postings. Finds hourly pay stored without cents, a hidden lowest-paid title and top salaries that rest on one posting.",
+    en: {
+      title: "Power BI Data Analysis — Project 2: Data Jobs Dashboard 2.0 (Part 6)",
+      summary:
+        "An audit of a one-page dashboard, from its DAX to its screen, checked against 478,895 postings in pandas. The KPIs match the model, but the model stores hourly pay without cents, the lowest-paid title is hidden below the scroll line, and the top drilled salaries rest on single postings.",
+      type: "Power BI learning portfolio · Course dashboard, 2024 job-postings extract · Audit is my own work · Not a client project.",
+      challenge:
+        "The second capstone project promises a better model and more advanced DAX. Which formulas really drive the page, do its figures match the source data, and what does it leave out of view?",
+      strategy:
+        "Read the measures, field parameters, relationships, M code and stored tables from the DataModel with the open-source pbixray library, measure the bars on the dashboard images in pixels, and recompute every figure in pandas from the star schema CSVs.",
+      contribution:
+        "Carried out the whole audit: recovering the DAX, reconciling the screen with the data, the chart and the recommended fixes. The course supplied the dashboard, the data and the images.",
+      deliverables: [
+        "6-page report with the live dashboard images, the DAX of all six measures in use and both field parameters",
+        "Hourly pay: all 10,076 rates are stored as whole dollars, so Data Analyst shows $32 instead of $32.50",
+        "Hidden bar: the salary chart shows nine of ten titles; the one out of sight is Data Analyst, the lowest at $90,000",
+        "Skills by role: for Data Analyst, SQL (46.5%) leads, then Excel (33.4%) and Python (31.5%); across all postings Python is first",
+        "Drill-down: eight of the nine top Data Analyst salaries on screen come from a single posting each",
+        "Six recommended fixes to the .pbix file",
+      ],
+      evaluation:
+        "The images show two filter states only: unfiltered and Data Analyst. The cause of the hourly rounding is not recorded in the file, and the effect of a refresh was not tested. Only 4.2% of postings carry a yearly salary.",
+      evidence:
+        "The PDF places the dashboard images beside the recomputed figures, quotes the DAX, and closes with methodology, limitations and recommended fixes.",
+      cta: "View Part 6 PDF",
+    },
+    bg: {
+      title: "Power BI анализ на данни — Проект 2: Data Jobs Dashboard 2.0 (Част 6)",
+      summary:
+        "Одит на табло от една страница, от DAX кода до екрана, проверен спрямо 478 895 обяви в pandas. Показателите съвпадат с модела, но моделът пази часовите ставки без центовете, най-нископлатената длъжност остава скрита под лентата за превъртане, а най-високите заплати при детайлния изглед идват от единични обяви.",
+      type: "Учебно портфолио по Power BI · Табло от курса, извадка от обяви за 2024 г. · Одитът е моя работа · Не е клиентски проект.",
+      challenge:
+        "Вторият финален проект обещава по-добър модел и по-сложен DAX. Кои формули наистина движат страницата, съвпадат ли числата с изходните данни и какво остава извън погледа?",
+      strategy:
+        "Прочетох мерките, параметрите за полета, връзките, M кода и записаните таблици от DataModel с библиотеката с отворен код pbixray, измерих лентите в изображенията на таблото в пиксели и преизчислих всяко число в pandas от CSV файловете на звездния модел.",
+      contribution:
+        "Направих целия одит: извличането на DAX кода, сверяването на екрана с данните, диаграмата и препоръчаните поправки. Курсът предостави таблото, данните и изображенията.",
+      deliverables: [
+        "Доклад от 6 страници с изображения от живото табло, DAX кода на шестте използвани мерки и двата параметъра за полета",
+        "Часови ставки: всичките 10 076 са записани като цели долари, затова Data Analyst показва $32 вместо $32,50",
+        "Скрита лента: диаграмата със заплати показва девет от десет длъжности; извън погледа остава Data Analyst, най-ниската с $90 000",
+        "Умения по длъжност: при Data Analyst води SQL (46,5%), следват Excel (33,4%) и Python (31,5%); при всички обяви първи е Python",
+        "Детайлен изглед: осем от деветте най-високи заплати за Data Analyst на екрана идват от по една обява",
+        "Шест препоръчани поправки на .pbix файла",
+      ],
+      evaluation:
+        "Изображенията показват само две състояния на филтрите: без филтър и за Data Analyst. Причината за закръглянето на часовите ставки не е записана във файла, а ефектът от опресняване не е тестван. Само 4,2% от обявите имат годишна заплата.",
+      evidence:
+        "PDF-ът поставя изображенията на таблото до преизчислените числа, цитира DAX кода и завършва с методология, ограничения и препоръчани поправки.",
+      cta: "Виж PDF — Част 6",
+    },
+  },
+  {
     slug: "power-bi-data-analysis-part-5",
     date: "2026-12",
     category: "Data Analytics",
