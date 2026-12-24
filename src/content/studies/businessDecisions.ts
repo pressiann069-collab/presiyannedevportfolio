@@ -687,3 +687,181 @@ const case004Bg: StudyPage = {
 };
 
 export const businessDecision004 = { en: case004En, bg: case004Bg };
+
+// Source: "Business Decisions — Case 005" (PDF). A simulated client situation, not a real client.
+
+const case005En: StudyPage = {
+  eyebrow: "Case 005 · Client Retention · Simulation",
+  subtitle:
+    "In September, the marketer warned a butcher shop about January and proposed a November gift-box campaign. The owner said no. Now sales are down 35% and the marketing gets the blame. How I would win the client, not the argument.",
+  status:
+    "Simulation: a realistic client scenario used to show my reasoning. It is not a real client, and no results are claimed.",
+  meta: [
+    ["Situation", "Artisan butcher shop · January sales down 35%, warning ignored"],
+    ["Skill", "Client retention and recovery planning"],
+    ["Format", "One decision, four checks, one script, a two-stage plan"],
+    ["Series", "Business Decisions · Marketing & Client Management"],
+  ],
+  tags: ["Client retention", "Difficult conversations", "Seasonality", "ROAS", "Repeat customers"],
+  headline: [
+    { value: "−35%", label: "January sales, as reported by the owner" },
+    { value: "Sep", label: "When the January dip was flagged" },
+  ],
+  sections: [
+    {
+      label: "01 · The situation",
+      title: "Right in September, blamed in January",
+      blocks: [
+        {
+          t: "p",
+          text: "Brett manages ads for an artisan butcher shop. In September, he warned of a January downturn and proposed a November holiday gift-box campaign. The owner rejected it. Four months later, sales fell 35% and the owner blamed the marketing.",
+        },
+      ],
+    },
+    {
+      label: "02 · Strategic decision",
+      title: "Mention the forecast once, without blame, then move to recovery",
+      blocks: [
+        {
+          t: "p",
+          text: "Stepping into Brett's shoes, my priority is protecting the client relationship and revenue, not scoring points on a past email. The September email documents the risk. It does not prove that the gift boxes would have prevented the decline, or that the ads performed well. Four checks separate seasonal demand from campaign performance:",
+        },
+        {
+          t: "cards",
+          items: [
+            { title: "Baseline", body: "January year over year, not vs. December." },
+            { title: "Paid traffic", body: "Clicks and return on ad spend (ROAS)." },
+            { title: "Conversion", body: "Checkout conversion rate and order count." },
+            { title: "Product", body: "Stock gaps and margin by product." },
+          ],
+        },
+        {
+          t: "quote",
+          text: "“A 35% drop is serious, and I understand why you're worried. Part of it may be the January slowdown we discussed in September, but let's not assume. Can we take 30 minutes tomorrow to go through the sales and ad numbers? I'll bring an offer for your regulars that we could launch this week.”",
+        },
+      ],
+    },
+    {
+      label: "03 · The next win",
+      title: "Recover now, prepare for next season",
+      blocks: [
+        {
+          t: "keyValue",
+          rows: [
+            {
+              k: "This week",
+              v: "Audit the year-over-year change in January traffic and conversion, agree on a realistic Q1 recovery baseline, and offer repeat buyers a slow-cook or freezer pack built from cuts with healthy margins and stock.",
+            },
+            {
+              k: "By next September",
+              v: "Agree on a Q4–Q1 demand calendar, with gift-box creative and budget approved by October. Track ROAS, total revenue per ad dollar (MER), repeat purchase rate and contribution margin, and keep a shared log of decisions and reasons.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "The principle",
+          text: "Use a correct prediction to build trust and prepare for the next opportunity, not to win an argument about the past.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Need a marketer who brings a plan, not an “I told you so”?",
+  closing: "I check the numbers first, say what they can't prove, and come with a next step.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Case PDF",
+};
+
+const case005Bg: StudyPage = {
+  eyebrow: "Казус 005 · Задържане на клиент · Симулация",
+  subtitle:
+    "През септември маркетологът предупреждава месарница за слаб януари и предлага кампания с подаръчни кутии през ноември. Собственикът отказва. Сега продажбите са с 35% надолу и вината е на маркетинга. Как бих спечелил клиента, а не спора.",
+  status:
+    "Симулация: реалистичен казус с клиент, който показва как разсъждавам. Не е реален клиент и не се твърдят резултати.",
+  meta: [
+    [
+      "Ситуация",
+      "Занаятчийска месарница · продажбите през януари с 35% надолу след пренебрегнато предупреждение",
+    ],
+    ["Умение", "Задържане на клиент и план за възстановяване"],
+    ["Формат", "Едно решение, четири проверки, една реплика, план на два етапа"],
+    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+  ],
+  tags: ["Задържане на клиенти", "Трудни разговори", "Сезонност", "ROAS", "Повторни покупки"],
+  headline: [
+    { value: "−35%", label: "Продажби през януари по думите на собственика" },
+    { value: "Септ.", label: "Кога е дадено предупреждението" },
+  ],
+  sections: [
+    {
+      label: "01 · Ситуацията",
+      title: "Прав през септември, виновен през януари",
+      blocks: [
+        {
+          t: "p",
+          text: "Брет управлява рекламите на занаятчийска месарница. През септември той предупреждава за спад през януари и предлага празнична кампания с подаръчни кутии през ноември. Собственикът я отхвърля. Четири месеца по-късно продажбите падат с 35% и собственикът обвинява маркетинга.",
+        },
+      ],
+    },
+    {
+      label: "02 · Стратегическо решение",
+      title: "Споменавам прогнозата веднъж, без упрек, и минавам към възстановяването",
+      blocks: [
+        {
+          t: "p",
+          text: "На мястото на Брет приоритетът ми е да запазя отношенията с клиента и приходите му, а не да печеля точки със стар имейл. Имейлът от септември документира риска. Той не доказва, че подаръчните кутии биха предотвратили спада, нито че рекламите са работили добре. Четири проверки отделят сезонното търсене от представянето на кампаниите:",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "База за сравнение",
+              body: "Януари спрямо миналия януари, а не спрямо декември.",
+            },
+            {
+              title: "Платен трафик",
+              body: "Кликове и възвръщаемост на рекламните разходи (ROAS).",
+            },
+            { title: "Конверсия", body: "Процент завършени покупки и брой поръчки." },
+            { title: "Продукти", body: "Липси в наличностите и марж по продукти." },
+          ],
+        },
+        {
+          t: "quote",
+          text: "„Спад от 35% е сериозен и разбирам защо се притеснявате. Част от него може да е януарското забавяне, за което говорихме през септември, но нека не гадаем. Може ли утре да отделим 30 минути за числата от продажбите и рекламите? Ще донеса оферта за редовните ви клиенти, която можем да пуснем още тази седмица.“",
+        },
+      ],
+    },
+    {
+      label: "03 · Следващият успех",
+      title: "Възстановяване сега, подготовка за следващия сезон",
+      blocks: [
+        {
+          t: "keyValue",
+          rows: [
+            {
+              k: "Тази седмица",
+              v: "Проверявам как трафикът и конверсията през януари се променят спрямо миналата година, договарям реалистична база за възстановяване през първото тримесечие и предлагам на редовните купувачи пакет за бавно готвене или за фризера от меса с добър марж и наличност.",
+            },
+            {
+              k: "До следващия септември",
+              v: "Договаряме календар на търсенето от октомври до март, а рекламните материали и бюджетът за подаръчните кутии са одобрени до октомври. Следя ROAS, общите приходи на долар реклама (MER), дела на повторните покупки и контрибуционния марж и водим общ дневник на решенията и причините за тях.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Принципът",
+          text: "Използвай вярната прогноза, за да изградиш доверие и да се подготвиш за следващата възможност, а не за да спечелиш спор за миналото.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Нужен ви е маркетолог, който идва с план, а не с „нали ви казах“?",
+  closing:
+    "Първо проверявам числата, казвам какво не могат да докажат и идвам със следваща стъпка.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж казуса (PDF)",
+};
+
+export const businessDecision005 = { en: case005En, bg: case005Bg };

@@ -84,8 +84,15 @@ function Projects() {
             "Ценообразуване",
             "Квалифициране на клиенти",
             "Конфликт на интереси",
+            "Задържане на клиенти",
           ]
-        : ["Client communication", "Pricing", "Sales qualification", "Conflicts of interest"],
+        : [
+            "Client communication",
+            "Pricing",
+            "Sales qualification",
+            "Conflicts of interest",
+            "Client retention",
+          ],
       noun: isBg ? ["казус", "казуса"] : ["case", "cases"],
     },
     {

@@ -23,6 +23,7 @@ import {
   businessDecision002,
   businessDecision003,
   businessDecision004,
+  businessDecision005,
 } from "./studies/businessDecisions";
 import { seoAudit001, seoAudit002 } from "./studies/seoAudits";
 import { profitSystem001 } from "./studies/profitSystems";
@@ -201,6 +202,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж одита (PDF)",
     },
     study: seoAudit001,
+  },
+  {
+    slug: "business-decision-005-client-retention",
+    date: "2026-12",
+    category: "Business Decisions",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/business-decision-005-client-retention.pdf"),
+    metaDescription:
+      "Business Decisions, Case 005: a client ignored a September warning, sales fell 35% and the marketing gets the blame. How I would keep the client and plan the recovery. A simulation.",
+    en: {
+      title: "Case 005 — Win the Client, Not the Argument",
+      summary:
+        "An owner rejected a November campaign, then blamed the marketing when January sales fell 35%. My decision: mention the forecast once without blame, run four checks on the drop, bring an offer for repeat buyers this week and agree on next season's plan early.",
+      type: "Client retention · Marketing & client management · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 005 — спечели клиента, не спора",
+      summary:
+        "Собственик отхвърля кампания за ноември, а после обвинява маркетинга за спад от 35% през януари. Моето решение: споменавам прогнозата веднъж, без упрек, правя четири проверки на спада, идвам с оферта за редовните купувачи още тази седмица и договарям рано плана за следващия сезон.",
+      type: "Задържане на клиент · Маркетинг и работа с клиенти · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision005,
   },
   {
     slug: "business-decision-004-client-conflict",
