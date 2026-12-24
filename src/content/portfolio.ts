@@ -730,6 +730,66 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    slug: "power-bi-data-analysis-part-5",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 478895 },
+    pdf: file("projects/power-bi-data-analysis-part-5.pdf"),
+    metaDescription:
+      "Power BI Part 5: a published two-page dashboard audited three ways: file, screen and 478,895 job postings in pandas. The numbers match, but the “Job Rating” is salary in disguise and platforms are listed twice.",
+    en: {
+      title: "Power BI Data Analysis — Project 1: The Data Jobs Dashboard (Part 5)",
+      summary:
+        "An audit of a published two-page dashboard, checked against its data model, recordings of the live screen and 478,895 postings in pandas. The figures match, but the star rating is median salary in disguise, platforms appear twice and the published page differs from the file.",
+      type: "Power BI learning portfolio · Course dashboard, 2024 job-postings extract · Audit is my own work · Not a client project.",
+      challenge:
+        "A published dashboard can show correct numbers and still mislead. Does the screen match the source data, what does the “Avg. Job Rating” card measure, and how are the two pages really connected?",
+      strategy:
+        "Read the DAX, M code and stored table from the DataModel with the open-source pbixray library, parse the Report/Layout JSON for filters, buttons and bookmarks, read the figures visible in the course's screen recordings, and recompute them in pandas.",
+      contribution:
+        "Carried out the whole audit: recovering the DAX, reconciling the screen with the data, the charts and the recommended fixes. The course supplied the dashboard, the data and the recordings.",
+      deliverables: [
+        "6-page report covering both dashboard pages, with frames from the live dashboard, the DAX and charts",
+        "Reconciliation: all 30 values in the Job Stats table and every Data Analyst figure checked on page 2 match pandas",
+        "“Avg. Job Rating”: a DAX measure that turns median salary into stars, so Data Analyst ($90,000) gets zero of five",
+        "Duplicate platforms: the “via ” prefix disappears from the source between July and October 2024, so LinkedIn's top bar misses 14.8% of its Data Analyst postings",
+        "File vs. published page: a saved filter would show Full-time at 87.8%, while the live page shows 78%",
+        "Six recommended fixes to the .pbix file",
+      ],
+      evaluation:
+        "The recordings show two filter states only: page 1 unfiltered and page 2 for Data Analyst. They capture one moment, not the current live report. Only 4.2% of postings carry a yearly salary and 2.1% an hourly rate.",
+      evidence:
+        "The PDF places the dashboard frames beside the recomputed figures, quotes the DAX measure, and closes with methodology, limitations and recommended fixes.",
+      cta: "View Part 5 PDF",
+    },
+    bg: {
+      title: "Power BI анализ на данни — Проект 1: таблото Data Jobs Dashboard (Част 5)",
+      summary:
+        "Одит на публикувано табло от две страници, проверено спрямо модела на данните, записи на живия екран и 478 895 обяви в pandas. Числата съвпадат, но рейтингът със звезди всъщност е медианната заплата, платформите се появяват по два пъти, а публикуваната страница се различава от файла.",
+      type: "Учебно портфолио по Power BI · Табло от курса, извадка от обяви за 2024 г. · Одитът е моя работа · Не е клиентски проект.",
+      challenge:
+        "Публикувано табло може да показва верни числа и пак да подвежда. Съвпада ли екранът с изходните данни, какво измерва картата „Avg. Job Rating“ и как наистина са свързани двете страници?",
+      strategy:
+        "Прочетох DAX и M кода и записаната таблица от DataModel с библиотеката с отворен код pbixray, извлякох филтрите, бутоните и отметките от Report/Layout JSON, разчетох числата от екранните записи на курса и ги преизчислих в pandas.",
+      contribution:
+        "Направих целия одит: извличането на DAX кода, сверяването на екрана с данните, диаграмите и препоръчаните поправки. Курсът предостави таблото, данните и записите.",
+      deliverables: [
+        "Доклад от 6 страници за двете страници на таблото с кадри от живото табло, DAX кода и диаграми",
+        "Сверяване: всичките 30 стойности в таблицата Job Stats и всяко проверено число за Data Analyst на страница 2 съвпадат с pandas",
+        "„Avg. Job Rating“: DAX мярка, която превръща медианната заплата в звезди, затова Data Analyst ($90 000) получава нула от пет",
+        "Дублирани платформи: префиксът „via “ изчезва от данните между юли и октомври 2024 г. и водещата лента на LinkedIn пропуска 14,8% от обявите му за Data Analyst",
+        "Файл и публикувана страница: запазен филтър би показал Full-time с 87,8%, а живата страница показва 78%",
+        "Шест препоръчани поправки на .pbix файла",
+      ],
+      evaluation:
+        "Записите показват само две състояния на филтрите: страница 1 без филтър и страница 2 за Data Analyst. Те улавят един момент, а не текущото състояние на живия отчет. Само 4,2% от обявите имат годишна заплата и 2,1% — часова ставка.",
+      evidence:
+        "PDF-ът поставя кадрите от таблото до преизчислените числа, цитира DAX мярката и завършва с методология, ограничения и препоръчани поправки.",
+      cta: "Виж PDF — Част 5",
+    },
+  },
+  {
     slug: "power-bi-data-analysis-part-4",
     date: "2026-12",
     category: "Data Analytics",
