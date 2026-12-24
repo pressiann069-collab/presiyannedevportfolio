@@ -730,66 +730,6 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
-    slug: "power-bi-data-analysis-part-3",
-    date: "2026-12",
-    category: "Data Analytics",
-    speculative: false,
-    dataset: { rows: 478895 },
-    pdf: file("projects/power-bi-data-analysis-part-3.pdf"),
-    metaDescription:
-      "Power BI Part 3: the Power Query M code of eight .pbix files, recovered and tested against 478,895 job postings in pandas. Finds silently rounded pay, double-counted skills and a $200/hour spike caused by one employer.",
-    en: {
-      title: "Power BI Data Analysis — Power Query: Connect, Shape, Append and Merge (Part 3)",
-      summary:
-        "An audit of eight Power Query files down to their M code, checked against 478,895 postings in pandas. It finds an append step that rounds 1,131 hourly rates, skills counted twice after a merge, and a $200/hour pay spike that comes from one employer's repeated ads.",
-      type: "Power BI learning portfolio · Eight course .pbix files, 2024 job-postings extract · Audit is my own work · Not a client project.",
-      challenge:
-        "Power Query steps run out of sight. Do the connect, shape, merge and append steps in these files really preserve the data, and do the file's own cross-checks agree?",
-      strategy:
-        "Read the M code, relationships and stored tables from each file's DataModel with the open-source pbixray library, recompute every figure in pandas from the CSV and Excel sources, and compare the two.",
-      contribution:
-        "Carried out the whole audit: recovering the M code, the pandas recomputation, the star-schema diagram and charts, and the recommended fixes. The course supplied the .pbix and data files.",
-      deliverables: [
-        "9-page report covering eight .pbix files, with M code excerpts, a star-schema diagram and charts",
-        "Append: all 478,895 rows survive, but three of twelve months type hourly pay as a whole number, so 1,131 of 10,076 rates lose their cents",
-        "Merge: SAS, MongoDB, Ruby and Firebase each hold two skill IDs, so the merged tables count them twice; 14.4% of postings list no skills",
-        "Split: separating combined schedule types lifts Part-time from 4,196 to 20,148 postings",
-        "Pay: 103 of the 104 postings at exactly $200/hour are one employer's “$400,000/year” campaign",
-        "Five recommended fixes to the .pbix files",
-      ],
-      evaluation:
-        "A file-level audit without Power BI Desktop, so the live rendering was not observed. The BigQuery page could not be verified because the file stores none of its rows. Only 4.2% of postings carry a yearly salary and 2.1% an hourly rate.",
-      evidence:
-        "The PDF quotes the M code from the files, shows the recomputed figures beside it, and closes with methodology, limitations and recommended fixes. Charts are drawn from the pandas results, not screenshots.",
-      cta: "View Part 3 PDF",
-    },
-    bg: {
-      title: "Power BI анализ на данни — Power Query: свързване, оформяне, Append и Merge (Част 3)",
-      summary:
-        "Одит на осем Power Query файла до самия M код, проверен спрямо 478 895 обяви в pandas. Открити са Append стъпка, която закръгля 1 131 часови ставки, умения, броени двойно след Merge, и пик от $200 на час, който идва от повтарящите се обяви на един работодател.",
-      type: "Учебно портфолио по Power BI · Осем .pbix файла от курса, извадка от обяви за 2024 г. · Одитът е моя работа · Не е клиентски проект.",
-      challenge:
-        "Стъпките в Power Query остават скрити. Запазват ли наистина данните при свързване, оформяне, Merge и Append и съвпадат ли собствените проверки във файла?",
-      strategy:
-        "Прочетох M кода, връзките и записаните таблици от DataModel на всеки файл с библиотеката с отворен код pbixray, преизчислих всяко число в pandas от CSV и Excel източниците и сравних двете.",
-      contribution:
-        "Направих целия одит: извличането на M кода, преизчисленията в pandas, схемата на звездния модел, диаграмите и препоръчаните поправки. Курсът предостави .pbix файловете и данните.",
-      deliverables: [
-        "Доклад от 9 страници за осем .pbix файла с откъси от M кода, схема на звездния модел и диаграми",
-        "Append: всичките 478 895 реда са запазени, но в три от дванадесетте месеца часовата ставка е зададена като цяло число и 1 131 от 10 076 ставки губят центовете си",
-        "Merge: SAS, MongoDB, Ruby и Firebase имат по два идентификатора и обединените таблици ги броят двойно; 14,4% от обявите не посочват умения",
-        "Разделяне: след разделянето на комбинираните типове заетост Part-time нараства от 4 196 на 20 148 обяви",
-        "Заплащане: 103 от 104-те обяви с точно $200 на час са една кампания „$400,000/year“ на един работодател",
-        "Пет препоръчани поправки на .pbix файловете",
-      ],
-      evaluation:
-        "Одит на ниво файл без Power BI Desktop, затова живото изобразяване не е наблюдавано. Страницата с BigQuery не може да бъде проверена, защото файлът не съдържа нейните редове. Само 4,2% от обявите имат годишна заплата и 2,1% — часова ставка.",
-      evidence:
-        "PDF-ът цитира M кода от файловете, показва до него преизчислените числа и завършва с методология, ограничения и препоръчани поправки. Диаграмите са начертани от резултатите в pandas, не са екранни снимки.",
-      cta: "Виж PDF — Част 3",
-    },
-  },
-  {
     slug: "power-bi-data-analysis-part-2",
     date: "2026-12",
     category: "Data Analytics",
