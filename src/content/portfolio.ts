@@ -24,6 +24,7 @@ import {
   businessDecision003,
   businessDecision004,
   businessDecision005,
+  businessDecision006,
 } from "./studies/businessDecisions";
 import { seoAudit001, seoAudit002, seoAudit003 } from "./studies/seoAudits";
 import { profitSystem001, profitSystem002 } from "./studies/profitSystems";
@@ -252,6 +253,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж одита (PDF)",
     },
     study: seoAudit001,
+  },
+  {
+    slug: "business-decision-006-legacy-rate",
+    date: "2026-12",
+    category: "Business Decisions",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/business-decision-006-legacy-rate.pdf"),
+    metaDescription:
+      "Business Decisions, Case 006: a referral expects a legacy $800 rate while the current price is $1,600. Two decisions, two scripts and a system that prevents the next pricing trap. A simulation.",
+    en: {
+      title: "Case 006 — Protect Trust. Price With a System.",
+      summary:
+        "A referral quotes a 2023 rate that is half today's price. My decision: decline the legacy match, keep the two client conversations separate, leave the existing agreement unchanged until renewal, and publish current rates so the next referral starts with the right number.",
+      type: "Pricing strategy · Marketing & client management · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 006 — пази доверието, определяй цените със система",
+      summary:
+        "Нов клиент по препоръка цитира цена от 2023 г., която е половината от днешната. Моето решение: отказвам старата цена, водя двата разговора отделно, не променям сегашното споразумение до подновяването и публикувам текущите цени, за да започва следващата препоръка с правилното число.",
+      type: "Ценова стратегия · Маркетинг и работа с клиенти · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision006,
   },
   {
     slug: "business-decision-005-client-retention",

@@ -865,3 +865,184 @@ const case005Bg: StudyPage = {
 };
 
 export const businessDecision005 = { en: case005En, bg: case005Bg };
+
+// Source: "Business Decisions — Case 006" (PDF). A simulated client situation, not a real client.
+// Follow-up to Case 002 (same scenario): the focus here is the pricing system behind the answer.
+
+const case006En: StudyPage = {
+  eyebrow: "Case 006 · Pricing Strategy · Simulation",
+  subtitle:
+    "A referral expects the $800 a month that Dion's best client has paid since 2023, but his current rate is $1,600. How I would correct the expectation, protect both relationships and stop it from happening again.",
+  status:
+    "Simulation: a realistic client scenario used to show my reasoning. It is not a real client, and no results are claimed.",
+  meta: [
+    ["Situation", "Pole dancing fitness studio, referred by a client on a legacy rate"],
+    ["Skill", "Pricing systems and client communication"],
+    ["Format", "Two decisions, two scripts, a prevention plan"],
+    ["Series", "Business Decisions · Marketing & Client Management"],
+  ],
+  tags: ["Pricing strategy", "Legacy rates", "Referrals", "Client communication", "Renewals"],
+  headline: [
+    { value: "$800", label: "Legacy rate, existing client per month" },
+    { value: "$1,600", label: "Current rate, new client per month" },
+    { value: "$9,600", label: "Revenue gap per client over 12 paid months" },
+  ],
+  sections: [
+    {
+      label: "01 · My decision",
+      title: "Protect trust. Price with a system.",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Decline the legacy match",
+              body: "I would not extend an outdated rate to a new client.",
+            },
+            {
+              title: "Separate the conversations",
+              body: "I would explain today's price to the prospect and discuss a fair rate review with the existing client privately.",
+            },
+          ],
+        },
+        {
+          t: "p",
+          text: "Matching $800 cuts the current price by 50%. That may create an unsustainable precedent. I would explain the $1,600 scope and value; if the budget is $800, I would offer a smaller scope only if viable, not an arbitrary referral discount.",
+        },
+      ],
+    },
+    {
+      label: "02 · What I would say",
+      title: "Two people, two conversations",
+      blocks: [
+        {
+          t: "keyValue",
+          rows: [
+            {
+              k: "To the referral",
+              v: "“Thanks for getting in touch. That was my 2023 rate. My current rate is $1,600 per month. Let me show you what that includes and see whether it fits your goals.”",
+            },
+            {
+              k: "To the existing client",
+              v: "“Thank you for referring me. New clients now pay $1,600 a month, while you are on a legacy rate. Your current agreement stays unchanged until renewal, when we can review scope and next-term pricing together.”",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · Prevention",
+      title: "How I would prevent the next pricing trap",
+      blocks: [
+        {
+          t: "list",
+          items: [
+            "Publish a current rate or range in referral materials.",
+            "Explain legacy rates, document scope and renewal dates, and review pricing periodically.",
+            "Make any increase follow existing agreement terms, notice requirements and a transparent transition.",
+          ],
+        },
+        {
+          t: "callout",
+          label: "The principle",
+          text: "A referral quoting your old rate is a sign your pricing conversations are overdue. One honest week of awkward conversations beats months of hidden resentment and mismatched expectations on both sides.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Do your current clients know your real rates?",
+  closing:
+    "I keep prices clear for new clients and fair for existing ones, so a referral starts with the right number.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Case PDF",
+};
+
+const case006Bg: StudyPage = {
+  eyebrow: "Казус 006 · Ценова стратегия · Симулация",
+  subtitle:
+    "Нов клиент по препоръка очаква цената от $800 на месец, която най-добрата клиентка на Дион плаща от 2023 г., но сега цената му е $1 600. Как бих поправил очакването, бих запазил и двете отношения и бих предотвратил следващия такъв случай.",
+  status:
+    "Симулация: реалистичен казус с клиент, който показва как разсъждавам. Не е реален клиент и не се твърдят резултати.",
+  meta: [
+    ["Ситуация", "Студио за пол денс фитнес по препоръка на клиентка със стара цена"],
+    ["Умение", "Ценова система и комуникация с клиенти"],
+    ["Формат", "Две решения, две реплики, план за предотвратяване"],
+    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+  ],
+  tags: ["Ценова стратегия", "Стари цени", "Препоръки", "Комуникация с клиенти", "Подновяване"],
+  headline: [
+    { value: "$800", label: "Стара цена, настояща клиентка на месец" },
+    { value: "$1 600", label: "Текуща цена, нов клиент на месец" },
+    { value: "$9 600", label: "Разлика в прихода на клиент за 12 платени месеца" },
+  ],
+  sections: [
+    {
+      label: "01 · Моето решение",
+      title: "Пази доверието. Определяй цените със система.",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Отказвам старата цена",
+              body: "Не бих дал остаряла цена на нов клиент.",
+            },
+            {
+              title: "Разделям разговорите",
+              body: "Обяснявам днешната цена на новия клиент, а с настоящата клиентка обсъждам насаме честен преглед на нейната.",
+            },
+          ],
+        },
+        {
+          t: "p",
+          text: "Цена от $800 намалява текущата с 50% и може да създаде неустойчив прецедент. Бих обяснил какво включват $1 600 и каква е стойността; ако бюджетът е $800, бих предложил по-малък обхват само ако има смисъл, а не произволна отстъпка заради препоръката.",
+        },
+      ],
+    },
+    {
+      label: "02 · Какво бих казал",
+      title: "Двама души, два разговора",
+      blocks: [
+        {
+          t: "keyValue",
+          rows: [
+            {
+              k: "На новия клиент",
+              v: "„Благодаря, че се свързахте с мен. Това беше цената ми през 2023 г. Сега е $1 600 на месец. Нека ви покажа какво включва и да видим дали отговаря на целите ви.“",
+            },
+            {
+              k: "На настоящата клиентка",
+              v: "„Благодаря, че ме препоръчахте. Новите клиенти вече плащат $1 600 на месец, а вие сте на стара цена. Сегашното ни споразумение остава непроменено до подновяването, когато можем заедно да прегледаме обхвата и цената за следващия период.“",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · Предотвратяване",
+      title: "Как бих избегнал следващия ценови капан",
+      blocks: [
+        {
+          t: "list",
+          items: [
+            "Публикувам текущата цена или диапазон в материалите за препоръки.",
+            "Обяснявам старите цени, записвам обхвата и датите за подновяване и преглеждам цените периодично.",
+            "Всяко увеличение следва условията на споразумението, сроковете за предизвестие и прозрачен преход.",
+          ],
+        },
+        {
+          t: "callout",
+          label: "Принципът",
+          text: "Когато нов клиент цитира старата ти цена, разговорите за цените са закъснели. Една честна седмица с неудобни разговори е по-добра от месеци скрито недоволство и разминати очаквания и от двете страни.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Знаят ли настоящите ви клиенти реалните ви цени?",
+  closing:
+    "Държа цените ясни за новите клиенти и честни за настоящите, така че всяка препоръка да започва с правилното число.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж казуса (PDF)",
+};
+
+export const businessDecision006 = { en: case006En, bg: case006Bg };
