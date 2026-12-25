@@ -280,7 +280,7 @@ const system002En: StudyPage = {
     "A marketing-system framework. The barbershop examples and the creator comparison are illustrative assumptions, not actual client results or a forecast.",
   meta: [
     ["Thesis", "Reach is how many people see you. Influence is how many act because of you"],
-    ["System", "Attract → Prove → Guide → Verify"],
+    ["System", "Attract → Prove → Guide → Verify → back to Attract"],
     ["Example", "Two local creators promoting the same €40 haircut"],
     ["Series", "Profit Systems"],
   ],
@@ -294,7 +294,7 @@ const system002En: StudyPage = {
   headline: [],
   sections: [
     {
-      label: "01 · Separate the signals",
+      label: "Diagnostic · Reach vs. influence",
       title: "Being seen is not being valued",
       blocks: [
         {
@@ -309,7 +309,7 @@ const system002En: StudyPage = {
               body: "Recognition, likes and watch time are useful clues. A changed action is the stronger proof.",
             },
             {
-              title: "Viral can dilute",
+              title: "Virality can dilute",
               body: "Broad content can bring the wrong audience and blur what you are trusted for.",
             },
             {
@@ -331,35 +331,35 @@ const system002En: StudyPage = {
         },
         {
           t: "p",
-          text: "The strength ratings are a working judgment, not a measured scale. A booking still needs a source check before it is credited to content.",
+          text: "Illustrative local-service examples. Strength ratings reflect working judgment, not a universal scale. Always verify booking source before crediting content.",
         },
       ],
     },
     {
-      label: "02 · Find the break",
+      label: "System audit · Stages 01–03: Attract → Prove → Guide",
       title: "Views are up. Action is down.",
       blocks: [
         {
           t: "flow",
           items: [
             {
-              title: "Check first · Tracking",
+              title: "Before stage 01 · Tracking",
               body: "Do links, codes and “How did you hear about us?” still work? If not, repair links and source logging.",
             },
             {
-              title: "Then · Audience fit",
+              title: "Attract · Audience fit",
               body: "Are the new viewers local and likely to buy? If not, return to core-customer topics.",
             },
             {
-              title: "Then · Trust",
+              title: "Prove · Trust",
               body: "Does the content show real work, clear prices and honest limits? If not, add proof before the next pitch.",
             },
             {
-              title: "Then · Recommendation",
+              title: "Guide · Recommendation",
               body: "Is the advice specific, relevant and rare enough to be believed? If not, make fewer, better-matched offers.",
             },
             {
-              title: "Last · Next step",
+              title: "Guide · Next step",
               body: "Is there one clear action, and does the booking page finish what the post started? If not, one CTA and one short path.",
             },
           ],
@@ -372,7 +372,7 @@ const system002En: StudyPage = {
       ],
     },
     {
-      label: "03 · Measure what moves",
+      label: "Attribution & economics · Stage 04: Verify",
       title: "Smaller reach, larger result",
       blocks: [
         {
@@ -390,7 +390,7 @@ const system002En: StudyPage = {
         },
         {
           t: "p",
-          text: "€28 is the €40 price minus €12 variable cost, so each creator breaks even at 4 visits. The model credits every visit to the creator; if only half are incremental, A falls to −€44 and B to €68. This does not show that smaller accounts always convert better: 4 and 12 visits are small samples, so repeat the test first.",
+          text: "Break-even threshold: 4 completed visits per creator (€100 fee ÷ €28 contribution = 3.6, rounded up). €28 is the €40 price minus €12 variable cost. The model credits every visit to the creator; if only half are incremental, A falls to −€44 and B to €68. This does not show that smaller accounts always convert better: 4 and 12 visits are small samples, so repeat the test first.",
         },
       ],
     },
@@ -410,7 +410,7 @@ const system002Bg: StudyPage = {
     "Рамка за маркетингова система. Примерите с бръснарницата и сравнението между създателите са примерни допускания, а не реални резултати на клиент или прогноза.",
   meta: [
     ["Теза", "Обхватът е колко хора те виждат. Влиянието е колко действат заради теб"],
-    ["Система", "Привличай → Доказвай → Насочвай → Проверявай"],
+    ["Система", "Привличай → Доказвай → Насочвай → Проверявай → обратно към Привличай"],
     ["Пример", "Двама местни създатели рекламират едно и също подстригване за €40"],
     ["Поредица", "Profit Systems"],
   ],
@@ -424,7 +424,7 @@ const system002Bg: StudyPage = {
   headline: [],
   sections: [
     {
-      label: "01 · Раздели сигналите",
+      label: "Диагностика · Обхват и влияние",
       title: "Да те виждат не значи да те ценят",
       blocks: [
         {
@@ -461,35 +461,35 @@ const system002Bg: StudyPage = {
         },
         {
           t: "p",
-          text: "Оценките са работна преценка, а не измерена скала. Източникът на всяко записване трябва да се провери, преди да се припише на съдържанието.",
+          text: "Примери за местна услуга. Оценките са работна преценка, а не универсална скала. Винаги проверявай източника на записването, преди да го припишеш на съдържанието.",
         },
       ],
     },
     {
-      label: "02 · Открий къде се къса",
+      label: "Одит на системата · Етапи 01–03: Привличай → Доказвай → Насочвай",
       title: "Гледанията растат. Действията падат.",
       blocks: [
         {
           t: "flow",
           items: [
             {
-              title: "Първо · Проследяване",
+              title: "Преди етап 01 · Проследяване",
               body: "Работят ли линковете, кодовете и въпросът „Откъде научихте за нас?“ Ако не, поправи линковете и записването на източника.",
             },
             {
-              title: "После · Подходяща аудитория",
+              title: "Привличай · Подходяща аудитория",
               body: "Местни ли са новите зрители и биха ли купили? Ако не, върни се към темите за основния клиент.",
             },
             {
-              title: "После · Доверие",
+              title: "Доказвай · Доверие",
               body: "Показва ли съдържанието реална работа, ясни цени и честни ограничения? Ако не, добави доказателства преди следващата оферта.",
             },
             {
-              title: "После · Препоръка",
+              title: "Насочвай · Препоръка",
               body: "Съветът конкретен, подходящ и достатъчно рядък ли е, за да му вярват? Ако не, по-малко и по-подходящи оферти.",
             },
             {
-              title: "Накрая · Следваща стъпка",
+              title: "Насочвай · Следваща стъпка",
               body: "Има ли едно ясно действие и довършва ли страницата за записване започнатото от публикацията? Ако не, един призив и един кратък път.",
             },
           ],
@@ -502,7 +502,7 @@ const system002Bg: StudyPage = {
       ],
     },
     {
-      label: "03 · Мери това, което движи",
+      label: "Източник и икономика · Етап 04: Проверявай",
       title: "По-малък обхват, по-голям резултат",
       blocks: [
         {
@@ -520,7 +520,7 @@ const system002Bg: StudyPage = {
         },
         {
           t: "p",
-          text: "€28 е цената от €40 минус €12 променлив разход, така че всеки създател излиза на нула при 4 посещения. Моделът приписва всяко посещение на създателя; ако само половината са допълнителни, A пада до −€44, а B до €68. Това не доказва, че малките профили винаги продават по-добре: 4 и 12 посещения са малки извадки, затова първо повтори теста.",
+          text: "Праг на рентабилност: 4 проведени посещения на създател (€100 хонорар ÷ €28 принос = 3,6, закръглено нагоре). €28 е цената от €40 минус €12 променлив разход. Моделът приписва всяко посещение на създателя; ако само половината са допълнителни, A пада до −€44, а B до €68. Това не доказва, че малките профили винаги продават по-добре: 4 и 12 посещения са малки извадки, затова първо повтори теста.",
         },
       ],
     },
