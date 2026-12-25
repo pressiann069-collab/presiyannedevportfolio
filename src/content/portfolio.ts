@@ -26,7 +26,7 @@ import {
   businessDecision005,
 } from "./studies/businessDecisions";
 import { seoAudit001, seoAudit002, seoAudit003 } from "./studies/seoAudits";
-import { profitSystem001 } from "./studies/profitSystems";
+import { profitSystem001, profitSystem002 } from "./studies/profitSystems";
 import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
 import { implementingAiStudy } from "./studies/implementingAi";
 
@@ -127,6 +127,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж презентацията (PDF)",
     },
     study: canvaComicShelfStudy,
+  },
+  {
+    slug: "profit-systems-002-attention-to-influence",
+    date: "2026-12",
+    category: "Profit Systems",
+    speculative: true,
+    badge: { en: "Framework", bg: "Рамка" },
+    pdf: file("projects/profit-systems-002-attention-to-influence.pdf"),
+    metaDescription:
+      "Profit Systems 002, The Attention-to-Influence System: separate reach from influence, find where trust breaks and compare creators on contribution. Illustrative barbershop figures.",
+    en: {
+      title: "Profit Systems 002 — The Attention-to-Influence System",
+      summary:
+        "Tell reach apart from influence: a ladder of audience evidence, a five-step check for when views rise but action falls, and an illustrative comparison of two creators from reach to net contribution.",
+      type: "Marketing system framework · Illustrative figures, not client results.",
+      cta: "View System PDF",
+    },
+    bg: {
+      title: "Profit Systems 002 — от внимание към влияние",
+      summary:
+        "Различи обхвата от влиянието: стълбица на доказателствата, проверка в пет стъпки, когато гледанията растат, а действията падат, и примерно сравнение на двама създатели от обхват до нетен принос.",
+      type: "Рамка за маркетингова система · Примерни числа, а не резултати на клиент.",
+      cta: "Виж системата (PDF)",
+    },
+    study: profitSystem002,
   },
   {
     slug: "profit-systems-001-content-engine",

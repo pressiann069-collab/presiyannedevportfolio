@@ -113,8 +113,13 @@ function Projects() {
       category: "Profit Systems",
       title: "Profit Systems",
       chips: isBg
-        ? ["Контент стратегия", "Проучване на аудиторията", "Икономика на единица"]
-        : ["Content strategy", "Audience research", "Unit economics"],
+        ? [
+            "Контент стратегия",
+            "Проучване на аудиторията",
+            "Обхват и влияние",
+            "Икономика на единица",
+          ]
+        : ["Content strategy", "Audience research", "Reach vs influence", "Unit economics"],
       noun: isBg ? ["система", "системи"] : ["system", "systems"],
     },
   ];

@@ -268,3 +268,268 @@ const system001Bg: StudyPage = {
 };
 
 export const profitSystem001 = { en: system001En, bg: system001Bg };
+
+// Source: "Profit Systems 002 — The Attention-to-Influence System" (PDF). A marketing-system framework;
+// the creator comparison figures are illustrative assumptions, not client results or a forecast.
+
+const system002En: StudyPage = {
+  eyebrow: "Profit Systems 002 · Reach vs Influence · Framework",
+  subtitle:
+    "A practical system for telling reach apart from influence, finding where trust breaks, and measuring what people actually do: attract, prove, guide, verify.",
+  status:
+    "A marketing-system framework. The barbershop examples and the creator comparison are illustrative assumptions, not actual client results or a forecast.",
+  meta: [
+    ["Thesis", "Reach is how many people see you. Influence is how many act because of you"],
+    ["System", "Attract → Prove → Guide → Verify"],
+    ["Example", "Two local creators promoting the same €40 haircut"],
+    ["Series", "Profit Systems"],
+  ],
+  tags: [
+    "Audience trust",
+    "Influencer marketing",
+    "Content strategy",
+    "Unit economics",
+    "Attribution",
+  ],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Separate the signals",
+      title: "Being seen is not being valued",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Reach is not influence",
+              body: "Reach counts who saw you. Influence shows in who decides differently because of you.",
+            },
+            {
+              title: "Behaviour is the best evidence",
+              body: "Recognition, likes and watch time are useful clues. A changed action is the stronger proof.",
+            },
+            {
+              title: "Viral can dilute",
+              body: "Broad content can bring the wrong audience and blur what you are trusted for.",
+            },
+            {
+              title: "Size does not set trust",
+              body: "A smaller creator can outsell a larger one. That is possible, not a rule. Test it.",
+            },
+          ],
+        },
+        {
+          t: "table",
+          head: ["Audience behaviour", "What it looks like", "Evidence of influence"],
+          rows: [
+            ["Recognises you", "“I have seen that barber.”", "Weak"],
+            ["Likes a post", "Low-effort approval", "Weak"],
+            ["Watches to the end", "Attention held", "Moderate"],
+            ["Asks a buying question", "“Can I book for Friday?”", "Strong"],
+            ["Acts on your advice", "Books, visits, returns", "Strongest"],
+          ],
+        },
+        {
+          t: "p",
+          text: "The strength ratings are a working judgment, not a measured scale. A booking still needs a source check before it is credited to content.",
+        },
+      ],
+    },
+    {
+      label: "02 · Find the break",
+      title: "Views are up. Action is down.",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Check first · Tracking",
+              body: "Do links, codes and “How did you hear about us?” still work? If not, repair links and source logging.",
+            },
+            {
+              title: "Then · Audience fit",
+              body: "Are the new viewers local and likely to buy? If not, return to core-customer topics.",
+            },
+            {
+              title: "Then · Trust",
+              body: "Does the content show real work, clear prices and honest limits? If not, add proof before the next pitch.",
+            },
+            {
+              title: "Then · Recommendation",
+              body: "Is the advice specific, relevant and rare enough to be believed? If not, make fewer, better-matched offers.",
+            },
+            {
+              title: "Last · Next step",
+              body: "Is there one clear action, and does the booking page finish what the post started? If not, one CTA and one short path.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Decision rule",
+          text: "Fix the first check that fails, then compare actions per 1,000 people reached over the next four weeks. If views fall but qualified actions rise, keep the change.",
+        },
+      ],
+    },
+    {
+      label: "03 · Measure what moves",
+      title: "Smaller reach, larger result",
+      blocks: [
+        {
+          t: "table",
+          head: ["Illustrative comparison", "Creator A", "Creator B"],
+          rows: [
+            ["People reached", "40,000", "6,000"],
+            ["Link clicks", "200 (0.5%)", "120 (2.0%)"],
+            ["Completed visits", "4", "12"],
+            ["Visits per 1,000 reached", "0.1", "2.0"],
+            ["Contribution before fee", "4 × €28 = €112", "12 × €28 = €336"],
+            ["Creator fee", "−€100", "−€100"],
+            ["Net contribution before overhead", "€12", "€236"],
+          ],
+        },
+        {
+          t: "p",
+          text: "€28 is the €40 price minus €12 variable cost, so each creator breaks even at 4 visits. The model credits every visit to the creator; if only half are incremental, A falls to −€44 and B to €68. This does not show that smaller accounts always convert better: 4 and 12 visits are small samples, so repeat the test first.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Turn attention into measurable action.",
+  closing:
+    "I judge content and creator partnerships by what people do next, and check the tracking before I trust the result.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View System PDF",
+};
+
+const system002Bg: StudyPage = {
+  eyebrow: "Profit Systems 002 · Обхват и влияние · Рамка",
+  subtitle:
+    "Практична система, която различава обхвата от влиянието, открива къде се къса доверието и измерва какво наистина правят хората: привличай, доказвай, насочвай, проверявай.",
+  status:
+    "Рамка за маркетингова система. Примерите с бръснарницата и сравнението между създателите са примерни допускания, а не реални резултати на клиент или прогноза.",
+  meta: [
+    ["Теза", "Обхватът е колко хора те виждат. Влиянието е колко действат заради теб"],
+    ["Система", "Привличай → Доказвай → Насочвай → Проверявай"],
+    ["Пример", "Двама местни създатели рекламират едно и също подстригване за €40"],
+    ["Поредица", "Profit Systems"],
+  ],
+  tags: [
+    "Доверие на аудиторията",
+    "Инфлуенсър маркетинг",
+    "Контент стратегия",
+    "Икономика на единица",
+    "Проследяване на източника",
+  ],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Раздели сигналите",
+      title: "Да те виждат не значи да те ценят",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Обхватът не е влияние",
+              body: "Обхватът брои кой те е видял. Влиянието личи по това кой решава различно заради теб.",
+            },
+            {
+              title: "Поведението е най-доброто доказателство",
+              body: "Разпознаването, харесванията и времето на гледане са полезни следи. Промененото действие е по-силното доказателство.",
+            },
+            {
+              title: "Виралното може да размие",
+              body: "Широкото съдържание може да доведе грешната аудитория и да размие това, за което ти вярват.",
+            },
+            {
+              title: "Размерът не определя доверието",
+              body: "По-малък създател може да продаде повече от по-голям. Възможно е, но не е правило. Тествай го.",
+            },
+          ],
+        },
+        {
+          t: "table",
+          head: ["Поведение", "Как изглежда", "Доказателство за влияние"],
+          rows: [
+            ["Разпознава те", "„Виждал съм този бръснар.“", "Слабо"],
+            ["Харесва публикация", "Одобрение без усилие", "Слабо"],
+            ["Гледа до края", "Задържано внимание", "Средно"],
+            ["Задава въпрос за покупка", "„Има ли час за петък?“", "Силно"],
+            ["Действа по съвета ти", "Записва се, идва, връща се", "Най-силно"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Оценките са работна преценка, а не измерена скала. Източникът на всяко записване трябва да се провери, преди да се припише на съдържанието.",
+        },
+      ],
+    },
+    {
+      label: "02 · Открий къде се къса",
+      title: "Гледанията растат. Действията падат.",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Първо · Проследяване",
+              body: "Работят ли линковете, кодовете и въпросът „Откъде научихте за нас?“ Ако не, поправи линковете и записването на източника.",
+            },
+            {
+              title: "После · Подходяща аудитория",
+              body: "Местни ли са новите зрители и биха ли купили? Ако не, върни се към темите за основния клиент.",
+            },
+            {
+              title: "После · Доверие",
+              body: "Показва ли съдържанието реална работа, ясни цени и честни ограничения? Ако не, добави доказателства преди следващата оферта.",
+            },
+            {
+              title: "После · Препоръка",
+              body: "Съветът конкретен, подходящ и достатъчно рядък ли е, за да му вярват? Ако не, по-малко и по-подходящи оферти.",
+            },
+            {
+              title: "Накрая · Следваща стъпка",
+              body: "Има ли едно ясно действие и довършва ли страницата за записване започнатото от публикацията? Ако не, един призив и един кратък път.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Правило за решение",
+          text: "Оправи първата проверка, която не минава, и сравнявай действията на 1 000 достигнати души през следващите четири седмици. Ако гледанията паднат, но качествените действия растат, запази промяната.",
+        },
+      ],
+    },
+    {
+      label: "03 · Мери това, което движи",
+      title: "По-малък обхват, по-голям резултат",
+      blocks: [
+        {
+          t: "table",
+          head: ["Примерно сравнение", "Създател A", "Създател B"],
+          rows: [
+            ["Достигнати хора", "40 000", "6 000"],
+            ["Кликове върху линка", "200 (0,5%)", "120 (2,0%)"],
+            ["Проведени посещения", "4", "12"],
+            ["Посещения на 1 000 достигнати", "0,1", "2,0"],
+            ["Принос преди хонорара", "4 × €28 = €112", "12 × €28 = €336"],
+            ["Хонорар на създателя", "−€100", "−€100"],
+            ["Нетен принос преди общите разходи", "€12", "€236"],
+          ],
+        },
+        {
+          t: "p",
+          text: "€28 е цената от €40 минус €12 променлив разход, така че всеки създател излиза на нула при 4 посещения. Моделът приписва всяко посещение на създателя; ако само половината са допълнителни, A пада до −€44, а B до €68. Това не доказва, че малките профили винаги продават по-добре: 4 и 12 посещения са малки извадки, затова първо повтори теста.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Превърни вниманието в измеримо действие.",
+  closing:
+    "Оценявам съдържанието и партньорствата със създатели по това какво правят хората след това и проверявам проследяването, преди да се доверя на резултата.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж системата (PDF)",
+};
+
+export const profitSystem002 = { en: system002En, bg: system002Bg };
