@@ -533,3 +533,236 @@ const system002Bg: StudyPage = {
 };
 
 export const profitSystem002 = { en: system002En, bg: system002Bg };
+
+// Source: "Profit Systems 004 — The Objection Intelligence Engine" (PDF). A sales-system framework;
+// the salon playbook and the monthly scenarios are illustrative assumptions, not client results.
+
+const system004En: StudyPage = {
+  eyebrow: "Profit Systems 004 · Sales Systems · Framework",
+  subtitle:
+    "A practical system for uncovering buyer hesitation, improving the offer and turning recurring objections into decision-ready evidence: listen, diagnose, resolve, improve.",
+  status:
+    "A sales-system framework. The salon playbook and the monthly scenarios are illustrative assumptions, not actual client results.",
+  meta: [
+    ["Thesis", "An objection is information, not an argument to win"],
+    ["System", "Listen → Diagnose → Resolve → Improve"],
+    ["Example", "Independent salon considering a monthly marketing service"],
+    ["Series", "Profit Systems"],
+  ],
+  tags: ["Sales process", "Objection handling", "Pricing", "Unit economics", "CRM"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Understand the buyer",
+      title: "Diagnose before you defend",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Price is a signal",
+              body: "Before offering a discount, ask why the buyer believes the fee is too high. Compare expectations, budget and perceived value.",
+            },
+            {
+              title: "Look beneath the objection",
+              body: "A price objection may conceal uncertainty about results, trust, timing or the decision process.",
+            },
+            {
+              title: "Clarify uncertainty",
+              body: "When someone needs time to think, ask which part of the offer remains unclear. Respect their need for time.",
+            },
+            {
+              title: "Find recurring patterns",
+              body: "If qualified prospects repeatedly raise the same concern, inspect the offer and the sales process before blaming the buyer.",
+            },
+          ],
+        },
+        {
+          t: "p",
+          text: "Address objections upstream: use relevant content, an FAQ, clear scope, credible evidence and transparent expectations to answer common concerns before a sales conversation.",
+        },
+        {
+          t: "callout",
+          label: "Decision rule",
+          text: "Clarify the concern first; then resolve it with relevant information, a suitable next step or an honest decision not to proceed.",
+        },
+      ],
+    },
+    {
+      label: "02 · Turn insight into action",
+      title: "From objections to clear decisions",
+      blocks: [
+        {
+          t: "table",
+          head: ["Objection", "Question to ask", "Next step"],
+          rows: [
+            [
+              "“That is too expensive.”",
+              "“What are you comparing the fee with?”",
+              "Separate budget, value and comparison; explain the relevant outcome and scope",
+            ],
+            [
+              "“I need to think about it.”",
+              "“Which part of the offer are you unsure about?”",
+              "Identify the unresolved question; agree a follow-up only if the buyer wants one",
+            ],
+            [
+              "“How do I know this will work?”",
+              "“What evidence would help you evaluate the risk?”",
+              "Share verified examples if available, or propose a clearly scoped pilot with measurable goals",
+            ],
+          ],
+        },
+        {
+          t: "p",
+          text: "Log each objection in the CRM with the prospect and stage, exact concern, root cause and next action. In a weekly review, group repeated concerns, choose one change, update the FAQ or offer, and test whether the same objection becomes less common.",
+        },
+      ],
+    },
+    {
+      label: "03 · Protect the margin",
+      title: "Discounting is not the only lever",
+      blocks: [
+        {
+          t: "table",
+          head: ["Illustrative month", "Baseline", "10% discount", "Full price"],
+          rows: [
+            ["Closed clients", "5", "6", "6"],
+            ["Close rate", "25%", "30%", "30%"],
+            ["Fee per client", "€600", "€540", "€600"],
+            ["Contribution per client", "€300", "€240", "€300"],
+            ["Monthly contribution", "€1,500", "€1,440", "€1,800"],
+          ],
+        },
+        {
+          t: "p",
+          text: "The scenarios assume 20 qualified opportunities, a €600 list price and €300 variable delivery cost per client, before fixed overhead. At the same six sales, full price brings in €360 more than the discount. At €540, seven sales are needed to exceed the baseline contribution. Track objection frequency, close rate, realised fee and contribution, and test one change at a time.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Turn objections into a better offer.",
+  closing:
+    "I ask what sits behind the objection, fix the offer or the process, and check the margin before reaching for a discount.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View System PDF",
+};
+
+const system004Bg: StudyPage = {
+  eyebrow: "Profit Systems 004 · Система за продажби · Рамка",
+  subtitle:
+    "Практична система, която открива колебанието на купувача, подобрява офертата и превръща повтарящите се възражения в основа за решения: слушай, диагностицирай, разрешавай, подобрявай.",
+  status:
+    "Рамка за система за продажби. Разговорите със салона и месечните сценарии са примерни допускания, а не реални резултати на клиент.",
+  meta: [
+    ["Теза", "Възражението е информация, а не спор за печелене"],
+    ["Система", "Слушай → Диагностицирай → Разрешавай → Подобрявай"],
+    ["Пример", "Независим салон, който обмисля месечна маркетинг услуга"],
+    ["Поредица", "Profit Systems"],
+  ],
+  tags: [
+    "Процес на продажба",
+    "Работа с възражения",
+    "Ценообразуване",
+    "Икономика на единица",
+    "CRM",
+  ],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Разбери купувача",
+      title: "Диагностицирай, преди да се защитаваш",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Цената е сигнал",
+              body: "Преди да предложиш отстъпка, попитай защо купувачът смята цената за висока. Сравни очаквания, бюджет и възприемана стойност.",
+            },
+            {
+              title: "Погледни под възражението",
+              body: "Възражение за цената може да крие несигурност за резултатите, доверието, момента или начина на вземане на решение.",
+            },
+            {
+              title: "Изясни несигурността",
+              body: "Когато някой иска време да помисли, попитай коя част от офертата остава неясна. Уважавай нуждата му от време.",
+            },
+            {
+              title: "Открий повтарящите се модели",
+              body: "Ако качествени потенциални клиенти повтарят едно и също притеснение, провери офертата и процеса, преди да обвиняваш купувача.",
+            },
+          ],
+        },
+        {
+          t: "p",
+          text: "Отговаряй на възраженията предварително: полезно съдържание, често задавани въпроси, ясен обхват, надеждни доказателства и прозрачни очаквания още преди разговора за продажба.",
+        },
+        {
+          t: "callout",
+          label: "Правило за решение",
+          text: "Първо изясни притеснението; после го разреши с подходяща информация, подходяща следваща стъпка или честно решение да не продължавате.",
+        },
+      ],
+    },
+    {
+      label: "02 · Превърни извода в действие",
+      title: "От възражения към ясни решения",
+      blocks: [
+        {
+          t: "table",
+          head: ["Възражение", "Въпрос", "Следваща стъпка"],
+          rows: [
+            [
+              "„Твърде скъпо е.“",
+              "„С какво сравнявате цената?“",
+              "Раздели бюджет, стойност и сравнение; обясни резултата и обхвата",
+            ],
+            [
+              "„Трябва да си помисля.“",
+              "„За коя част от офертата не сте сигурни?“",
+              "Открий нерешения въпрос; уговори нов разговор само ако купувачът иска",
+            ],
+            [
+              "„Как да знам, че ще проработи?“",
+              "„Какво доказателство би ви помогнало да прецените риска?“",
+              "Покажи проверени примери, ако има, или предложи пилот с ясен обхват и измерими цели",
+            ],
+          ],
+        },
+        {
+          t: "p",
+          text: "Записвай всяко възражение в CRM с потенциалния клиент и етапа, точното притеснение, причината и следващото действие. При седмичния преглед групирай повтарящите се притеснения, избери една промяна, обнови въпросите и отговорите или офертата и провери дали същото възражение се среща по-рядко.",
+        },
+      ],
+    },
+    {
+      label: "03 · Пази маржа",
+      title: "Отстъпката не е единственият лост",
+      blocks: [
+        {
+          t: "table",
+          head: ["Примерен месец", "База", "10% отстъпка", "Пълна цена"],
+          rows: [
+            ["Спечелени клиенти", "5", "6", "6"],
+            ["Процент спечелени", "25%", "30%", "30%"],
+            ["Цена на клиент", "€600", "€540", "€600"],
+            ["Принос на клиент", "€300", "€240", "€300"],
+            ["Месечен принос", "€1 500", "€1 440", "€1 800"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Сценариите приемат 20 качествени възможности, цена от €600 и €300 променлив разход на клиент, преди общите разходи. При същите шест продажби пълната цена носи €360 повече от отстъпката. При €540 са нужни седем продажби, за да се надмине базовият принос. Следи честотата на възраженията, процента спечелени, реалната цена и приноса и тествай по една промяна.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Превърни възраженията в по-добра оферта.",
+  closing:
+    "Питам какво стои зад възражението, оправям офертата или процеса и проверявам маржа, преди да посегна към отстъпка.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж системата (PDF)",
+};
+
+export const profitSystem004 = { en: system004En, bg: system004Bg };

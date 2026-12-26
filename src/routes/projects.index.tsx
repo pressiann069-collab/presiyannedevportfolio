@@ -119,9 +119,16 @@ function Projects() {
             "Контент стратегия",
             "Проучване на аудиторията",
             "Обхват и влияние",
+            "Работа с възражения",
             "Икономика на единица",
           ]
-        : ["Content strategy", "Audience research", "Reach vs influence", "Unit economics"],
+        : [
+            "Content strategy",
+            "Audience research",
+            "Reach vs influence",
+            "Objection handling",
+            "Unit economics",
+          ],
       noun: isBg ? ["система", "системи"] : ["system", "systems"],
     },
   ];

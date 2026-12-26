@@ -28,7 +28,7 @@ import {
   businessDecision007,
 } from "./studies/businessDecisions";
 import { seoAudit001, seoAudit002, seoAudit003 } from "./studies/seoAudits";
-import { profitSystem001, profitSystem002 } from "./studies/profitSystems";
+import { profitSystem001, profitSystem002, profitSystem004 } from "./studies/profitSystems";
 import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
 import { implementingAiStudy } from "./studies/implementingAi";
 
@@ -129,6 +129,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж презентацията (PDF)",
     },
     study: canvaComicShelfStudy,
+  },
+  {
+    slug: "profit-systems-004-objection-intelligence",
+    date: "2026-12",
+    category: "Profit Systems",
+    speculative: true,
+    badge: { en: "Framework", bg: "Рамка" },
+    pdf: file("projects/profit-systems-004-objection-intelligence.pdf"),
+    metaDescription:
+      "Profit Systems 004, The Objection Intelligence Engine: diagnose buyer hesitation, answer common objections and compare a discount with full price on contribution. Illustrative figures.",
+    en: {
+      title: "Profit Systems 004 — The Objection Intelligence Engine",
+      summary:
+        "Treat objections as information: five principles for diagnosing hesitation, a question for each common objection, a CRM log with a weekly review, and an illustrative model of what a 10% discount does to monthly contribution.",
+      type: "Sales system framework · Illustrative figures, not client results.",
+      cta: "View System PDF",
+    },
+    bg: {
+      title: "Profit Systems 004 — система за работа с възражения",
+      summary:
+        "Възраженията са информация: пет принципа за диагностика на колебанието, въпрос за всяко често възражение, дневник в CRM със седмичен преглед и примерен модел как 10% отстъпка влияе на месечния принос.",
+      type: "Рамка за система за продажби · Примерни числа, а не резултати на клиент.",
+      cta: "Виж системата (PDF)",
+    },
+    study: profitSystem004,
   },
   {
     slug: "profit-systems-002-attention-to-influence",
