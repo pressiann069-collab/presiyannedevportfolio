@@ -14,10 +14,13 @@
     "prerender": "node scripts/prerender.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
     "@radix-ui/react-slot": "^1.5.1",
     "@tanstack/react-router": "^1.171.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "pdfjs-dist": "^6.5.438",
+    "pdfmake": "^0.3.16",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-icons": "^5.7.0",

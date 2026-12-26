@@ -22,6 +22,7 @@ npm run build    # готов сайт в dist/
 | Образование в процес | `src/content/education.ts` |
 | Снимка и PDF-и | `public/files/` (виж README там) |
 | Страници | `src/routes/` (един файл = една страница) |
+| AI агенти (отделни страници на `/ai-agents/`) | `ai-agents/`, `src/ai-agents/`, картите: `src/components/AiAgents.tsx` |
 | Цветове и шрифтове | `src/styles.css` |
 
 ## Публикуване в GitHub Pages

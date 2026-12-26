@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI agents | Presiyan Nedev</title>
+    <meta
+      name="description"
+      content="Three AI agents by Presiyan Nedev: a LinkedIn post from a case study, a daily marketing post for SoftUni, and a case study improver."
+    />
+    <link rel="icon" href="/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --amber: light-dark(#fff6e0, #33290f);
+        --amber-line: light-dark(#ecd9a6, #665320);
+        --amber-ink: light-dark(#5c4208, #f0d798);
+        --err: light-dark(#b3261e, #ff9a90);
+      }
+      :root[data-theme="light"] {
+        color-scheme: light;
+      }
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+      }
+      body {
+        --fill: #8a2c5b;
+        --fill-d: #641c40;
+        --accent: light-dark(#8a2c5b, #eba3c4);
+        --edge: light-dark(#d3a3bb, #7a4460);
+        --tint: light-dark(#f9eef3, #351f2b);
+        --page: light-dark(#f8f4f6, #191015);
+        --card: light-dark(#fff, #23171d);
+        --ink: light-dark(#2a1520, #f6eaf0);
+        --soft: light-dark(#6e5562, #c0a7b3);
+        --line: light-dark(#e5d9df, #46323c);
+      }
+      body[data-tab="softuni"] {
+        --fill: #1f4fd1;
+        --fill-d: #163a9e;
+        --accent: light-dark(#1f4fd1, #a3bbff);
+        --edge: light-dark(#9db4ee, #3f5593);
+        --tint: light-dark(#ebf0fd, #1b2747);
+        --page: light-dark(#f3f5fa, #0e1220);
+        --card: light-dark(#fff, #161c2e);
+        --ink: light-dark(#141c33, #e9edfa);
+        --soft: light-dark(#55607a, #a4aec9);
+        --line: light-dark(#d6dcea, #313b57);
+      }
+      body[data-tab="case-study"] {
+        --fill: #0d6b52;
+        --fill-d: #084a39;
+        --accent: light-dark(#0d6b52, #7fd6ba);
+        --edge: light-dark(#8dbfae, #36705f);
+        --tint: light-dark(#eaf4f0, #15332a);
+        --page: light-dark(#f3f6f4, #0c1512);
+        --card: light-dark(#fff, #14211c);
+        --ink: light-dark(#14241f, #e6f2ed);
+        --soft: light-dark(#54665f, #a0b5ac);
+        --line: light-dark(#d5dfda, #2c4038);
+      }
+      * {
+        box-sizing: border-box;
+        min-width: 0;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      body {
+        margin: 0;
+        background: var(--page);
+        color: var(--ink);
+        font:
+          16px/1.55 Manrope,
+          "Open Sans",
+          sans-serif;
+        overflow-x: clip;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 14px 20px 0;
+        font-size: 14px;
+        font-weight: 700;
+      }
+      header button {
+        min-height: 44px;
+        padding: 8px 14px;
+        font-size: 14px;
+      }
+      dialog {
+        width: min(520px, calc(100vw - 32px));
+        padding: 28px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--card);
+        color: var(--ink);
+      }
+      dialog::backdrop {
+        background: rgb(0 0 0/0.5);
+      }
+      dialog h2 {
+        margin: 0;
+        font-size: 22px;
+      }
+      .check {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        margin-top: 14px;
+        font-weight: 500;
+      }
+      .check input {
+        width: 20px;
+        height: 20px;
+        flex: none;
+        accent-color: var(--fill);
+      }
+      .example {
+        margin-top: 28px;
+        border-top: 1px solid var(--line);
+      }
+      .example summary {
+        padding: 16px 0;
+        color: var(--accent);
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .example blockquote p:first-child {
+        margin-top: 0;
+      }
+      .example blockquote {
+        margin: 14px 0 0;
+        padding: 20px;
+        border-radius: 10px;
+        background: var(--page);
+        overflow-wrap: anywhere;
+        font-size: 15px;
+      }
+      nav {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+        padding: 20px 12px 0;
+      }
+      nav a {
+        padding: 11px 18px;
+        border-radius: 9px;
+        color: var(--soft);
+        font-weight: 700;
+        font-size: 15px;
+        text-decoration: none;
+      }
+      nav a:hover {
+        color: var(--ink);
+        background: var(--tint);
+      }
+      nav a[aria-current] {
+        background: var(--fill);
+        color: #fff;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 24px 20px 72px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-top: 6px solid var(--fill);
+        border-radius: 14px;
+        padding: 40px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 34px;
+        line-height: 1.15;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        text-wrap: balance;
+      }
+      h2 {
+        margin: 32px 0 10px;
+        font-size: 17px;
+        line-height: 1.3;
+      }
+      p {
+        margin: 12px 0 0;
+      }
+      .soft {
+        color: var(--soft);
+      }
+      .small {
+        font-size: 14px;
+      }
+      .steps {
+        list-style: none;
+        margin: 28px 0 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        font-size: 14px;
+        line-height: 1.45;
+        color: var(--soft);
+      }
+      .steps li {
+        padding-top: 12px;
+        border-top: 2px solid var(--line);
+      }
+      .steps b {
+        display: block;
+        color: var(--ink);
+        font-size: 15px;
+      }
+      label {
+        display: block;
+        margin: 24px 0 8px;
+        font-weight: 700;
+        font-size: 15px;
+      }
+      input,
+      textarea,
+      select {
+        width: 100%;
+        padding: 13px 16px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--card);
+        color: var(--ink);
+        font: inherit;
+      }
+      textarea {
+        min-height: 104px;
+        resize: vertical;
+        display: block;
+      }
+      ::placeholder {
+        color: var(--soft);
+        opacity: 0.85;
+      }
+      input[type="file"] {
+        padding: 26px 20px;
+        border: 2px dashed var(--edge);
+        background: var(--tint);
+        color: var(--soft);
+        cursor: pointer;
+      }
+      input[type="file"]::file-selector-button {
+        margin-right: 14px;
+        padding: 10px 18px;
+        border: 0;
+        border-radius: 8px;
+        background: var(--fill);
+        color: #fff;
+        font:
+          700 14px Manrope,
+          sans-serif;
+        cursor: pointer;
+      }
+      input[type="number"],
+      select.short {
+        max-width: 180px;
+      }
+      :is(input, textarea, select, button, a, summary):focus-visible {
+        outline: 3px solid var(--edge);
+        outline-offset: 2px;
+      }
+      button {
+        min-height: 46px;
+        padding: 10px 20px;
+        border: 1px solid var(--edge);
+        border-radius: 10px;
+        background: transparent;
+        color: var(--accent);
+        font:
+          700 15px Manrope,
+          sans-serif;
+        cursor: pointer;
+      }
+      button:hover {
+        background: var(--tint);
+      }
+      button.main {
+        border-color: var(--fill);
+        background: var(--fill);
+        color: #fff;
+      }
+      button.main:hover {
+        background: var(--fill-d);
+      }
+      button.go {
+        width: 100%;
+        min-height: 54px;
+        margin-top: 32px;
+        font-size: 17px;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 16px;
+      }
+      .row input {
+        flex: 1 1 240px;
+        width: auto;
+      }
+      .err,
+      .note {
+        margin-top: 20px;
+        padding: 14px 16px;
+        border-radius: 10px;
+        font-size: 15px;
+        white-space: pre-line;
+      }
+      .err {
+        border: 1px solid var(--err);
+        color: var(--err);
+      }
+      .note {
+        background: var(--amber);
+        border: 1px solid var(--amber-line);
+        color: var(--amber-ink);
+      }
+      .work {
+        margin-top: 28px;
+        padding: 20px;
+        border-radius: 10px;
+        background: var(--tint);
+      }
+      .work p {
+        margin: 0;
+      }
+      .work ol {
+        margin: 14px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      .work li {
+        padding: 5px 0;
+        color: var(--soft);
+      }
+      .work li.on {
+        color: var(--ink);
+        font-weight: 700;
+      }
+      .work button {
+        margin-top: 16px;
+        background: var(--card);
+      }
+      .bar {
+        height: 4px;
+        margin-top: 14px;
+        border-radius: 2px;
+        background: var(--line);
+        overflow: hidden;
+      }
+      .bar i {
+        display: block;
+        width: 35%;
+        height: 100%;
+        background: var(--fill);
+        animation: slide 1.6s ease-in-out infinite alternate;
+      }
+      @keyframes slide {
+        to {
+          margin-left: 65%;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .bar i {
+          animation: none;
+          width: 100%;
+        }
+      }
+      textarea.post {
+        min-height: 420px;
+        margin-top: 24px;
+        padding: 24px;
+        background: var(--page);
+        line-height: 1.65;
+      }
+      ul.list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      ul.list li {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 0;
+        border-top: 1px solid var(--line);
+        font-size: 15px;
+        overflow-wrap: anywhere;
+      }
+      ul.list button {
+        flex: none;
+        min-height: 44px;
+        padding: 8px 14px;
+        font-size: 14px;
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+      .todo {
+        margin-top: 28px;
+        padding: 18px 20px;
+        border-radius: 10px;
+        background: var(--amber);
+        border: 1px solid var(--amber-line);
+        color: var(--amber-ink);
+      }
+      .todo h2 {
+        margin: 0 0 6px;
+      }
+      .todo ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+      .todo li {
+        padding: 3px 0;
+        font-size: 15px;
+      }
+      .scores {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        font-variant-numeric: tabular-nums;
+      }
+      .scores li {
+        padding: 8px 16px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--soft);
+      }
+      .scores li.best {
+        background: var(--fill);
+        border-color: var(--fill);
+        color: #fff;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        border: 1px solid var(--line);
+      }
+      #pages {
+        display: grid;
+        gap: 14px;
+        margin-top: 20px;
+      }
+      @media (max-width: 600px) {
+        nav {
+          gap: 2px;
+          padding: 12px 8px 0;
+        }
+        nav a {
+          padding: 11px 10px;
+          font-size: 14px;
+        }
+        main {
+          padding: 14px 12px 48px;
+        }
+        .card {
+          padding: 26px 20px;
+        }
+        h1 {
+          font-size: 28px;
+        }
+        .steps {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+        textarea.post {
+          padding: 16px;
+        }
+        ul.list li {
+          flex-wrap: wrap;
+        }
+      }
+    </style>
+  </head>
+  <body data-tab="linkedin">
+    <header>
+      <a href="../">All agents</a><button id="key-open" type="button">Add API key</button>
+    </header>
+    <nav aria-label="Agents">
+      <a href="#linkedin">LinkedIn post</a><a href="#softuni">SoftUni post</a
+      ><a href="#case-study">Case study</a>
+    </nav>
+    <main>
+      <section id="v-linkedin" class="card">
+        <div class="form">
+          <h1>LinkedIn post for a case study</h1>
+          <p class="soft">Turn a case study PDF into a post you can copy.</p>
+          <ol class="steps">
+            <li><b>Reads the PDF</b>Along with your links and notes.</li>
+            <li><b>Writes the post</b>In the first person, using only your facts.</li>
+            <li><b>Adds two openings</b>So you can choose how it starts.</li>
+          </ol>
+          <label for="li-pdf">Case study PDF</label
+          ><input id="li-pdf" type="file" accept=".pdf,application/pdf" />
+          <label for="li-links">Links to include (optional)</label
+          ><textarea id="li-links" placeholder="GitHub: https://github.com/..."></textarea>
+          <label for="li-notes">Notes (optional)</label
+          ><textarea id="li-notes" placeholder="What to focus on, who should read it"></textarea>
+          <label for="li-lang">Post language</label
+          ><select id="li-lang">
+            <option>Same as the PDF</option>
+            <option>English</option>
+            <option>Bulgarian</option>
+          </select>
+          <button class="main go" id="li-go">Write post</button>
+          <details class="example">
+            <summary>See an example</summary>
+            <p class="soft small">
+              Written by Claude from the case study
+              <a
+                href="../../files/projects/profit-systems-003-outcome-led-offer.pdf"
+                target="_blank"
+                rel="noopener"
+                >Profit Systems 003</a
+              >.
+            </p>
+            <blockquote>
+              <p>
+                Offering more can make a service less profitable without making it any easier to
+                buy.
+              </p>
+              <p>
+                That tension is the starting point of a case I worked through for my Profit Systems
+                portfolio series: how does a service business design an offer that customers trust
+                and choose, while protecting the cost of delivering it?
+              </p>
+              <p>
+                I started with the wording. "A monthly package of edits and hours" is easy to
+                compare on price and volume. "A content system designed to generate qualified
+                inquiries" has a clearer link to business value.
+              </p>
+              <p>
+                Then I built a blueprint with five parts: audience, outcome, mechanism, evidence and
+                scope control.
+              </p>
+              <p>
+                One rule holds it together: add a component only if it improves the customer's
+                outcome, their confidence or delivery efficiency enough to justify its cost.
+              </p>
+              <p>
+                This is a framework with an illustrative example, not client results. The first test
+                is a 30-day pilot that tracks inquiry quality, conversions and delivery hours.
+              </p>
+              <p>
+                If you sell a service, take one item out of your offer and ask whether the
+                customer's result would change.
+              </p>
+              <p>Which deliverable in your offer would nobody miss?</p>
+              <p>#ServiceBusiness #OfferDesign #MarketingStrategy #Pricing</p>
+            </blockquote>
+          </details>
+        </div>
+        <div class="work" hidden></div>
+        <div class="err" role="alert" hidden></div>
+        <div class="result" hidden>
+          <h1>Ready to copy</h1>
+          <p class="soft">Check the facts before you post. You can edit the text here.</p>
+          <textarea class="post" id="li-post" aria-label="LinkedIn post"></textarea>
+          <p class="soft small" id="li-count"></p>
+          <div class="row">
+            <button class="main" id="li-copy">Copy post</button
+            ><button id="li-again">Write a different version</button>
+          </div>
+          <div id="li-hooks-box">
+            <h2>Other openings you can use</h2>
+            <ul class="list" id="li-hooks"></ul>
+          </div>
+          <h2>Ask for a change</h2>
+          <div class="row" style="margin-top: 0">
+            <input
+              id="li-change"
+              aria-label="What to change"
+              placeholder="Make it shorter and more personal"
+            /><button id="li-revise">Change it</button>
+          </div>
+          <button class="go" id="li-new">Start with another PDF</button>
+        </div>
+      </section>
+
+      <section id="v-softuni" class="card" hidden>
+        <div class="form">
+          <h1>Today's SoftUni post</h1>
+          <p class="soft">Get a ready-to-copy post about AI and marketing, with a thumbnail.</p>
+          <ol class="steps">
+            <li><b>Finds the story</b>Searches the web for news from the last days.</li>
+            <li><b>Writes the post</b>In Bulgarian, with the source linked.</li>
+            <li><b>Makes a thumbnail</b>With your headline, ready to download.</li>
+          </ol>
+          <label for="su-notes">Topic or notes (optional)</label
+          ><textarea id="su-notes" placeholder="Leave empty to let it choose"></textarea>
+          <button class="main go" id="su-go">Create post</button>
+          <details class="example">
+            <summary>See an example</summary>
+            <p class="soft small">From a run on 26 December 2026.</p>
+            <blockquote lang="bg">
+              <p>🔍 Google отговаря на въпроса, а кой печели посетителя?</p>
+              <p>
+                На 15 декември двама представители на Google Cloud написаха в официалния им блог, че
+                с AI търсачките „много по-малко хора“ посещават оригиналните източници. После Google
+                изтри публикацията, съобщава Clubz.bg днес, позовавайки се на The Verge. Според
+                компанията текстът е обобщавал твърде широко и не отразява позицията на търсачката,
+                а трафикът към сайтовете е сравнително стабилен.
+              </p>
+              <p>
+                📊 Какво показват резултатите?<br />Pew Research Center проследи 900 потребители в
+                САЩ през март 2025 г.:<br />🔹 Традиционен резултат се отваря в 8% от случаите с AI
+                обобщение и в 15% без него.<br />🔹 Линк в самото обобщение се отваря при едва 1% от
+                посещенията.<br />🔹 Сърфирането приключва след AI отговор в 26% от случаите срещу
+                16% при традиционното търсене.
+              </p>
+              <p>
+                💡 Какво означава това за дигиталните маркетолози?<br />✅ Доброто класиране вече не
+                гарантира клик.<br />✅ Следете отделно показванията, кликовете и конверсиите.<br />✅
+                Давайте причина за посещение: собствени данни, инструменти, опит.<br />✅
+                Изграждайте директна връзка с аудиторията, например чрез имейл бюлетин.
+              </p>
+              <p>
+                Например, представете си туристическа агенция, която към статия за пътуване до
+                Гърция добавя интерактивен чеклист и абонамент за актуални промени.
+              </p>
+              <p>💬 Забелязвате ли спад в кликовете от Google към вашите сайтове?</p>
+              <p>🔗 Източник: Clubz.bg, 26.12.2026 г., https://clubz.bg/183489</p>
+              <p>#SoftUniDigital #SEO #AI #ДигиталенМаркетинг #AIOverviews</p>
+            </blockquote>
+          </details>
+        </div>
+        <div class="work" hidden></div>
+        <div class="err" role="alert" hidden></div>
+        <div class="result" hidden>
+          <h1>Ready to copy</h1>
+          <p class="soft">
+            Open the source and check the facts before you post:
+            <a id="su-src" target="_blank" rel="noopener"></a>
+          </p>
+          <textarea class="post" id="su-post" aria-label="SoftUni post"></textarea>
+          <div class="row"><button class="main" id="su-copy">Copy post</button></div>
+          <h2>Ask for a change</h2>
+          <div class="row" style="margin-top: 0">
+            <input
+              id="su-change"
+              aria-label="What to change"
+              placeholder="Add an example for a small business"
+            /><button id="su-revise">Change it</button>
+          </div>
+          <h2>Thumbnail</h2>
+          <canvas
+            id="su-thumb"
+            width="1200"
+            height="675"
+            role="img"
+            aria-label="Thumbnail preview"
+          ></canvas>
+          <label for="su-head">Headline on the thumbnail</label><input id="su-head" />
+          <label for="su-color">Color</label
+          ><select id="su-color" class="short">
+            <option value="0">Blue</option>
+            <option value="1">Yellow</option>
+            <option value="2">Coral</option>
+            <option value="3">White</option>
+          </select>
+          <div class="row">
+            <button class="main" id="su-save">Download thumbnail</button
+            ><button id="su-draw">Draw a new picture</button>
+          </div>
+          <div id="su-others-box">
+            <h2>Other stories</h2>
+            <ul class="list" id="su-others"></ul>
+          </div>
+          <button class="go" id="su-new">Create another post</button>
+        </div>
+      </section>
+
+      <section id="v-case-study" class="card" hidden>
+        <div class="form">
+          <h1>Improve a case study</h1>
+          <p class="soft">Upload a PDF and get back a stronger version.</p>
+          <ol class="steps">
+            <li><b>Scores it</b>A strict editor marks it out of 10, with notes.</li>
+            <li><b>Improves it</b>Rewrites and redesigns, using only your facts.</li>
+            <li><b>Repeats until 9.5</b>Or until the rounds run out.</li>
+          </ol>
+          <label for="cs-pdf">Case study PDF</label
+          ><input id="cs-pdf" type="file" accept=".pdf,application/pdf" />
+          <label for="cs-facts">Extra facts (real numbers, quotes, dates, your links)</label
+          ><textarea id="cs-facts"></textarea>
+          <label for="cs-rounds">Maximum number of rounds (1-5)</label
+          ><input id="cs-rounds" type="number" min="1" max="5" value="3" />
+          <p class="soft small">Each round costs more.</p>
+          <button class="main go" id="cs-go">Start</button>
+          <details class="example">
+            <summary>See an example</summary>
+            <p class="soft small">
+              From a run on 26 December 2026 with a draft of Profit Systems 003.
+            </p>
+            <h2>Score by round</h2>
+            <ol class="scores">
+              <li>7.5</li>
+              <li class="best">9.5</li>
+            </ol>
+            <p>
+              Instead of inventing facts, it marked what only the author could add: the client and
+              their problem, the original offer, the audience, a measurable result, and the costs
+              and margin before and after.
+            </p>
+            <p>
+              <a
+                href="../../files/projects/profit-systems-003-outcome-led-offer.pdf"
+                target="_blank"
+                rel="noopener"
+                >Open the published case study (PDF)</a
+              >
+            </p>
+          </details>
+        </div>
+        <div class="work" hidden></div>
+        <div class="err" role="alert" hidden></div>
+        <div class="result" hidden>
+          <h1 id="cs-title"></h1>
+          <p class="soft" id="cs-msg"></p>
+          <div class="row"><button class="main" id="cs-save">Download PDF</button></div>
+          <h2>Score by round</h2>
+          <ol class="scores" id="cs-scores"></ol>
+          <div class="todo" id="cs-missing-box">
+            <h2>Information you need to add</h2>
+            <ul id="cs-missing"></ul>
+          </div>
+          <div id="cs-gaps-box">
+            <h2>What could still be improved</h2>
+            <ul class="list" id="cs-gaps"></ul>
+          </div>
+          <div id="cs-prev">
+            <h2>Preview</h2>
+            <div id="pages"></div>
+          </div>
+          <button class="go" id="cs-new">Upload another PDF</button>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="key" aria-labelledby="key-title">
+      <form method="dialog">
+        <h2 id="key-title">Add your Claude API key</h2>
+        <p>
+          The agents run on your own Anthropic account. You can create a key at
+          <a href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener"
+            >platform.claude.com</a
+          >.
+        </p>
+        <p>
+          The key stays in this browser and is sent only to Anthropic. Each run is charged to that
+          account: a post is usually a matter of cents, and a case study with several rounds can
+          cost a dollar or more.
+        </p>
+        <div class="err" id="key-err" role="alert" hidden></div>
+        <label for="key-input">API key</label
+        ><input
+          id="key-input"
+          type="password"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="sk-ant-..."
+        />
+        <label class="check"
+          ><input type="checkbox" id="key-remember" /> Remember it on this device</label
+        >
+        <div class="row">
+          <button class="main" value="save">Save key</button><button value="cancel">Cancel</button
+          ><button value="forget" id="key-forget">Remove saved key</button>
+        </div>
+      </form>
+    </dialog>
+    <script type="module" src="/src/ai-agents/tools.js"></script>
+  </body>
+</html>

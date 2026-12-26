@@ -1,6 +1,7 @@
 import { file } from "@/content/site";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import { AiAgents } from "@/components/AiAgents";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
 import { ClientWork } from "@/components/ClientWork";
 import { ExcelSeriesFolder, PowerBiSeriesFolder } from "@/components/ExcelSeriesFolder";
@@ -37,7 +38,16 @@ export const Route = createFileRoute("/projects/")({
 });
 
 // One page for all work. Sections and items are ordered newest first.
-const filters = ["all", "case-studies", "practice", "video", "copywriting", "ai", "data"] as const;
+const filters = [
+  "all",
+  "case-studies",
+  "agents",
+  "practice",
+  "video",
+  "copywriting",
+  "ai",
+  "data",
+] as const;
 type Filter = (typeof filters)[number];
 
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -57,6 +67,7 @@ function Projects() {
     ? {
         all: "Всички",
         "case-studies": "Дигитален маркетинг",
+        agents: "AI агенти",
         practice: "Казуси и практика",
         video: "Видео",
         copywriting: "Копирайтинг",
@@ -66,6 +77,7 @@ function Projects() {
     : {
         all: "All",
         "case-studies": "Digital Marketing",
+        agents: "AI Agents",
         practice: "Case Practice",
         video: "Video",
         copywriting: "Copywriting",
@@ -176,6 +188,7 @@ function Projects() {
       .at(-1) ?? "";
   const sections = [
     { id: "case-studies" as const, newest: newestStudy },
+    { id: "agents" as const, newest: "2026-12" },
     ...groups
       // A section with nothing left to show (e.g. all its work sits in a module folder) is hidden.
       .filter(
@@ -198,10 +211,11 @@ function Projects() {
             .at(-1) ?? "",
       })),
   ]
-    // Digital marketing comes first (my specialism); data analysis always closes the page.
+    // Digital marketing comes first (my specialism), then the live AI agents; data analysis always closes the page.
     .sort(
       (a, b) =>
         Number(b.id === "case-studies") - Number(a.id === "case-studies") ||
+        Number(b.id === "agents") - Number(a.id === "agents") ||
         Number(b.id === "practice") - Number(a.id === "practice") ||
         Number(a.id === "data") - Number(b.id === "data") ||
         b.newest.localeCompare(a.newest),
@@ -404,6 +418,7 @@ function Projects() {
                   <MarketingFundamentalsFolder />
                 </section>
               );
+            if (sec.id === "agents") return <AiAgents key="agents" title={label.agents} />;
             const g = groups.find((x) => x.id === sec.id)!;
             return (
               <section key={g.id} id={g.id} className="mb-16 scroll-mt-24">
