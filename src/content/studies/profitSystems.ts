@@ -766,3 +766,298 @@ const system004Bg: StudyPage = {
 };
 
 export const profitSystem004 = { en: system004En, bg: system004Bg };
+
+// Source: "Profit Systems 003 — The Outcome-Led Offer Engine" (PDF). An offer-design framework;
+// the positioning comparison is illustrative and no client results are claimed.
+
+const system003En: StudyPage = {
+  eyebrow: "Profit Systems 003 · Offer Design · Framework",
+  subtitle:
+    "A practical system for designing offers customers trust, choose and buy, while protecting the economics of delivery: focus, value, proof, deliver.",
+  status:
+    "An offer-design framework. The positioning comparison is illustrative, and no client results are claimed.",
+  meta: [
+    ["Thesis", "Customers pay for a credible path to the outcome they want"],
+    ["System", "Focus → Value → Proof → Deliver"],
+    ["Example", "From content service to lead engine"],
+    ["Series", "Profit Systems"],
+  ],
+  tags: ["Offer design", "Positioning", "Value proposition", "Unit economics", "Pilot testing"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Understand the buyer",
+      title: "Build value before you add volume",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Credible outcomes justify price",
+              body: "Two similar services can command different prices when buyers see a stronger likelihood of achieving their desired result.",
+            },
+            {
+              title: "More is not always better",
+              body: "Extra deliverables only add value if they help the buyer reach the outcome. Unnecessary work can erode margin.",
+            },
+            {
+              title: "Proof reduces uncertainty",
+              body: "Use relevant, permissioned case studies, references or measured pilot results to address the fear of wasting money.",
+            },
+            {
+              title: "Sell the outcome, not the hours",
+              body: "Position a content system around qualified inquiries rather than the number of edits or hours logged.",
+            },
+            {
+              title: "Specificity increases relevance",
+              body: "Narrowing the audience can make the same service feel more relevant when it addresses a specific need.",
+            },
+            {
+              title: "Protect delivery economics",
+              body: "Improve workflows, templates and scope control without compromising quality or the promised customer experience.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Decision rule",
+          text: "Add a component only if it improves the customer outcome, confidence or delivery efficiency enough to justify its cost.",
+        },
+      ],
+    },
+    {
+      label: "02 · Redesign the offer",
+      title: "From content service to lead engine",
+      blocks: [
+        {
+          t: "table",
+          head: ["Illustrative positioning", "Offer", "Effect"],
+          rows: [
+            [
+              "Before: deliverable-led",
+              "“A monthly package of edits and hours.”",
+              "Easy to compare on price and volume",
+            ],
+            [
+              "After: outcome-led",
+              "“A content system designed to generate qualified inquiries.”",
+              "Clearer link to business value",
+            ],
+          ],
+        },
+        {
+          t: "keyValue",
+          title: "The offer blueprint",
+          rows: [
+            {
+              k: "Audience",
+              v: "One specific buyer segment, matched to the capacity available for new clients.",
+            },
+            {
+              k: "Outcome",
+              v: "One measurable result, such as qualified inquiries, and the metrics that track it.",
+            },
+            {
+              k: "Mechanism",
+              v: "Audience research, targeted short-form videos, a clear CTA and monthly optimization.",
+            },
+            {
+              k: "Evidence",
+              v: "Show relevant verified results if available; otherwise run a scoped pilot and report honestly.",
+            },
+            {
+              k: "Scope control",
+              v: "Agree content volume, revisions, response responsibilities and reporting cadence.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "First test",
+          text: "Run a 30-day pilot. Track inquiry quality, conversions and delivery hours; refine the offer using actual evidence. No guaranteed lead volume.",
+        },
+      ],
+    },
+    {
+      label: "03 · Protect the margin",
+      title: "A better offer must also be profitable",
+      blocks: [
+        {
+          t: "p",
+          text: "Compare monthly unit economics per client before and after the redesign, over comparable periods. Reduced delivery time counts as an improvement only if scope and quality are preserved.",
+        },
+        {
+          t: "keyValue",
+          title: "How to calculate",
+          rows: [
+            {
+              k: "Contribution before fixed overhead",
+              v: "Service fee − total variable cost (labor + tools and other variable costs)",
+            },
+            { k: "Contribution margin", v: "Contribution ÷ service fee" },
+          ],
+        },
+        {
+          t: "callout",
+          label: "What to track",
+          text: "Track qualified leads, conversion rate, delivery hours and contribution; retain process changes only if customer outcomes are maintained.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Sell the result, not a longer list of tasks.",
+  closing:
+    "I define the buyer and the outcome first, test the offer in a pilot, and check that it is still profitable to deliver.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View System PDF",
+};
+
+const system003Bg: StudyPage = {
+  eyebrow: "Profit Systems 003 · Създаване на оферта · Рамка",
+  subtitle:
+    "Практична система за оферти, на които клиентите вярват, които избират и купуват, без да се жертва печалбата от изпълнението: фокус, стойност, доказателство, изпълнение.",
+  status:
+    "Рамка за създаване на оферта. Сравнението на позиционирането е примерно и не се твърдят резултати на клиент.",
+  meta: [
+    ["Теза", "Клиентите плащат за надежден път до резултата, който искат"],
+    ["Система", "Фокус → Стойност → Доказателство → Изпълнение"],
+    ["Пример", "От услуга за съдържание към система за запитвания"],
+    ["Поредица", "Profit Systems"],
+  ],
+  tags: [
+    "Създаване на оферта",
+    "Позициониране",
+    "Стойност за клиента",
+    "Икономика на единица",
+    "Пилотен тест",
+  ],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Разбери купувача",
+      title: "Първо стойност, после обем",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Надеждният резултат оправдава цената",
+              body: "Две сходни услуги могат да имат различна цена, когато купувачът вижда по-голяма вероятност да постигне желания резултат.",
+            },
+            {
+              title: "Повече не винаги е по-добре",
+              body: "Допълнителната работа носи стойност само ако помага на купувача да стигне до резултата. Излишната работа намалява маржа.",
+            },
+            {
+              title: "Доказателството намалява несигурността",
+              body: "Използвай подходящи казуси с разрешение, препоръки или измерени пилотни резултати, за да намалиш страха от похарчени напразно пари.",
+            },
+            {
+              title: "Продавай резултата, а не часовете",
+              body: "Представи системата за съдържание чрез качествените запитвания, а не чрез броя монтажи или отработени часове.",
+            },
+            {
+              title: "Конкретността прави офертата по-близка",
+              body: "При по-тясна аудитория същата услуга може да изглежда по-подходяща, когато отговаря на конкретна нужда.",
+            },
+            {
+              title: "Пази икономиката на изпълнението",
+              body: "Подобрявай процесите, шаблоните и контрола на обхвата, без да жертваш качеството или обещаното преживяване.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Правило за решение",
+          text: "Добавяй елемент само ако подобрява резултата на клиента, увереността му или ефективността на изпълнението достатъчно, за да оправдае разхода.",
+        },
+      ],
+    },
+    {
+      label: "02 · Преработи офертата",
+      title: "От услуга за съдържание към система за запитвания",
+      blocks: [
+        {
+          t: "table",
+          head: ["Примерно позициониране", "Оферта", "Ефект"],
+          rows: [
+            [
+              "Преди: според обема работа",
+              "„Месечен пакет от монтажи и часове.“",
+              "Лесно се сравнява по цена и обем",
+            ],
+            [
+              "След: според резултата",
+              "„Система за съдържание, създадена да носи качествени запитвания.“",
+              "По-ясна връзка с ползата за бизнеса",
+            ],
+          ],
+        },
+        {
+          t: "keyValue",
+          title: "План на офертата",
+          rows: [
+            {
+              k: "Аудитория",
+              v: "Един конкретен сегмент купувачи, съобразен с капацитета за нови клиенти.",
+            },
+            {
+              k: "Резултат",
+              v: "Един измерим резултат, например качествени запитвания, и показателите, които го следят.",
+            },
+            {
+              k: "Механизъм",
+              v: "Проучване на аудиторията, насочени кратки видеа, ясен призив за действие и месечна оптимизация.",
+            },
+            {
+              k: "Доказателство",
+              v: "Покажи проверени резултати, ако има; иначе направи пилот с ясен обхват и отчети честно.",
+            },
+            {
+              k: "Контрол на обхвата",
+              v: "Уговори обема съдържание, корекциите, кой отговаря на запитванията и колко често се отчита.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Първи тест",
+          text: "Направи 30-дневен пилот. Следи качеството на запитванията, конверсиите и часовете за изпълнение; подобрявай офертата по реалните данни. Без гарантиран брой запитвания.",
+        },
+      ],
+    },
+    {
+      label: "03 · Пази маржа",
+      title: "По-добрата оферта трябва да е и печеливша",
+      blocks: [
+        {
+          t: "p",
+          text: "Сравни месечната икономика на клиент преди и след промяната, за съпоставими периоди. По-краткото време за изпълнение е подобрение само ако обхватът и качеството са запазени.",
+        },
+        {
+          t: "keyValue",
+          title: "Как се изчислява",
+          rows: [
+            {
+              k: "Принос преди общите разходи",
+              v: "Цена на услугата − общи променливи разходи (труд + инструменти и други променливи разходи)",
+            },
+            { k: "Марж на приноса", v: "Принос ÷ цена на услугата" },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Какво да следиш",
+          text: "Следи качествените запитвания, процента конверсия, часовете за изпълнение и приноса; запазвай промените в процеса само ако резултатите за клиента не се влошават.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Продавай резултата, а не по-дълъг списък със задачи.",
+  closing:
+    "Първо определям купувача и резултата, тествам офертата с пилот и проверявам дали изпълнението ѝ остава печелившо.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж системата (PDF)",
+};
+
+export const profitSystem003 = { en: system003En, bg: system003Bg };

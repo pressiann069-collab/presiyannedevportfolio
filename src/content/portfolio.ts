@@ -28,7 +28,12 @@ import {
   businessDecision007,
 } from "./studies/businessDecisions";
 import { seoAudit001, seoAudit002, seoAudit003 } from "./studies/seoAudits";
-import { profitSystem001, profitSystem002, profitSystem004 } from "./studies/profitSystems";
+import {
+  profitSystem001,
+  profitSystem002,
+  profitSystem003,
+  profitSystem004,
+} from "./studies/profitSystems";
 import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
 import { implementingAiStudy } from "./studies/implementingAi";
 
@@ -154,6 +159,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж системата (PDF)",
     },
     study: profitSystem004,
+  },
+  {
+    slug: "profit-systems-003-outcome-led-offer",
+    date: "2026-12",
+    category: "Profit Systems",
+    speculative: true,
+    badge: { en: "Framework", bg: "Рамка" },
+    pdf: file("projects/profit-systems-003-outcome-led-offer.pdf"),
+    metaDescription:
+      "Profit Systems 003, The Outcome-Led Offer Engine: a framework for building offers around a measurable outcome, testing them in a 30-day pilot and protecting the contribution margin.",
+    en: {
+      title: "Profit Systems 003 — The Outcome-Led Offer Engine",
+      summary:
+        "Design offers around the outcome, not the task list: six principles of buyer value, a five-part offer blueprint, a 30-day pilot and the formulas that show whether the new offer is still profitable to deliver.",
+      type: "Offer design framework · Illustrative example, no client results claimed.",
+      cta: "View System PDF",
+    },
+    bg: {
+      title: "Profit Systems 003 — система за оферти, водени от резултата",
+      summary:
+        "Оферта около резултата, а не около списъка със задачи: шест принципа за стойност, план на офертата в пет части, 30-дневен пилот и формулите, които показват дали новата оферта остава печеливша.",
+      type: "Рамка за създаване на оферта · Примерен казус, не се твърдят резултати на клиент.",
+      cta: "Виж системата (PDF)",
+    },
+    study: profitSystem003,
   },
   {
     slug: "profit-systems-002-attention-to-influence",

@@ -119,6 +119,7 @@ function Projects() {
             "Контент стратегия",
             "Проучване на аудиторията",
             "Обхват и влияние",
+            "Създаване на оферта",
             "Работа с възражения",
             "Икономика на единица",
           ]
@@ -126,6 +127,7 @@ function Projects() {
             "Content strategy",
             "Audience research",
             "Reach vs influence",
+            "Offer design",
             "Objection handling",
             "Unit economics",
           ],
