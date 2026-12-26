@@ -1046,3 +1046,199 @@ const case006Bg: StudyPage = {
 };
 
 export const businessDecision006 = { en: case006En, bg: case006Bg };
+
+// Source: "Business Decisions — Case 007" (PDF). A simulated client situation, not a real client.
+
+const case007En: StudyPage = {
+  eyebrow: "Case 007 · Client Brand Strategy · Simulation",
+  subtitle:
+    "Miles manages a surf school's social media while publishing marketing advice on his own Instagram. His reels outperform the school's, and the owner asks who is really benefiting. How I would make the client the destination.",
+  status:
+    "Simulation: a realistic client scenario used to show my reasoning. It is not a real client, and no results are claimed. Ratios are calculated from scenario figures; the single reported booking is anecdotal, not a conversion rate.",
+  meta: [
+    ["Situation", "Surf school · the marketer's own page outperforms the client's"],
+    ["Skill", "Client brand strategy and channel attribution"],
+    ["Format", "Two decisions, one ground rule, one script, a three-step fix"],
+    ["Series", "Business Decisions · Marketing & Client Management"],
+  ],
+  tags: ["Client brand", "Social media", "Content governance", "Funnel strategy", "Attribution"],
+  headline: [
+    { value: "13.3×", label: "Follower gap: 24,000 vs 1,800" },
+    { value: "125×", label: "Reel view gap: 50,000 vs 400" },
+    { value: "1", label: "Reported booking from Miles's reel" },
+  ],
+  sections: [
+    {
+      label: "01 · My decision",
+      title: "Build their brand, not yours",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Separate personal reach from client value",
+              body: "A large personal following is optional. In client work, it matters only when it produces measurable client outcomes.",
+            },
+            {
+              title: "Make the client the primary destination",
+              body: "I would rebuild the funnel around the school's account and keep behind-the-scenes insights secondary, on my own page.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · Why the funnel is misaligned",
+      title: "Marketers are watching. The school needs surfers.",
+      blocks: [
+        {
+          t: "p",
+          text: "Miles's marketing tips may attract other marketers, while the school needs prospective surfers. His reach can still generate bookings, so I would use cross-promotion to transfer relevant attention, not as a substitute for building the client's own audience.",
+        },
+        {
+          t: "callout",
+          label: "Ground rule",
+          text: "I would share client work on a personal channel only with the client's explicit approval, and only after the client's own channels have published it first.",
+        },
+        {
+          t: "quote",
+          text: "“You're right to raise this. My content should help your business stand on its own. I'll shift the school's best stories to your account, use my reach to send relevant visitors to you, and report qualified inquiries and bookings from each channel.”",
+        },
+      ],
+    },
+    {
+      label: "03 · How I would fix the funnel",
+      title: "Re-anchor, bridge, measure",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Re-anchor core content",
+              body: "Publish customer stories, beginner surf tips and lesson offers directly on the school's account.",
+            },
+            {
+              title: "Bridge relevant traffic",
+              body: "Use client-approved case studies, Collab posts and direct booking CTAs to transfer qualified attention.",
+            },
+            {
+              title: "Measure channel attribution",
+              body: "Track client profile visits, qualified inquiries, tagged booking links and confirmed bookings against a pre-change baseline.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "The principle",
+          text: "When people follow you rather than the client you are hired to grow, the funnel may be serving the wrong brand. Your role is to make the client's business the destination, not merely the subject of your success story.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Need a marketer who grows your account, not just their own?",
+  closing:
+    "I publish on your channels first, ask before I share your work, and report the bookings each channel brings.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Case PDF",
+};
+
+const case007Bg: StudyPage = {
+  eyebrow: "Казус 007 · Бранд стратегия за клиент · Симулация",
+  subtitle:
+    "Майлс управлява социалните мрежи на сърф училище и същевременно публикува маркетинг съвети в собствения си Instagram. Неговите reels се представят по-добре от тези на училището и собственикът пита кой всъщност печели. Как бих направил клиента крайната дестинация.",
+  status:
+    "Симулация: реалистичен казус с клиент, който показва как разсъждавам. Не е реален клиент и не се твърдят резултати. Съотношенията са изчислени от числата в казуса; единственото съобщено записване е отделен случай, а не процент на конверсия.",
+  meta: [
+    ["Ситуация", "Сърф училище · профилът на маркетолога изпреварва този на клиента"],
+    ["Умение", "Бранд стратегия за клиент и проследяване по канали"],
+    ["Формат", "Две решения, едно основно правило, една реплика, план в три стъпки"],
+    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+  ],
+  tags: [
+    "Бранд на клиента",
+    "Социални мрежи",
+    "Правила за съдържанието",
+    "Стратегия на фунията",
+    "Проследяване по канали",
+  ],
+  headline: [
+    { value: "13,3×", label: "Разлика в последователите: 24 000 срещу 1 800" },
+    { value: "125×", label: "Разлика в гледанията на reels: 50 000 срещу 400" },
+    { value: "1", label: "Съобщено записване от reel на Майлс" },
+  ],
+  sections: [
+    {
+      label: "01 · Моето решение",
+      title: "Изграждай техния бранд, не своя",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Разделям личния обхват от ползата за клиента",
+              body: "Голямата лична аудитория не е задължителна. В работата с клиенти тя има значение само когато носи измерими резултати за клиента.",
+            },
+            {
+              title: "Правя клиента основната дестинация",
+              body: "Бих изградил фунията наново около профила на училището, а съдържанието зад кулисите остава на заден план, на моята страница.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · Защо фунията е изместена",
+      title: "Гледат маркетолози. Училището има нужда от сърфисти.",
+      blocks: [
+        {
+          t: "p",
+          text: "Маркетинг съветите на Майлс вероятно привличат други маркетолози, а училището има нужда от бъдещи сърфисти. Обхватът му все пак може да носи записвания, затова бих използвал кръстосано популяризиране, за да насоча подходящото внимание, а не като заместител на собствената аудитория на клиента.",
+        },
+        {
+          t: "callout",
+          label: "Основно правило",
+          text: "Бих споделял работа за клиент в личен канал само с изричното му одобрение и само след като тя е публикувана първо в неговите канали.",
+        },
+        {
+          t: "quote",
+          text: "„Прави сте да повдигнете въпроса. Моето съдържание трябва да помага на бизнеса ви да стои на собствените си крака. Ще преместя най-добрите истории на училището във вашия профил, ще използвам обхвата си, за да ви пращам подходящи посетители, и ще отчитам качествените запитвания и записвания от всеки канал.“",
+        },
+      ],
+    },
+    {
+      label: "03 · Как бих поправил фунията",
+      title: "Премести, свържи, измери",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Връщам основното съдържание при клиента",
+              body: "Истории на клиенти, съвети за начинаещи и оферти за уроци директно в профила на училището.",
+            },
+            {
+              title: "Насочвам подходящия трафик",
+              body: "Одобрени от клиента казуси, съвместни публикации (Collab) и директни призиви за записване.",
+            },
+            {
+              title: "Измервам по канали",
+              body: "Посещения на профила, качествени запитвания, маркирани линкове и потвърдени записвания спрямо базата отпреди промяната.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Принципът",
+          text: "Когато хората следват теб, а не клиента, когото си нает да развиваш, фунията може би работи за грешния бранд. Ролята ти е да направиш бизнеса на клиента дестинацията, а не само тема на твоята история за успех.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Търсите маркетолог, който развива вашия профил, а не само своя?",
+  closing:
+    "Публикувам първо във вашите канали, питам, преди да споделя работата ви, и отчитам записванията от всеки канал.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж казуса (PDF)",
+};
+
+export const businessDecision007 = { en: case007En, bg: case007Bg };

@@ -25,6 +25,7 @@ import {
   businessDecision004,
   businessDecision005,
   businessDecision006,
+  businessDecision007,
 } from "./studies/businessDecisions";
 import { seoAudit001, seoAudit002, seoAudit003 } from "./studies/seoAudits";
 import { profitSystem001, profitSystem002 } from "./studies/profitSystems";
@@ -253,6 +254,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж одита (PDF)",
     },
     study: seoAudit001,
+  },
+  {
+    slug: "business-decision-007-client-brand",
+    date: "2026-12",
+    category: "Business Decisions",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/business-decision-007-client-brand.pdf"),
+    metaDescription:
+      "Business Decisions, Case 007: a marketer's own Instagram outperforms the surf school he manages. How I would make the client the destination, set consent rules and track bookings by channel. A simulation.",
+    en: {
+      title: "Case 007 — Build Their Brand, Not Yours",
+      summary:
+        "A marketer's own reels get 125 times the views of his client's. My decision: rebuild the funnel around the client's account, share client work only with approval and after the client's channels, and track inquiries and bookings by channel.",
+      type: "Client brand strategy · Marketing & client management · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 007 — изграждай техния бранд, не своя",
+      summary:
+        "Личните reels на маркетолога имат 125 пъти повече гледания от тези на клиента му. Моето решение: изграждам фунията около профила на клиента, споделям работата му само с одобрение и след неговите канали и следя запитванията и записванията по канали.",
+      type: "Бранд стратегия за клиент · Маркетинг и работа с клиенти · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision007,
   },
   {
     slug: "business-decision-006-legacy-rate",
