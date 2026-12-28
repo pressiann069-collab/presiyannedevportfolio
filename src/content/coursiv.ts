@@ -136,6 +136,13 @@ export const coursivFolders: CoursivFolder[] = [
     title: { en: "Skills with AI", bg: "Умения с AI" },
     items: [
       {
+        name: "AI in Design",
+        issued: "2026-08-27",
+        id: "Y4EDKIUJ",
+        pdf: pdf("ai-in-design"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
         name: "Master of Communicating with AI",
         issued: "2026-08-06",
         id: "JWZNMKKW",
