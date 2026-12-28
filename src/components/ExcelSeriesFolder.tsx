@@ -1,13 +1,29 @@
 import { Link } from "@tanstack/react-router";
 import { useLang } from "@/components/LanguageContext";
 import { ButtonLink } from "@/components/primitives";
-import { EXCEL_PART_PREFIX, POWER_BI_PART_PREFIX, portfolioProjects } from "@/content/portfolio";
+import {
+  DBT_PART_PREFIX,
+  EXCEL_PART_PREFIX,
+  POWER_BI_PART_PREFIX,
+  portfolioProjects,
+} from "@/content/portfolio";
 
 type Text = { en: string; bg: string };
 
-/** A series (e.g. Excel or Power BI parts) as one collapsible folder, newest part first:
- *  short description, PDF button, and the title links to the part's page on this site. */
-function SeriesFolder({ prefix, title, intro }: { prefix: string; title: Text; intro: Text }) {
+/** A series (e.g. Excel, Power BI or dbt parts) as one collapsible folder, newest part first:
+ *  short description, PDF button, and the title links to the part's page on this site.
+ *  `bonusPart` is the part number labelled "Bonus" instead of "Part N". */
+function SeriesFolder({
+  prefix,
+  title,
+  intro,
+  bonusPart,
+}: {
+  prefix: string;
+  title: Text;
+  intro: Text;
+  bonusPart?: number;
+}) {
   const { lang } = useLang();
   const bg = lang === "bg";
   const parts = portfolioProjects
@@ -49,7 +65,9 @@ function SeriesFolder({ prefix, title, intro }: { prefix: string; title: Text; i
               className="grid gap-4 px-6 py-5 sm:grid-cols-[1fr_auto] sm:items-center"
             >
               <div>
-                <p className="label-mono text-primary-soft">{bg ? `Част ${n}` : `Part ${n}`}</p>
+                <p className="label-mono text-primary-soft">
+                  {n === bonusPart ? (bg ? "Бонус" : "Bonus") : bg ? `Част ${n}` : `Part ${n}`}
+                </p>
                 <Link
                   to="/projects/$slug"
                   params={{ slug: project.slug }}
@@ -93,6 +111,20 @@ export function PowerBiSeriesFolder() {
       intro={{
         en: "The same job-postings analysis scaled up in Power BI: 478,895 postings from 2024, a star-schema model, DAX measures and executive dashboards.",
         bg: "Същият анализ на обявите, разширен в Power BI: 478 895 обяви за 2024 г., звезден модел, DAX мерки и табла за ръководство.",
+      }}
+    />
+  );
+}
+
+export function DbtSeriesFolder() {
+  return (
+    <SeriesFolder
+      prefix={DBT_PART_PREFIX}
+      bonusPart={5}
+      title={{ en: "dbt for Data Analysis Series", bg: "dbt за анализ на данни — серия" }}
+      intro={{
+        en: "A year of job postings turned into tested, documented tables: from a local dbt project on DuckDB to a star schema of 491,140 jobs and a nightly pipeline on Databricks.",
+        bg: "Една година обяви за работа, превърната в тествани и документирани таблици: от локален dbt проект с DuckDB до звезден модел от 491 140 обяви и нощен процес в Databricks.",
       }}
     />
   );

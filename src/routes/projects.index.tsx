@@ -4,7 +4,11 @@ import { useState } from "react";
 import { AiAgents } from "@/components/AiAgents";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
 import { ClientWork } from "@/components/ClientWork";
-import { ExcelSeriesFolder, PowerBiSeriesFolder } from "@/components/ExcelSeriesFolder";
+import {
+  DbtSeriesFolder,
+  ExcelSeriesFolder,
+  PowerBiSeriesFolder,
+} from "@/components/ExcelSeriesFolder";
 import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, PageHeader, Reveal, Section } from "@/components/primitives";
 import { Button } from "@/components/ui/button";
@@ -98,6 +102,7 @@ function Projects() {
             "Конфликт на интереси",
             "Задържане на клиенти",
             "Бранд на клиента",
+            "Стратегия за аудиторията",
           ]
         : [
             "Client communication",
@@ -106,6 +111,7 @@ function Projects() {
             "Conflicts of interest",
             "Client retention",
             "Client brand strategy",
+            "Audience strategy",
           ],
       noun: isBg ? ["казус", "казуса"] : ["case", "cases"],
     },
@@ -434,6 +440,7 @@ function Projects() {
                 ) : null}
                 {g.id === "data" ? (
                   <>
+                    <DbtSeriesFolder />
                     <PowerBiSeriesFolder />
                     <ExcelSeriesFolder />
                   </>
