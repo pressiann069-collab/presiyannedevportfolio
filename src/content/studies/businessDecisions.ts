@@ -12,7 +12,7 @@ const case001En: StudyPage = {
     ["Situation", "Artisan butcher shop · January sales down 35%"],
     ["Skill", "Client communication under pressure"],
     ["Format", "One decision, one script, one check, one next step"],
-    ["Series", "Business Decisions · Marketing & Client Management"],
+    ["Series", "Strategic Marketing · Client Management"],
   ],
   tags: ["Client communication", "Marketing analysis", "Paid ads", "Seasonality", "Break-even"],
   headline: [],
@@ -97,7 +97,7 @@ const case001Bg: StudyPage = {
     ["Ситуация", "Занаятчийска месарница · продажбите през януари −35%"],
     ["Умение", "Комуникация с клиента под напрежение"],
     ["Формат", "Едно решение, една реплика, една проверка, една следваща стъпка"],
-    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+    ["Поредица", "Strategic Marketing · работа с клиенти"],
   ],
   tags: [
     "Комуникация с клиенти",
@@ -198,7 +198,7 @@ const case002En: StudyPage = {
     ["Situation", "Pole fitness studio referred by a client on an $800 rate"],
     ["Skill", "Pricing and client communication"],
     ["Format", "One decision, two scripts, a fallback, a review rule"],
-    ["Series", "Business Decisions · Marketing & Client Management"],
+    ["Series", "Strategic Marketing · Client Management"],
   ],
   tags: ["Pricing strategy", "Client communication", "Referrals", "Scope", "Renewals"],
   headline: [],
@@ -278,7 +278,7 @@ const case002Bg: StudyPage = {
     ["Ситуация", "Студио за пол фитнес по препоръка на клиентка с цена $800"],
     ["Умение", "Ценообразуване и комуникация с клиенти"],
     ["Формат", "Едно решение, две реплики, резервен вариант, правило за преглед"],
-    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+    ["Поредица", "Strategic Marketing · работа с клиенти"],
   ],
   tags: ["Ценова стратегия", "Комуникация с клиенти", "Препоръки", "Обхват", "Подновяване"],
   headline: [],
@@ -362,7 +362,7 @@ const case003En: StudyPage = {
     ["Situation", "Mobile bartending business · proposal lost to an existing marketer"],
     ["Skill", "Qualifying a lead before doing free work"],
     ["Format", "One decision, two scripts, a free estimate, a paid option"],
-    ["Series", "Business Decisions · Marketing & Client Management"],
+    ["Series", "Strategic Marketing · Client Management"],
   ],
   tags: ["Sales qualification", "Proposals", "Client communication", "Forecasting", "Pricing"],
   headline: [],
@@ -443,7 +443,7 @@ const case003Bg: StudyPage = {
     ["Ситуация", "Мобилен бар за събития · предложението губи от вече нает маркетолог"],
     ["Умение", "Квалифициране на клиента преди безплатна работа"],
     ["Формат", "Едно решение, две реплики, безплатна оценка, платен вариант"],
-    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+    ["Поредица", "Strategic Marketing · работа с клиенти"],
   ],
   tags: [
     "Квалифициране на клиенти",
@@ -534,7 +534,7 @@ const case004En: StudyPage = {
     ["Situation", "Two laser tag arenas in one metro area · rival offers 2× the fee"],
     ["Skill", "Handling a conflict of interest"],
     ["Format", "One decision, the risk, one script, the next step with the client"],
-    ["Series", "Business Decisions · Marketing & Client Management"],
+    ["Series", "Strategic Marketing · Client Management"],
   ],
   tags: ["Conflict of interest", "Client trust", "Local SEO", "Paid search", "Agency policy"],
   headline: [
@@ -612,7 +612,7 @@ const case004Bg: StudyPage = {
     ["Ситуация", "Две зали за лазертаг в един град · конкурентът предлага 2× таксата"],
     ["Умение", "Справяне с конфликт на интереси"],
     ["Формат", "Едно решение, рискът, една реплика, следващата стъпка с клиента"],
-    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+    ["Поредица", "Strategic Marketing · работа с клиенти"],
   ],
   tags: [
     "Конфликт на интереси",
@@ -700,7 +700,7 @@ const case005En: StudyPage = {
     ["Situation", "Artisan butcher shop · January sales down 35%, warning ignored"],
     ["Skill", "Client retention and recovery planning"],
     ["Format", "One decision, four checks, one script, a two-stage plan"],
-    ["Series", "Business Decisions · Marketing & Client Management"],
+    ["Series", "Strategic Marketing · Client Management"],
   ],
   tags: ["Client retention", "Difficult conversations", "Seasonality", "ROAS", "Repeat customers"],
   headline: [
@@ -785,7 +785,7 @@ const case005Bg: StudyPage = {
     ],
     ["Умение", "Задържане на клиент и план за възстановяване"],
     ["Формат", "Едно решение, четири проверки, една реплика, план на два етапа"],
-    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+    ["Поредица", "Strategic Marketing · работа с клиенти"],
   ],
   tags: ["Задържане на клиенти", "Трудни разговори", "Сезонност", "ROAS", "Повторни покупки"],
   headline: [
@@ -879,7 +879,7 @@ const case006En: StudyPage = {
     ["Situation", "Pole dancing fitness studio, referred by a client on a legacy rate"],
     ["Skill", "Pricing systems and client communication"],
     ["Format", "Two decisions, two scripts, a prevention plan"],
-    ["Series", "Business Decisions · Marketing & Client Management"],
+    ["Series", "Strategic Marketing · Client Management"],
   ],
   tags: ["Pricing strategy", "Legacy rates", "Referrals", "Client communication", "Renewals"],
   headline: [
@@ -967,7 +967,7 @@ const case006Bg: StudyPage = {
     ["Ситуация", "Студио за пол денс фитнес по препоръка на клиентка със стара цена"],
     ["Умение", "Ценова система и комуникация с клиенти"],
     ["Формат", "Две решения, две реплики, план за предотвратяване"],
-    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+    ["Поредица", "Strategic Marketing · работа с клиенти"],
   ],
   tags: ["Ценова стратегия", "Стари цени", "Препоръки", "Комуникация с клиенти", "Подновяване"],
   headline: [
@@ -1059,7 +1059,7 @@ const case007En: StudyPage = {
     ["Situation", "Surf school · the marketer's own page outperforms the client's"],
     ["Skill", "Client brand strategy and channel attribution"],
     ["Format", "Two decisions, one ground rule, one script, a three-step fix"],
-    ["Series", "Business Decisions · Marketing & Client Management"],
+    ["Series", "Strategic Marketing · Client Management"],
   ],
   tags: ["Client brand", "Social media", "Content governance", "Funnel strategy", "Attribution"],
   headline: [
@@ -1152,7 +1152,7 @@ const case007Bg: StudyPage = {
     ["Ситуация", "Сърф училище · профилът на маркетолога изпреварва този на клиента"],
     ["Умение", "Бранд стратегия за клиент и проследяване по канали"],
     ["Формат", "Две решения, едно основно правило, една реплика, план в три стъпки"],
-    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+    ["Поредица", "Strategic Marketing · работа с клиенти"],
   ],
   tags: [
     "Бранд на клиента",
@@ -1255,7 +1255,7 @@ const case008En: StudyPage = {
     ["Situation", "Balloon tours · an engaging ad brings the wrong buyers"],
     ["Skill", "Audience fit, unit economics and sales discovery"],
     ["Format", "Three decisions, a sensitivity model, a split-test rule, a testimonial audit"],
-    ["Series", "Business Decisions · Marketing & Client Management"],
+    ["Series", "Strategic Marketing · Client Management"],
   ],
   tags: ["Audience strategy", "Testimonials", "Unit economics", "Sales discovery", "Brand risk"],
   headline: [
@@ -1374,7 +1374,7 @@ const case008Bg: StudyPage = {
     ["Ситуация", "Полети с балон · реклама с много реакции води грешните купувачи"],
     ["Умение", "Съответствие с аудиторията, икономика на резервацията и въпроси преди продажба"],
     ["Формат", "Три решения, модел на чувствителност, правило за тест, одит на отзиви"],
-    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+    ["Поредица", "Strategic Marketing · работа с клиенти"],
   ],
   tags: [
     "Стратегия за аудиторията",

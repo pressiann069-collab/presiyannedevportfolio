@@ -36,8 +36,8 @@ describe("Portfolio integrity", () => {
       "Copywriting",
       "AI/Automation",
       "Video Editing",
-      "Business Decisions",
-      "SEO Audits",
+      "Strategic Marketing",
+      "Business Mastery",
       "Profit Systems",
     ]);
     expect(filterPortfolio("Data Analytics").map((p) => p.slug)).toEqual([
