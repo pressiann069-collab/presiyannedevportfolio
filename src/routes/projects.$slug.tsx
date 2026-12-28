@@ -1,7 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { useLang } from "@/components/LanguageContext";
 import { ButtonLink, PageHeader, Section } from "@/components/primitives";
-import { portfolioProjects } from "@/content/portfolio";
+import { isDbtPart, portfolioProjects } from "@/content/portfolio";
 import { VideoCaseStudy } from "@/components/VideoCaseStudy";
 import { StudyProject } from "@/components/StudyProject";
 
@@ -65,13 +65,17 @@ function ProjectDetail() {
             ? bg
               ? "Копирайтинг и креативни кампании"
               : "Copywriting & Creative Campaigns"
-            : project.slug.startsWith("power-bi-")
+            : isDbtPart(project.slug)
               ? bg
-                ? "Портфолио анализ на данни · Power BI серия"
-                : "Data Analysis Portfolio · Power BI Series"
-              : bg
-                ? "Портфолио анализ на данни · Excel серия"
-                : "Data Analysis Portfolio · Excel Series"
+                ? "Портфолио анализ на данни · dbt серия"
+                : "Data Analysis Portfolio · dbt Series"
+              : project.slug.startsWith("power-bi-")
+                ? bg
+                  ? "Портфолио анализ на данни · Power BI серия"
+                  : "Data Analysis Portfolio · Power BI Series"
+                : bg
+                  ? "Портфолио анализ на данни · Excel серия"
+                  : "Data Analysis Portfolio · Excel Series"
         }
         title={p.title}
         intro={p.summary}

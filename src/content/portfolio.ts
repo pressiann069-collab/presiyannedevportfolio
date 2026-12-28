@@ -26,6 +26,7 @@ import {
   businessDecision005,
   businessDecision006,
   businessDecision007,
+  businessDecision008,
 } from "./studies/businessDecisions";
 import { seoAudit001, seoAudit002, seoAudit003 } from "./studies/seoAudits";
 import {
@@ -309,6 +310,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж одита (PDF)",
     },
     study: seoAudit001,
+  },
+  {
+    slug: "business-decision-008-testimonial-targeting",
+    date: "2026-12",
+    category: "Business Decisions",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/business-decision-008-testimonial-targeting.pdf"),
+    metaDescription:
+      "Business Decisions, Case 008: a balloon tour ad earns strong engagement but attracts the wrong buyers. Why I would replace the review, and how more bookings can earn less. A simulation.",
+    en: {
+      title: "Case 008 — The Loudest Review Isn't the Right One",
+      summary:
+        "A thrilling review earns strong engagement for a balloon tour company, while couple bookings fall 20%. My decision: replace it with proof from real couples, ask before pitching, and judge the ad on contribution, not clicks.",
+      type: "Audience strategy & sales · Marketing & client management · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 008 — най-шумният отзив не е правилният",
+      summary:
+        "Отзив, пълен с адреналин, събира много реакции за компания за полети с балон, а резервациите от двойки падат с 20%. Моето решение: заменям го с отзиви от истински двойки, питам, преди да предлагам, и оценявам рекламата по принос, а не по кликове.",
+      type: "Стратегия за аудиторията и продажби · Маркетинг и работа с клиенти · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision008,
   },
   {
     slug: "business-decision-007-client-brand",
@@ -910,6 +936,301 @@ export const portfolioProjects: PortfolioProject[] = [
       evidence:
         "Документирани са обектите на диаграмите и данните в работните книги. PDF разграничава аналитично реконструираните визуализации от заснетите Excel диаграми; не се твърди, че всяка диаграма е създадена от нулата.",
       cta: "Виж PDF — Част 2",
+    },
+  },
+  {
+    slug: "dbt-data-analysis-part-5",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 491140 },
+    pdf: file("projects/dbt-data-analysis-part-5.pdf"),
+    metaDescription:
+      "dbt Bonus: six tasks on a star schema of 491,140 jobs. 69 of the 100 highest salaries are doubtful, and “posted 10 hours ago” can describe a job that is weeks old.",
+    en: {
+      title:
+        "dbt for Data Analysis — 69 of the 100 Highest Salaries Are Doubtful, and “New” Jobs Can Be Weeks Old (Bonus)",
+      summary:
+        "Six dbt tasks on pay, posting dates and shared metrics, built on the star schema of 491,140 jobs. In two of them the obvious query misleads: most of the top-100 salaries are doubtful, and “posted 10 hours ago” can describe a job that is weeks old.",
+      type: "dbt learning portfolio · Bonus tasks from Luke Barousse's course, job postings July 2025 – June 2026 · Not a client project.",
+      challenge:
+        "Which postings really pay the most, which skills stand behind high pay, when was a job first published, and how can two reports never show different numbers for the same metric?",
+      strategy:
+        "Mark every doubtful row in the top 100, compare the best-paid tenth of analyst jobs with all salaried analyst jobs, take the earliest estimate of each posting date, read salary changes from the posting history, and define the metrics once in a MetricFlow semantic layer.",
+      contribution:
+        "Added the reasons for doubt, the best-paid-tenth comparison, the posting-date macro with its tests, the types of salary change, and extended the course's two metrics to ten. The course supplied the data and the base tasks.",
+      deliverables: [
+        "8-page report on 10 dbt models, 13 data tests and 1 unit test",
+        "Highest salaries: only 31 of the top 100 postings have no visible reason for doubt",
+        "Skills behind high pay: Python is 1.73× as common among the best-paid tenth, dbt 2.71× and Excel 0.39×",
+        "Posting dates: 71.5% of the jobs dated in more than one scrape have estimates over a day apart",
+        "Salary history: 8,566 changes in 6,394 jobs, and removing the salary (2,759) is the most frequent one",
+        "Semantic layer: 10 metrics, each defined once",
+      ],
+      evaluation:
+        "Only 12% of all jobs state a USD yearly salary, so the pay results describe those jobs. The skill ratios show a link, not a cause. The models are built on request and are not part of the nightly job.",
+      evidence:
+        "Seven selected results were recalculated in Python from the original files, without dbt, and all seven match Databricks. The PDF links to the code on GitHub.",
+      cta: "View Bonus PDF",
+    },
+    bg: {
+      title:
+        "dbt за анализ на данни — 69 от 100-те най-високи заплати са съмнителни, а „новите“ обяви може да са на седмици (Бонус)",
+      summary:
+        "Шест dbt задачи за заплати, дати на публикуване и общи метрики върху звездния модел от 491 140 обяви. При две от тях очевидната заявка подвежда: повечето от 100-те най-високи заплати са съмнителни, а „публикувана преди 10 часа“ може да е обява на няколко седмици.",
+      type: "Учебно портфолио по dbt · Бонус задачи от курса на Luke Barousse, обяви от юли 2025 до юни 2026 г. · Не е клиентски проект.",
+      challenge:
+        "Кои обяви наистина плащат най-много, кои умения стоят зад високите заплати, кога е публикувана една обява за първи път и как два отчета никога да не показват различни числа за една и съща метрика?",
+      strategy:
+        "Отбелязах всеки съмнителен ред в топ 100, сравних най-добре платената десета от обявите за анализатори с всички такива обяви със заплата, взех най-ранната оценка за датата на публикуване, проследих промените в заплатите от историята на обявите и дефинирах метриките на едно място в семантичен слой с MetricFlow.",
+      contribution:
+        "Добавих причините за съмнение, сравнението с най-добре платената десета, макроса за датите с тестовете му и видовете промени в заплатите и разширих двете метрики от курса до десет. Курсът предостави данните и основните задачи.",
+      deliverables: [
+        "Доклад от 8 страници за 10 dbt модела, 13 теста на данните и 1 unit тест",
+        "Най-високи заплати: само 31 от първите 100 обяви нямат видима причина за съмнение",
+        "Умения зад високите заплати: в най-добре платената десета Python се среща 1,73 пъти по-често, dbt 2,71 пъти, а Excel е с коефициент 0,39",
+        "Дати на публикуване: 71,5% от обявите с дата от повече от едно събиране имат оценки с над един ден разлика",
+        "История на заплатите: 8 566 промени в 6 394 обяви, като най-честата е премахване на заплатата (2 759)",
+        "Семантичен слой: 10 метрики, всяка дефинирана веднъж",
+      ],
+      evaluation:
+        "Само 12% от всички обяви посочват годишна заплата в USD, затова изводите за заплащането важат за тях. Коефициентите при уменията показват връзка, а не причина. Моделите се изграждат при поискване и не са част от нощния процес.",
+      evidence:
+        "Седем избрани резултата са преизчислени с Python от оригиналните файлове, без dbt, и седемте съвпадат с Databricks. PDF-ът съдържа линкове към кода в GitHub.",
+      cta: "Виж PDF — Бонус",
+    },
+  },
+  {
+    slug: "dbt-data-analysis-part-4",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 491140 },
+    pdf: file("projects/dbt-data-analysis-part-4.pdf"),
+    metaDescription:
+      "dbt Part 4: a scheduled Databricks job rebuilds and checks a star schema of 491,140 jobs. A final check catches a late posting that passed every dbt test.",
+    en: {
+      title: "dbt for Data Analysis — A Nightly Pipeline That Checks Itself (Part 4)",
+      summary:
+        "The Databricks star schema moves to production: a scheduled job loads, builds, tests and checks it in a separate catalog, with no stored password. Three deliberate problems were all stopped, including one that passed every dbt test.",
+      type: "dbt learning portfolio · Chapter 4 of Luke Barousse's course, job postings July 2025 – June 2026 · Not a client project.",
+      challenge:
+        "How can the project keep changing without disturbing the people who use its tables, and what happens on the night the source data goes wrong?",
+      strategy:
+        "Separate the dev and prod catalogs, define the Databricks job in code, stop the load if a table shrinks, compare five totals with their source after the build, and then break the pipeline on purpose in temporary test catalogs.",
+      contribution:
+        "Added the job as code, the row guard on incoming data, the final check with a release log, the failure and repair tests, and the comparison of production with development. The course supplied the nightly job design and the data.",
+      deliverables: [
+        "4-page report on the job, its three tasks and the failure tests",
+        "Three of three complete job runs succeeded, in 131 to 188 seconds each",
+        "Production and development: 0 differences in the fact table, the skills and the posting history",
+        "Three deliberate problems, each stopped by a different task",
+        "The gap dbt did not see: a late posting for an older day passed all tests and was caught by the final check",
+      ],
+      evaluation:
+        "The three complete runs were started by hand; the first scheduled run had not happened when the report was written. The course dataset ends on 30 June 2026, so no new postings arrive, and nobody receives a message when a run fails yet.",
+      evidence:
+        "The PDF shows the job code, the run results and the output of the failed check. Five of five totals match a separate recount from the original files.",
+      cta: "View Part 4 PDF",
+    },
+    bg: {
+      title: "dbt за анализ на данни — нощен процес, който сам се проверява (Част 4)",
+      summary:
+        "Звездният модел в Databricks преминава в продукция: планирана задача зарежда, изгражда, тества и проверява данните в отделен каталог, без запазена парола. Три умишлени проблема бяха спрени, включително един, който мина през всички dbt тестове.",
+      type: "Учебно портфолио по dbt · Глава 4 от курса на Luke Barousse, обяви от юли 2025 до юни 2026 г. · Не е клиентски проект.",
+      challenge:
+        "Как проектът да се променя, без да пречи на хората, които ползват таблиците му, и какво става в нощта, в която изходните данни се объркат?",
+      strategy:
+        "Разделих каталозите за разработка и продукция, описах задачата в Databricks с код, добавих спиране, ако някоя таблица намалее, и сравнение на пет общи стойности с източника им, а после умишлено счупих процеса във временни тестови каталози.",
+      contribution:
+        "Добавих задачата като код, защитата на входящите данни, крайната проверка с дневник, тестовете за грешки и поправка и сравнението между продукция и разработка. Курсът предостави идеята за нощната задача и данните.",
+      deliverables: [
+        "Доклад от 4 страници за задачата, трите ѝ стъпки и тестовете за грешки",
+        "Три от три пълни изпълнения са успешни, всяко за 131 до 188 секунди",
+        "Продукция и разработка: 0 разлики в таблицата с факти, уменията и историята на обявите",
+        "Три умишлени проблема, всеки спрян от различна стъпка",
+        "Пропускът, който dbt не видя: закъсняла обява за по-стар ден мина всички тестове и беше хваната от крайната проверка",
+      ],
+      evaluation:
+        "Трите пълни изпълнения са стартирани ръчно; първото планирано още не се беше състояло при писането на доклада. Данните от курса свършват на 30 юни 2026 г., затова не идват нови обяви, и все още никой не получава съобщение при неуспех.",
+      evidence:
+        "PDF-ът показва кода на задачата, резултатите от изпълненията и изхода от неуспешната проверка. Пет от пет общи стойности съвпадат с отделно преизчисление от оригиналните файлове.",
+      cta: "Виж PDF — Част 4",
+    },
+  },
+  {
+    slug: "dbt-data-analysis-part-3",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 843097 },
+    pdf: file("projects/dbt-data-analysis-part-3.pdf"),
+    metaDescription:
+      "dbt Part 3: a tested star schema of 491,140 jobs on Databricks, with salary parsing, posting history and incremental loading. SQL is in 42.5% of analyst jobs.",
+    en: {
+      title: "dbt for Data Analysis — A Tested Job-Market Star Schema on Databricks (Part 3)",
+      summary:
+        "The project moves to Databricks as a star schema of 491,140 jobs linked to companies and skills. Salary texts become numbers, edited postings keep their history and new days load without a full reload. An added test found that the course's salary code read ₹2B as 2.",
+      type: "dbt learning portfolio · Chapter 3 of Luke Barousse's course, job postings July 2025 – June 2026 · Not a client project.",
+      challenge:
+        "Which skills do employers ask for and pay for, and can an analyst join these tables without losing or duplicating jobs?",
+      strategy:
+        "Build staging, intermediate and mart layers, parse salaries with one macro, protect the star with data and unit tests, keep edited postings in a snapshot, and load only new days with an incremental model compared against a full reload.",
+      contribution:
+        "Fixed the salary macro for billions and trillions, extended the tests, made the incremental load re-read the last day, and recounted the totals independently. The course supplied the raw data, the model design and the skill list.",
+      deliverables: [
+        "8-page report on 7 stored models, 1 seed, 1 snapshot and 30 tests with 0 failures",
+        "Star schema: 491,140 jobs, 65,970 companies, 1,422 skills and 3,304,574 job-skill links",
+        "Posting history: 10,187 jobs (2.1%) were edited after they were first seen",
+        "Incremental loading: 0 differences from a full reload",
+        "Demand in Data Analyst jobs: SQL 42.5%, Excel 32.2%, Python 27.5% and Power BI 27.4%",
+      ],
+      evaluation:
+        "The data shows what one scraper found for three job titles, not the whole labour market. Only 10.9% of Data Analyst jobs state a USD yearly salary, and a higher median next to a skill does not prove that the skill raises pay.",
+      evidence:
+        "Five of five totals match a recount from the original files made without dbt. The PDF includes the macro code, the test list, the course-versus-own-work table and the limits.",
+      cta: "View Part 3 PDF",
+    },
+    bg: {
+      title:
+        "dbt за анализ на данни — тестван звезден модел на пазара на труда в Databricks (Част 3)",
+      summary:
+        "Проектът преминава в Databricks като звезден модел от 491 140 обяви, свързани с компании и умения. Текстовете за заплати стават числа, редактираните обяви пазят историята си, а новите дни се добавят без пълно презареждане. Добавен от мен тест откри, че кодът от курса чете ₹2B като 2.",
+      type: "Учебно портфолио по dbt · Глава 3 от курса на Luke Barousse, обяви от юли 2025 до юни 2026 г. · Не е клиентски проект.",
+      challenge:
+        "Кои умения търсят и заплащат работодателите и може ли анализатор да свърже тези таблици, без да загуби или дублира обяви?",
+      strategy:
+        "Изградих слоеве staging, intermediate и marts, извлякох заплатите с един макрос, защитих модела с тестове на данните и unit тест, запазих редактираните обяви в snapshot и зареждах само новите дни с инкрементален модел, сравнен с пълно презареждане.",
+      contribution:
+        "Поправих макроса за заплати при милиарди и трилиони, разширих тестовете, направих инкременталното зареждане да препрочита последния ден и преизчислих независимо общите стойности. Курсът предостави суровите данни, дизайна на модела и списъка с умения.",
+      deliverables: [
+        "Доклад от 8 страници за 7 записани модела, 1 seed, 1 snapshot и 30 теста с 0 грешки",
+        "Звезден модел: 491 140 обяви, 65 970 компании, 1 422 умения и 3 304 574 връзки между обяви и умения",
+        "История на обявите: 10 187 (2,1%) са редактирани, след като са видени за първи път",
+        "Инкрементално зареждане: 0 разлики спрямо пълно презареждане",
+        "Търсене при Data Analyst: SQL 42,5%, Excel 32,2%, Python 27,5% и Power BI 27,4%",
+      ],
+      evaluation:
+        "Данните показват какво е намерил един скрейпър за три длъжности, а не целия пазар на труда. Само 10,9% от обявите за Data Analyst посочват годишна заплата в USD, а по-високата медиана при дадено умение не доказва, че то вдига заплатата.",
+      evidence:
+        "Пет от пет общи стойности съвпадат с преизчисление от оригиналните файлове без dbt. PDF-ът включва кода на макроса, списъка с тестове, таблица кое е от курса и кое е мое и ограниченията.",
+      cta: "Виж PDF — Част 3",
+    },
+  },
+  {
+    slug: "dbt-data-analysis-part-2",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 691950 },
+    pdf: file("projects/dbt-data-analysis-part-2.pdf"),
+    metaDescription:
+      "dbt Part 2: GitHub Actions rebuilds, tests and publishes a job-postings warehouse only if every check passes. Anyone with DuckDB can query it from a public link.",
+    en: {
+      title: "dbt for Data Analysis — From My Laptop to an Automated Release (Part 2)",
+      summary:
+        "A GitHub Actions workflow rebuilds the warehouse from the raw files, tests it, and publishes the database and its documentation only if every check passes. The first production build passed all 12 tests, yet its largest model could not be read outside the project folder.",
+      type: "dbt learning portfolio · Chapter 2 of Luke Barousse's course, job postings July 2025 – June 2026 · Not a client project.",
+      challenge:
+        "Who runs the pipeline when nobody is at the computer, and how does a colleague use the result without installing the project?",
+      strategy:
+        "Give the automated run its own production target, choose table or view from that target, recount the results before publishing, keep publishing in separate jobs with limited permissions, and prove the gate with 500 bad rows.",
+      contribution:
+        "Added the environment-aware model, the recount before publishing, pull-request builds that never publish, and the clean-clone failure test. The course supplied the overall workflow and the data.",
+      deliverables: [
+        "6-page report on the workflow, the failure test and the published database",
+        "Live database: anyone with DuckDB can query all five models from a public link",
+        "The fix: a view that worked only on the build machine becomes a table in production, 691,950 rows readable anywhere",
+        "Failure test: 500 rows with an unknown role stop the run before the publishing step",
+        "Documentation site rebuilt and published by the same run",
+      ],
+      evaluation:
+        "Only the push trigger had run when the report was written, and the failure test ran in a local copy, not on GitHub. The tests look for broken rules, not unusual volumes. The dataset is a fixed release, so weekly runs bring no new postings.",
+      evidence:
+        "All five published models match an independent recount from the raw files. The PDF links to the code, the run history, the documentation site and the database file.",
+      cta: "View Part 2 PDF",
+    },
+    bg: {
+      title: "dbt за анализ на данни — от моя лаптоп до автоматично публикуване (Част 2)",
+      summary:
+        "Процес в GitHub Actions изгражда базата наново от суровите файлове, тества я и публикува базата и документацията ѝ само ако всички проверки минат. Първото продукционно изграждане мина всичките 12 теста, но най-големият му модел не можеше да се прочете извън папката на проекта.",
+      type: "Учебно портфолио по dbt · Глава 2 от курса на Luke Barousse, обяви от юли 2025 до юни 2026 г. · Не е клиентски проект.",
+      challenge:
+        "Кой пуска процеса, когато няма никого пред компютъра, и как колега да ползва резултата, без да инсталира проекта?",
+      strategy:
+        "Дадох на автоматичното изпълнение отделна продукционна среда, според която моделът става таблица или изглед, добавих преизчисление преди публикуване, отделих публикуването в самостоятелни задачи с ограничени права и проверих защитата с 500 грешни реда.",
+      contribution:
+        "Добавих модела, който се съобразява със средата, преизчислението преди публикуване, проверките при pull request без публикуване и теста за грешки в чисто копие. Курсът предостави общия процес и данните.",
+      deliverables: [
+        "Доклад от 6 страници за процеса, теста за грешки и публикуваната база",
+        "База онлайн: всеки с DuckDB може да прави заявки към петте модела от публичен линк",
+        "Поправката: изглед, който работеше само на машината за изграждане, става таблица в продукция с 691 950 реда, четими отвсякъде",
+        "Тест за грешки: 500 реда с непозната длъжност спират изпълнението преди публикуването",
+        "Сайт с документация, който се обновява от същото изпълнение",
+      ],
+      evaluation:
+        "При писането на доклада процесът беше пускан само при push, а тестът за грешки е направен в локално копие, не в GitHub. Тестовете търсят нарушени правила, а не необичаен обем. Данните са фиксирани, затова седмичните изпълнения не носят нови обяви.",
+      evidence:
+        "Петте публикувани модела съвпадат с независимо преизчисление от суровите файлове. PDF-ът съдържа линкове към кода, историята на изпълненията, документацията и файла с базата.",
+      cta: "Виж PDF — Част 2",
+    },
+  },
+  {
+    slug: "dbt-data-analysis-part-1",
+    date: "2026-12",
+    category: "Data Analytics",
+    speculative: false,
+    dataset: { rows: 843097 },
+    pdf: file("projects/dbt-data-analysis-part-1.pdf"),
+    metaDescription:
+      "dbt Part 1: 843,097 raw rows become a tested, documented pipeline on DuckDB. An apparent 52% fall in job postings turns out to be a data-collection effect.",
+    en: {
+      title: "dbt for Data Analysis — From SQL Scripts to a Tested Pipeline (Part 1)",
+      summary:
+        "A dbt project on DuckDB that turns 843,097 raw scraper rows into documented, tested tables. Monthly postings appear to fall 52.0% in a year, but counting each job once in the 64 stable locations shows a 0.4% rise.",
+      type: "dbt learning portfolio · Part 1 of Luke Barousse's course, job postings July 2025 – June 2026 · Not a client project.",
+      challenge:
+        "How can an analyst trust the tables behind a report, and does a change in the numbers come from the market or from the way the data was collected?",
+      strategy:
+        "Pin the environment with uv, build models that depend on each other through ref() and source(), document every column, choose view or table from measurements, test the data, and compare like with like before reading a trend.",
+      contribution:
+        "Added the monthly_coverage model and the like-for-like analysis, seven more data tests, safer null and join handling, and an independent validation script. The course supplied the dataset, the project design and the core models.",
+      deliverables: [
+        "11-page report on 5 models and 12 tests with 0 failures",
+        "Cleaning: 151,147 error rows (17.9%) removed, leaving 691,950 postings and 491,140 unique jobs",
+        "The false decline: −52.0% in scraped postings, −12.8% in unique jobs, +0.4% in the 64 locations with results every month",
+        "View or table: the table answers about twice as fast, but takes 34 MB more",
+        "Proof that the tests work: a deliberate failure stops all four final tables from being built",
+      ],
+      evaluation:
+        "The data comes from one scraper and three search terms, so it is a sample of the market, not a census. 6,255 postings have no ID and are left out of the unique-job counts. Salary is not analysed in this part.",
+      evidence:
+        "Every model matches an independent recount from the raw files made without dbt. The PDF includes the code, the terminal output, the methodology and the limitations.",
+      cta: "View Part 1 PDF",
+    },
+    bg: {
+      title: "dbt за анализ на данни — от SQL скриптове до тестван процес (Част 1)",
+      summary:
+        "dbt проект върху DuckDB, който превръща 843 097 сурови реда в документирани и тествани таблици. Месечните обяви изглежда падат с 52,0% за година, но ако всяка обява се брои веднъж в 64-те постоянни локации, има ръст от 0,4%.",
+      type: "Учебно портфолио по dbt · Част 1 от курса на Luke Barousse, обяви от юли 2025 до юни 2026 г. · Не е клиентски проект.",
+      challenge:
+        "Как анализатор да има доверие на таблиците зад един отчет и дали промяната в числата идва от пазара, или от начина, по който са събрани данните?",
+      strategy:
+        "Фиксирах средата с uv, изградих модели, свързани чрез ref() и source(), документирах всяка колона, избрах изглед или таблица според измервания, тествах данните и сравних съпоставими локации, преди да тълкувам тенденцията.",
+      contribution:
+        "Добавих модела monthly_coverage и анализа при съпоставими условия, още седем теста, по-сигурна обработка на празни стойности и връзки и независим скрипт за проверка. Курсът предостави данните, дизайна на проекта и основните модели.",
+      deliverables: [
+        "Доклад от 11 страници за 5 модела и 12 теста с 0 грешки",
+        "Почистване: премахнати 151 147 реда с грешки (17,9%), остават 691 950 записа и 491 140 уникални обяви",
+        "Привидният спад: −52,0% при събраните записи, −12,8% при уникалните обяви и +0,4% в 64-те локации с резултати всеки месец",
+        "Изглед или таблица: таблицата отговаря около два пъти по-бързо, но заема 34 MB повече",
+        "Доказателство, че тестовете работят: умишлена грешка спира изграждането на четирите крайни таблици",
+      ],
+      evaluation:
+        "Данните идват от един скрейпър и три търсения, затова са извадка от пазара, а не пълно преброяване. 6 255 записа нямат ID и не влизат в броя уникални обяви. Заплатите не се анализират в тази част.",
+      evidence:
+        "Всеки модел съвпада с независимо преизчисление от суровите файлове без dbt. PDF-ът включва кода, изхода от терминала, методологията и ограниченията.",
+      cta: "Виж PDF — Част 1",
     },
   },
   {
@@ -1690,10 +2011,13 @@ export const portfolioProjects: PortfolioProject[] = [
 /** Excel Data Analysis series parts, shown together as one folder on the Projects page. */
 export const EXCEL_PART_PREFIX = "excel-data-analysis-part-";
 export const POWER_BI_PART_PREFIX = "power-bi-data-analysis-part-";
+export const DBT_PART_PREFIX = "dbt-data-analysis-part-";
 export const isExcelPart = (slug: string) => slug.startsWith(EXCEL_PART_PREFIX);
 export const isPowerBiPart = (slug: string) => slug.startsWith(POWER_BI_PART_PREFIX);
+export const isDbtPart = (slug: string) => slug.startsWith(DBT_PART_PREFIX);
 /** Parts of a series are shown inside their series folder, not as separate cards. */
-export const isSeriesPart = (slug: string) => isExcelPart(slug) || isPowerBiPart(slug);
+export const isSeriesPart = (slug: string) =>
+  isExcelPart(slug) || isPowerBiPart(slug) || isDbtPart(slug);
 
 /** SoftUni Digital "Marketing Fundamentals" case studies (one per module), shown together as one folder. */
 export const MARKETING_FUNDAMENTALS_SLUGS = [

@@ -1242,3 +1242,251 @@ const case007Bg: StudyPage = {
 };
 
 export const businessDecision007 = { en: case007En, bg: case007Bg };
+
+// Source: "Business Decisions — Case 008" (PDF). A simulated client situation, not a real client.
+
+const case008En: StudyPage = {
+  eyebrow: "Case 008 · Audience Strategy & Sales · Simulation",
+  subtitle:
+    "Sol runs advertising for a hot air balloon tour company. The owner wants couples celebrating anniversaries, but Sol promotes a 10/10 review describing a terrifying, adrenaline-filled flight. The ad earns strong engagement and attracts a different audience.",
+  status:
+    "Simulation: a realistic client scenario used to show my reasoning. It is not a real client, and no results are claimed. The -20%, +35% and 50% figures come from the scenario; every index value in the model rests on my stated assumptions.",
+  meta: [
+    ["Situation", "Balloon tours · an engaging ad brings the wrong buyers"],
+    ["Skill", "Audience fit, unit economics and sales discovery"],
+    ["Format", "Three decisions, a sensitivity model, a split-test rule, a testimonial audit"],
+    ["Series", "Business Decisions · Marketing & Client Management"],
+  ],
+  tags: ["Audience strategy", "Testimonials", "Unit economics", "Sales discovery", "Brand risk"],
+  headline: [
+    { value: "-20%", label: "Couple bookings vs. the previous level" },
+    { value: "+35%", label: "Solo bookings from thrill-seekers" },
+    { value: "50%", label: "Solo spend relative to couples, with no champagne package" },
+  ],
+  sections: [
+    {
+      label: "01 · My decisions",
+      title: "The loudest review isn't the right one",
+      blocks: [
+        {
+          t: "p",
+          text: "The ad won attention from the wrong buyer. It is a targeting error that looks like a creative success.",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Don't promote the high-engagement review",
+              body: "Emotional intensity is not evidence of audience fit. Engagement shows that people reacted, not that the right people booked.",
+            },
+            {
+              title: "Replace it with authentic proof from couples",
+              body: "Calm sunsets and memorable anniversaries show the outcome the target buyer wants to purchase.",
+            },
+            {
+              title: "Open the pitch with questions",
+              body: "I would ask about current challenges before presenting packages, discounts or comparisons. An offer made before diagnosis is a guess.",
+            },
+          ],
+        },
+        {
+          t: "quote",
+          text: "“Before we change the offer, let's define which customer you want and what a successful booking is worth. I'll align our message and proof with that customer, then measure whether the campaign generates the right bookings.”",
+        },
+      ],
+    },
+    {
+      label: "02 · Unit economics",
+      title: "When more bookings earn less",
+      blocks: [
+        {
+          t: "p",
+          text: "The scenario does not give the starting mix, so this is an illustrative model in index units, not actual results. I assume a couple contributes 90 per booking and a solo flyer 30, after 20 units of cost to acquire and serve each booking.",
+        },
+        {
+          t: "table",
+          head: ["Scenario (50/50 start)", "Total bookings", "Booking value", "Contribution"],
+          rows: [
+            ["Baseline", "100", "8,000", "6,000"],
+            ["Ad-skewed", "107.5 (+7.5%)", "7,775 (-2.8%)", "5,625 (-6.3%)"],
+            ["Realigned (assumed target)", "105 (+5.0%)", "8,550 (+6.9%)", "6,450 (+7.5%)"],
+          ],
+        },
+        {
+          t: "callout",
+          label: "What the model tells us",
+          text: "If couples were between about 37% and 64% of bookings, total bookings rise while contribution falls. Below 37%, the ad pays off in the model, and the case against it rests on strategy and brand risk. The first number I would request is the baseline mix.",
+        },
+      ],
+    },
+    {
+      label: "03 · Risk and testing",
+      title: "Pause the ad, then test solo demand separately",
+      blocks: [
+        {
+          t: "p",
+          text: "Promoting “terrifying” could be quoted back at the company after an incident or complaint. I would pause the ad, have operations review the flight and contact the reviewer, and run a solo track only if all four conditions are true.",
+        },
+        {
+          t: "flow",
+          items: [
+            { title: "Goal", body: "The owner actively wants solo customers." },
+            {
+              title: "Safety",
+              body: "The original concern is reviewed and closed. Copy says “adventure”, never “terrifying”.",
+            },
+            {
+              title: "Separation",
+              body: "It has its own campaign, budget, audience and landing page.",
+            },
+            {
+              title: "Economics",
+              body: "Contribution per seat at least matches couples, or the flights fill seats that would otherwise stay empty.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "The principle",
+          text: "A testimonial is a targeting signal. Show evidence that reflects the outcome your ideal customer wants, and diagnose the customer's problem before prescribing a solution.",
+        },
+        {
+          t: "p",
+          text: "The PDF adds the sales objection playbook, the discovery questions, the KPI definitions with attribution caveats, and a 5-point testimonial audit you can apply to your own homepage.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Does your best review speak to your best customer?",
+  closing:
+    "I match the proof to the buyer you want, and judge the campaign on the right bookings, not on likes.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Case PDF",
+};
+
+const case008Bg: StudyPage = {
+  eyebrow: "Казус 008 · Стратегия за аудиторията и продажби · Симулация",
+  subtitle:
+    "Сол управлява рекламата на компания за полети с балон. Собственикът иска двойки, които празнуват годишнина, но Сол рекламира отзив 10/10 за ужасяващ полет, пълен с адреналин. Рекламата събира много реакции и привлича друга аудитория.",
+  status:
+    "Симулация: реалистичен казус с клиент, който показва как разсъждавам. Не е реален клиент и не се твърдят резултати. Числата -20%, +35% и 50% са от казуса; всички индексни стойности в модела се основават на посочените от мен допускания.",
+  meta: [
+    ["Ситуация", "Полети с балон · реклама с много реакции води грешните купувачи"],
+    ["Умение", "Съответствие с аудиторията, икономика на резервацията и въпроси преди продажба"],
+    ["Формат", "Три решения, модел на чувствителност, правило за тест, одит на отзиви"],
+    ["Поредица", "Бизнес решения · маркетинг и работа с клиенти"],
+  ],
+  tags: [
+    "Стратегия за аудиторията",
+    "Отзиви",
+    "Икономика на резервацията",
+    "Въпроси преди продажба",
+    "Риск за бранда",
+  ],
+  headline: [
+    { value: "-20%", label: "Резервации от двойки спрямо предишното ниво" },
+    { value: "+35%", label: "Индивидуални резервации от търсачи на адреналин" },
+    { value: "50%", label: "Разход на индивидуален клиент спрямо двойка, без пакета с шампанско" },
+  ],
+  sections: [
+    {
+      label: "01 · Моите решения",
+      title: "Най-шумният отзив не е правилният",
+      blocks: [
+        {
+          t: "p",
+          text: "Рекламата спечели вниманието на грешния купувач. Това е грешка в таргетирането, която изглежда като творчески успех.",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Не рекламирам отзива с най-много реакции",
+              body: "Силната емоция не доказва, че посланието е за правилната аудитория. Реакциите показват, че хората са се развълнували, а не че са резервирали правилните хора.",
+            },
+            {
+              title: "Заменям го с истински отзиви от двойки",
+              body: "Спокойни залези и запомнящи се годишнини показват резултата, който желаният клиент иска да купи.",
+            },
+            {
+              title: "Започвам разговора с въпроси",
+              body: "Бих попитал за текущите трудности, преди да представя пакети, отстъпки или сравнения. Оферта без диагноза е предположение.",
+            },
+          ],
+        },
+        {
+          t: "quote",
+          text: "„Преди да променим офертата, нека определим кой клиент искате и колко струва една успешна резервация. Ще съобразя посланието и отзивите с този клиент, а после ще измеря дали кампанията носи правилните резервации.“",
+        },
+      ],
+    },
+    {
+      label: "02 · Икономика на резервацията",
+      title: "Когато повече резервации носят по-малко",
+      blocks: [
+        {
+          t: "p",
+          text: "Казусът не посочва началното съотношение, затова това е примерен модел в индексни единици, а не реални резултати. Допускам, че двойка носи принос 90 на резервация, а индивидуален клиент 30, след 20 единици разход за привличане и обслужване на всяка резервация.",
+        },
+        {
+          t: "table",
+          head: ["Сценарий (начало 50/50)", "Общо резервации", "Стойност", "Принос"],
+          rows: [
+            ["Начално ниво", "100", "8 000", "6 000"],
+            ["Изместен от рекламата", "107,5 (+7,5%)", "7 775 (-2,8%)", "5 625 (-6,3%)"],
+            ["Пренасочен (допусната цел)", "105 (+5,0%)", "8 550 (+6,9%)", "6 450 (+7,5%)"],
+          ],
+        },
+        {
+          t: "callout",
+          label: "Какво показва моделът",
+          text: "Ако двойките са между около 37% и 64% от резервациите, общият брой расте, а приносът пада. Под 37% рекламата се изплаща в модела и аргументите срещу нея са стратегията и рискът за бранда. Първото число, което бих поискал, е началното съотношение.",
+        },
+      ],
+    },
+    {
+      label: "03 · Риск и тестване",
+      title: "Спирам рекламата и тествам индивидуалното търсене отделно",
+      blocks: [
+        {
+          t: "p",
+          text: "Реклама с думата „ужасяващ“ може да бъде цитирана срещу компанията след инцидент или оплакване. Бих спрял рекламата, бих поискал екипът да провери полета и да се свърже с автора на отзива и бих пуснал отделна кампания за индивидуални клиенти само ако са изпълнени и четирите условия.",
+        },
+        {
+          t: "flow",
+          items: [
+            { title: "Цел", body: "Собственикът наистина иска индивидуални клиенти." },
+            {
+              title: "Безопасност",
+              body: "Първоначалният сигнал е проверен и приключен. Текстът казва „приключение“, никога „ужасяващо“.",
+            },
+            {
+              title: "Разделяне",
+              body: "Има собствена кампания, бюджет, аудитория и целева страница.",
+            },
+            {
+              title: "Икономика",
+              body: "Приносът на място е поне колкото при двойките или полетите запълват места, които иначе биха останали празни.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Принципът",
+          text: "Отзивът е сигнал за таргетиране. Покажи доказателство за резултата, който идеалният ти клиент иска, и диагностицирай проблема му, преди да предложиш решение.",
+        },
+        {
+          t: "p",
+          text: "PDF-ът добавя отговори на възражения, въпроси за първия разговор, дефиниции на показателите с уговорки за атрибуцията и одит на отзиви в 5 точки, който можеш да приложиш към собствената си начална страница.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Говори ли най-добрият ви отзив на най-добрия ви клиент?",
+  closing:
+    "Съобразявам доказателствата с купувача, когото искате, и оценявам кампанията по правилните резервации, а не по харесванията.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж казуса (PDF)",
+};
+
+export const businessDecision008 = { en: case008En, bg: case008Bg };
