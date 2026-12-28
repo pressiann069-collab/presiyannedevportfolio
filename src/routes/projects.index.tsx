@@ -92,8 +92,8 @@ function Projects() {
   /** Case-practice series: each becomes a folder in the "Case Practice" section, newest case first. */
   const practiceSeries = [
     {
-      category: "Business Decisions",
-      title: isBg ? "Бизнес решения" : "Business Decisions",
+      category: "Strategic Marketing",
+      title: "Strategic Marketing",
       chips: isBg
         ? [
             "Комуникация с клиенти",
@@ -116,8 +116,8 @@ function Projects() {
       noun: isBg ? ["казус", "казуса"] : ["case", "cases"],
     },
     {
-      category: "SEO Audits",
-      title: isBg ? "SEO одити" : "SEO Audits",
+      category: "Business Mastery",
+      title: "Business Mastery",
       chips: isBg
         ? [
             "Локално SEO",
@@ -155,7 +155,7 @@ function Projects() {
 
   const groups = [
     {
-      // Short simulated cases, one folder per series (Business Decisions, SEO Audits, …).
+      // Short simulated cases, one folder per series (Strategic Marketing, Business Mastery, …).
       id: "practice" as const,
       category: "Case Practice",
       title: isBg ? "Казуси и практика" : "Case Practice",

@@ -4,8 +4,8 @@ export const portfolioCategories = [
   "Copywriting",
   "AI/Automation",
   "Video Editing",
-  "Business Decisions",
-  "SEO Audits",
+  "Strategic Marketing",
+  "Business Mastery",
   "Profit Systems",
 ] as const;
 export type PortfolioCategory = (typeof portfolioCategories)[number];
@@ -239,7 +239,7 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "seo-audit-003-referral-growth",
     date: "2026-12",
-    category: "SEO Audits",
+    category: "Business Mastery",
     speculative: true,
     badge: { en: "Simulated case", bg: "Симулиран казус" },
     pdf: file("projects/seo-audit-003-referral-growth.pdf"),
@@ -264,7 +264,7 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "seo-audit-002-customer-retention",
     date: "2026-12",
-    category: "SEO Audits",
+    category: "Business Mastery",
     speculative: true,
     badge: { en: "Simulated case", bg: "Симулиран казус" },
     pdf: file("projects/seo-audit-002-customer-retention.pdf"),
@@ -289,7 +289,7 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "seo-audit-001-dental-clinic",
     date: "2026-12",
-    category: "SEO Audits",
+    category: "Business Mastery",
     speculative: true,
     badge: { en: "Simulated case", bg: "Симулиран казус" },
     pdf: file("projects/seo-audit-001-dental-clinic.pdf"),
@@ -314,12 +314,12 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "business-decision-008-testimonial-targeting",
     date: "2026-12",
-    category: "Business Decisions",
+    category: "Strategic Marketing",
     speculative: true,
     badge: { en: "Simulation", bg: "Симулация" },
     pdf: file("projects/business-decision-008-testimonial-targeting.pdf"),
     metaDescription:
-      "Business Decisions, Case 008: a balloon tour ad earns strong engagement but attracts the wrong buyers. Why I would replace the review, and how more bookings can earn less. A simulation.",
+      "Strategic Marketing, Case 008: a balloon tour ad earns strong engagement but attracts the wrong buyers. Why I would replace the review, and how more bookings can earn less. A simulation.",
     en: {
       title: "Case 008 — The Loudest Review Isn't the Right One",
       summary:
@@ -339,12 +339,12 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "business-decision-007-client-brand",
     date: "2026-12",
-    category: "Business Decisions",
+    category: "Strategic Marketing",
     speculative: true,
     badge: { en: "Simulation", bg: "Симулация" },
     pdf: file("projects/business-decision-007-client-brand.pdf"),
     metaDescription:
-      "Business Decisions, Case 007: a marketer's own Instagram outperforms the surf school he manages. How I would make the client the destination, set consent rules and track bookings by channel. A simulation.",
+      "Strategic Marketing, Case 007: a marketer's own Instagram outperforms the surf school he manages. How I would make the client the destination, set consent rules and track bookings by channel. A simulation.",
     en: {
       title: "Case 007 — Build Their Brand, Not Yours",
       summary:
@@ -364,12 +364,12 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "business-decision-006-legacy-rate",
     date: "2026-12",
-    category: "Business Decisions",
+    category: "Strategic Marketing",
     speculative: true,
     badge: { en: "Simulation", bg: "Симулация" },
     pdf: file("projects/business-decision-006-legacy-rate.pdf"),
     metaDescription:
-      "Business Decisions, Case 006: a referral expects a legacy $800 rate while the current price is $1,600. Two decisions, two scripts and a system that prevents the next pricing trap. A simulation.",
+      "Strategic Marketing, Case 006: a referral expects a legacy $800 rate while the current price is $1,600. Two decisions, two scripts and a system that prevents the next pricing trap. A simulation.",
     en: {
       title: "Case 006 — Protect Trust. Price With a System.",
       summary:
@@ -389,12 +389,12 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "business-decision-005-client-retention",
     date: "2026-12",
-    category: "Business Decisions",
+    category: "Strategic Marketing",
     speculative: true,
     badge: { en: "Simulation", bg: "Симулация" },
     pdf: file("projects/business-decision-005-client-retention.pdf"),
     metaDescription:
-      "Business Decisions, Case 005: a client ignored a September warning, sales fell 35% and the marketing gets the blame. How I would keep the client and plan the recovery. A simulation.",
+      "Strategic Marketing, Case 005: a client ignored a September warning, sales fell 35% and the marketing gets the blame. How I would keep the client and plan the recovery. A simulation.",
     en: {
       title: "Case 005 — Win the Client, Not the Argument",
       summary:
@@ -414,12 +414,12 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "business-decision-004-client-conflict",
     date: "2026-12",
-    category: "Business Decisions",
+    category: "Strategic Marketing",
     speculative: true,
     badge: { en: "Simulation", bg: "Симулация" },
     pdf: file("projects/business-decision-004-client-conflict.pdf"),
     metaDescription:
-      "Business Decisions, Case 004: a laser tag arena's rival offers twice the fee for the same local SEO and ads strategy, with no non-compete clause. Why I would decline and how I would handle both. A simulation.",
+      "Strategic Marketing, Case 004: a laser tag arena's rival offers twice the fee for the same local SEO and ads strategy, with no non-compete clause. Why I would decline and how I would handle both. A simulation.",
     en: {
       title: "Case 004 — Would You Trade Trust for $3,500?",
       summary:
@@ -439,12 +439,12 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "business-decision-003-sales-qualification",
     date: "2026-12",
-    category: "Business Decisions",
+    category: "Strategic Marketing",
     speculative: true,
     badge: { en: "Simulation", bg: "Симулация" },
     pdf: file("projects/business-decision-003-sales-qualification.pdf"),
     metaDescription:
-      "Business Decisions, Case 003: five hours of proposal and projections for a client who already had a marketer. How I would qualify the lead first, what I would share for free and when I would charge. A simulation.",
+      "Strategic Marketing, Case 003: five hours of proposal and projections for a client who already had a marketer. How I would qualify the lead first, what I would share for free and when I would charge. A simulation.",
     en: {
       title: "Case 003 — Was Vince Ever in the Running?",
       summary:
@@ -464,12 +464,12 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "business-decision-002-800-rate",
     date: "2026-12",
-    category: "Business Decisions",
+    category: "Strategic Marketing",
     speculative: true,
     badge: { en: "Simulation", bg: "Симулация" },
     pdf: file("projects/business-decision-002-800-rate.pdf"),
     metaDescription:
-      "Business Decisions, Case 002: a referral expects a long-standing client's $800 rate while new clients pay $1,600. Whether I would honour it and what I would say to both people. A simulation.",
+      "Strategic Marketing, Case 002: a referral expects a long-standing client's $800 rate while new clients pay $1,600. Whether I would honour it and what I would say to both people. A simulation.",
     en: {
       title: "Case 002 — Would I Honour the $800 Rate?",
       summary:
@@ -489,12 +489,12 @@ export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "business-decision-001-january-sales",
     date: "2026-12",
-    category: "Business Decisions",
+    category: "Strategic Marketing",
     speculative: true,
     badge: { en: "Simulation", bg: "Симулация" },
     pdf: file("projects/business-decision-001-january-sales.pdf"),
     metaDescription:
-      "Business Decisions, Case 001: a butcher shop's January sales fell 35% and the owner blames the ads. How I would handle the call, what I would check first and the next decision. A simulation.",
+      "Strategic Marketing, Case 001: a butcher shop's January sales fell 35% and the owner blames the ads. How I would handle the call, what I would check first and the next decision. A simulation.",
     en: {
       title: "Case 001 — January Sales Fell 35%. Now What?",
       summary:
