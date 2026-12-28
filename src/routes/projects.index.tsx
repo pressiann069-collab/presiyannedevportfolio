@@ -149,6 +149,7 @@ function Projects() {
             "Обхват и влияние",
             "Създаване на оферта",
             "Работа с възражения",
+            "Печеливш растеж",
             "Икономика на единица",
           ]
         : [
@@ -157,6 +158,7 @@ function Projects() {
             "Reach vs influence",
             "Offer design",
             "Objection handling",
+            "Profitable growth",
             "Unit economics",
           ],
       noun: isBg ? ["система", "системи"] : ["system", "systems"],

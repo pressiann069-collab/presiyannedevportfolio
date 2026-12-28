@@ -40,6 +40,7 @@ import {
   profitSystem002,
   profitSystem003,
   profitSystem004,
+  profitSystem005,
 } from "./studies/profitSystems";
 import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
 import { implementingAiStudy } from "./studies/implementingAi";
@@ -141,6 +142,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж презентацията (PDF)",
     },
     study: canvaComicShelfStudy,
+  },
+  {
+    slug: "profit-systems-005-profitable-growth",
+    date: "2026-12",
+    category: "Profit Systems",
+    speculative: true,
+    badge: { en: "Framework", bg: "Рамка" },
+    pdf: file("projects/profit-systems-005-profitable-growth.pdf"),
+    metaDescription:
+      "Profit Systems 005, The Profitable Growth Engine: weekly pause rules, a growth model where more revenue earns less profit, CAC checks and a client exit protocol. Illustrative figures.",
+    en: {
+      title: "Profit Systems 005 — The Profitable Growth Engine",
+      summary:
+        "Grow only when it strengthens the business: six profit myths, a weekly decision board with pause rules, a model where more revenue earns less profit, checks for a misleading CAC and a fair way to reset or exit weak accounts.",
+      type: "Growth decision framework · Illustrative figures, not client results.",
+      cta: "View System PDF",
+    },
+    bg: {
+      title: "Profit Systems 005 — система за печеливш растеж",
+      summary:
+        "Расти само когато това прави бизнеса по-силен: шест мита за печалбата, седмично табло с правила за пауза, модел, в който повече приходи носят по-малко печалба, проверки за подвеждащ CAC и коректен начин да предоговориш или приключиш слаб клиент.",
+      type: "Рамка за решения при растеж · Примерни числа, а не резултати на клиент.",
+      cta: "Виж системата (PDF)",
+    },
+    study: profitSystem005,
   },
   {
     slug: "profit-systems-004-objection-intelligence",

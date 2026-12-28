@@ -1061,3 +1061,384 @@ const system003Bg: StudyPage = {
 };
 
 export const profitSystem003 = { en: system003En, bg: system003Bg };
+
+// Source: "Profit Systems 005 — The Profitable Growth Engine" (PDF). A decision framework;
+// the thresholds, agency scenarios and campaign figures are illustrative, not client results.
+
+const system005En: StudyPage = {
+  eyebrow: "Profit Systems 005 · Profitable Growth · Framework",
+  subtitle:
+    "A decision system for turning revenue, marketing and operations into sustainable profit, rather than growth at any cost: measure, qualify, simplify, reinvest.",
+  status:
+    "A decision framework. The agency scenarios, campaign figures and client examples are hypothetical, not client results, and the thresholds are proposed starting points, not benchmarks.",
+  meta: [
+    ["Thesis", "Growth is valuable only when it strengthens the business"],
+    ["System", "Measure → Qualify → Simplify → Reinvest"],
+    ["Example", "Small agency selling marketing packages to independent salons"],
+    ["Series", "Profit Systems"],
+  ],
+  tags: ["Profitability", "Cash flow", "Unit economics", "CAC", "Capacity planning"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Separate signal from noise",
+      title: "Six myths that can undermine profit",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Revenue ≠ profit",
+              body: "More revenue can mean less profit if costs grow faster, and delayed payments can still create a cash shortage.",
+              meta: "Track operating margin and cash flow",
+            },
+            {
+              title: "Engagement ≠ buyer fit",
+              body: "A smaller, more relevant audience can outperform a large one. Views do not prove that the right prospects are watching.",
+              meta: "Track qualified leads and sales",
+            },
+            {
+              title: "Lower price ≠ better offer",
+              body: "A buyer may afford the fee but still question the outcome, trust or fit.",
+              meta: "Ask better questions before cutting price",
+            },
+            {
+              title: "Delegation ≠ process repair",
+              body: "Delegating a broken workflow transfers the problem. Remove unnecessary work first, then document and delegate.",
+              meta: "Track rework, cycle time and handoffs",
+            },
+            {
+              title: "Headcount ≠ capacity",
+              body: "Hiring can add coordination and training overhead while the bottleneck stays in place.",
+              meta: "Track utilization and on-time delivery",
+            },
+            {
+              title: "Paying customer ≠ good customer",
+              body: "Some clients consume more time and cost than they return. Declining poor-fit work can improve profit.",
+              meta: "Track client contribution and referrals",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · Turn insight into action",
+      title: "A weekly growth control loop",
+      blocks: [
+        {
+          t: "table",
+          head: ["Area", "Watch", "Pause or act"],
+          rows: [
+            [
+              "Profit and cash",
+              "Collected < 90%, margin < 25%, runway < 3 months",
+              "Collected < 80%, margin < 15%, runway < 2 months",
+            ],
+            ["Acquisition", "CAC payback > 1 month", "CAC payback > 3 months: stop that channel"],
+            ["Offer and pricing", "Contribution margin < 45%", "No deal below 40%"],
+            [
+              "Process and capacity",
+              "Utilization ≥ 85%",
+              "Utilization ≥ 90%: no new client starts",
+            ],
+            [
+              "Customer mix",
+              "One month below 35% contribution",
+              "Two months below 35%: start the exit playbook",
+            ],
+          ],
+        },
+        {
+          t: "callout",
+          label: "The pause-scaling rule",
+          text: "Freeze new ad spend and client starts if collections, margin, runway or utilization reaches its pause level, or if net operating cash flow is negative. Resume only when every trigger has been clear for two weekly reviews in a row.",
+        },
+      ],
+    },
+    {
+      label: "03 · Model the trade-off",
+      title: "More revenue. Less profit?",
+      blocks: [
+        {
+          t: "table",
+          head: ["Illustrative month", "Baseline", "Fast growth", "Disciplined"],
+          rows: [
+            ["Active clients", "8", "12", "9"],
+            ["Average monthly fee", "€600", "€540", "€650"],
+            ["Revenue", "€4,800", "€6,480", "€5,850"],
+            ["Operating profit", "€1,400", "€660", "€2,150"],
+            ["Operating margin", "29.2%", "10.2%", "36.8%"],
+            ["Net operating cash flow", "€920", "−€1,284", "€1,565"],
+            ["Delivery hours (96 available)", "64", "120", "72"],
+            ["Decision", "Test growth", "Pause", "Continue"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Disciplined growth earns €1,490 more operating profit a month than fast growth, on €630 less revenue. The model assumes 90%, 70% and 90% of revenue is collected in the month and all costs are paid; tax, financing and opening cash are excluded.",
+        },
+      ],
+    },
+    {
+      label: "04 · Question the numbers",
+      title: "A low CAC is only as good as its timing",
+      blocks: [
+        {
+          t: "table",
+          head: ["Illustrative campaign (€300 each)", "Broad content", "Focused content"],
+          rows: [
+            ["Views", "20,000", "6,000"],
+            ["Qualified leads", "12", "24"],
+            ["New customers", "3", "6"],
+            ["CAC", "€100", "€50"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Sales-cycle lag, mixed cohorts, a drifting close rate, seasonality and unpaid content hours can all distort this comparison. With 3 and 6 customers the samples are too small to prove a difference, so the result is a reason to run a second cohort, not to move the whole budget.",
+        },
+        {
+          t: "callout",
+          label: "When capacity runs out",
+          text: "From the baseline of 8 clients, only two of the six new customers can start before the 85% watch level. For now the €300 buys two active clients: €150 per started client, not €50.",
+        },
+      ],
+    },
+    {
+      label: "05 · Protect the customer mix",
+      title: "Reset first. Exit well if you must.",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Days 1–14 · Reset the scope",
+              body: "Check your own process, show the facts and offer a smaller scope or a higher fee.",
+            },
+            {
+              title: "Days 15–44 · Give notice",
+              body: "If there is no agreement, send written notice under the contract and list the final deliverables.",
+            },
+            {
+              title: "Last week of notice · Hand over",
+              body: "Transfer client-owned accounts, files and data, then remove your access.",
+            },
+          ],
+        },
+        {
+          t: "table",
+          head: ["Option (illustrative, per month)", "Contribution", "Margin", "Per hour"],
+          rows: [
+            ["Today (fast-growth client)", "€180", "33.3%", "€18.00"],
+            ["Reset scope to 8 hours", "€240", "44.4%", "€30.00"],
+            ["Reset scope and fee", "€300", "50.0%", "€37.50"],
+            ["Exit, hours stay empty", "€0", "n/a", "n/a"],
+            ["Exit and replace", "€350", "53.8%", "€43.75"],
+          ],
+        },
+        {
+          t: "p",
+          text: "A weak account still contributes €180 a month. Leaving pays only if the hours are resold, relieve an overload or remove a cost, which is why the reset comes first. General operating guidance, not legal advice.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Grow only when it strengthens the business.",
+  closing:
+    "I review margin, cash and capacity next to the marketing numbers, and recommend scaling only when all of them support it.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View System PDF",
+};
+
+const system005Bg: StudyPage = {
+  eyebrow: "Profit Systems 005 · Печеливш растеж · Рамка",
+  subtitle:
+    "Система за решения, която превръща приходите, маркетинга и операциите в устойчива печалба вместо в растеж на всяка цена: измервай, подбирай, опростявай, реинвестирай.",
+  status:
+    "Рамка за вземане на решения. Сценариите за агенцията, числата за кампаниите и примерите с клиенти са хипотетични, а не реални резултати; праговете са предложени начални стойности, а не пазарни норми.",
+  meta: [
+    ["Теза", "Растежът има стойност само когато прави бизнеса по-силен"],
+    ["Система", "Измервай → Подбирай → Опростявай → Реинвестирай"],
+    ["Пример", "Малка агенция с маркетингови пакети за независими салони"],
+    ["Поредица", "Profit Systems"],
+  ],
+  tags: [
+    "Печалба",
+    "Паричен поток",
+    "Икономика на единица",
+    "Цена на клиент (CAC)",
+    "Планиране на капацитета",
+  ],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Отдели сигнала от шума",
+      title: "Шест мита, които могат да изядат печалбата",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Приход ≠ печалба",
+              body: "Повече приходи могат да значат по-малко печалба, ако разходите растат по-бързо, а забавените плащания пак водят до недостиг на пари.",
+              meta: "Следи оперативния марж и паричния поток",
+            },
+            {
+              title: "Ангажираност ≠ подходящ купувач",
+              body: "По-малка, но по-подходяща аудитория може да се представи по-добре от голяма. Гледанията не доказват, че гледат правилните хора.",
+              meta: "Следи качествените запитвания и продажбите",
+            },
+            {
+              title: "По-ниска цена ≠ по-добра оферта",
+              body: "Купувачът може да има пари за услугата и пак да се съмнява в резултата, доверието или съвместимостта.",
+              meta: "Задай по-добри въпроси, преди да сваляш цената",
+            },
+            {
+              title: "Делегиране ≠ поправен процес",
+              body: "Ако делегираш счупен процес, прехвърляш проблема. Първо махни излишната работа, после опиши процеса и го възложи.",
+              meta: "Следи преработките, времето за цикъл и предаванията",
+            },
+            {
+              title: "Повече хора ≠ повече капацитет",
+              body: "Наемането добавя координация и обучение, а тясното място може да си остане.",
+              meta: "Следи натовареността и спазените срокове",
+            },
+            {
+              title: "Плащащ клиент ≠ добър клиент",
+              body: "Някои клиенти отнемат повече време и разходи, отколкото носят. Отказът от неподходяща работа може да увеличи печалбата.",
+              meta: "Следи приноса на клиент и препоръките",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · От извод към действие",
+      title: "Седмичен контрол на растежа",
+      blocks: [
+        {
+          t: "table",
+          head: ["Област", "Наблюдавай", "Спри или действай"],
+          rows: [
+            [
+              "Печалба и пари",
+              "Събрани < 90%, марж < 25%, резерв < 3 месеца",
+              "Събрани < 80%, марж < 15%, резерв < 2 месеца",
+            ],
+            [
+              "Привличане",
+              "CAC се изплаща за > 1 месец",
+              "CAC се изплаща за > 3 месеца: спри канала",
+            ],
+            ["Оферта и цена", "Марж на приноса < 45%", "Без сделки под 40%"],
+            ["Процес и капацитет", "Натовареност ≥ 85%", "Натовареност ≥ 90%: без нови клиенти"],
+            [
+              "Клиентски микс",
+              "Един месец под 35% принос",
+              "Два месеца под 35%: започни плана за раздяла",
+            ],
+          ],
+        },
+        {
+          t: "callout",
+          label: "Правилото за пауза",
+          text: "Спри новите разходи за реклама и новите клиенти, ако събраните плащания, маржът, резервът или натовареността стигнат прага за пауза или ако нетният оперативен паричен поток е отрицателен. Продължи чак когато всички прагове са чисти в два поредни седмични прегледа.",
+        },
+      ],
+    },
+    {
+      label: "03 · Сметни компромиса",
+      title: "Повече приходи. По-малко печалба?",
+      blocks: [
+        {
+          t: "table",
+          head: ["Примерен месец", "Изходно ниво", "Бърз растеж", "Дисциплиниран растеж"],
+          rows: [
+            ["Активни клиенти", "8", "12", "9"],
+            ["Средна месечна такса", "€600", "€540", "€650"],
+            ["Приход", "€4 800", "€6 480", "€5 850"],
+            ["Оперативна печалба", "€1 400", "€660", "€2 150"],
+            ["Оперативен марж", "29,2%", "10,2%", "36,8%"],
+            ["Нетен оперативен паричен поток", "€920", "−€1 284", "€1 565"],
+            ["Часове за изпълнение (от 96)", "64", "120", "72"],
+            ["Решение", "Тествай растеж", "Пауза", "Продължи"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Дисциплинираният растеж носи с €1 490 повече оперативна печалба на месец от бързия, при €630 по-малко приход. Моделът приема, че в рамките на месеца се събират 90%, 70% и 90% от приходите и се плащат всички разходи; данъци, финансиране и начална наличност не са включени.",
+        },
+      ],
+    },
+    {
+      label: "04 · Провери числата",
+      title: "Ниският CAC зависи от момента, в който го мериш",
+      blocks: [
+        {
+          t: "table",
+          head: ["Примерна кампания (по €300)", "Широко съдържание", "Насочено съдържание"],
+          rows: [
+            ["Гледания", "20 000", "6 000"],
+            ["Качествени запитвания", "12", "24"],
+            ["Нови клиенти", "3", "6"],
+            ["CAC (цена на нов клиент)", "€100", "€50"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Дългият цикъл на продажба, смесените групи запитвания, промененият процент продажби, сезонът и неотчетените часове за съдържание могат да изкривят сравнението. При 3 и 6 клиенти извадките са твърде малки, за да докажат разлика, затова резултатът е причина за втори тест, а не за местене на целия бюджет.",
+        },
+        {
+          t: "callout",
+          label: "Когато капацитетът свърши",
+          text: "При изходно ниво от 8 клиенти само двама от шестимата нови могат да започнат, преди натовареността да стигне 85%. Засега тези €300 купуват двама активни клиенти: по €150 на започнал клиент, а не €50.",
+        },
+      ],
+    },
+    {
+      label: "05 · Пази клиентския микс",
+      title: "Първо предоговори. Ако се налага, раздели се добре.",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Дни 1–14 · Нов обхват",
+              body: "Провери собствения си процес, покажи фактите и предложи по-малък обхват или по-висока такса.",
+            },
+            {
+              title: "Дни 15–44 · Предизвестие",
+              body: "Ако няма съгласие, изпрати писмено предизвестие според договора и опиши последните задачи.",
+            },
+            {
+              title: "Последна седмица · Предаване",
+              body: "Предай профилите, файловете и данните на клиента, после премахни своя достъп.",
+            },
+          ],
+        },
+        {
+          t: "table",
+          head: ["Вариант (примерно, на месец)", "Принос", "Марж", "На час"],
+          rows: [
+            ["Днес (клиент от бързия растеж)", "€180", "33,3%", "€18,00"],
+            ["Обхват, намален до 8 часа", "€240", "44,4%", "€30,00"],
+            ["Нов обхват и нова такса", "€300", "50,0%", "€37,50"],
+            ["Раздяла, часовете остават празни", "€0", "няма", "няма"],
+            ["Раздяла и нов клиент", "€350", "53,8%", "€43,75"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Слабият клиент пак носи €180 принос на месец. Раздялата се изплаща само ако часовете се продадат отново, облекчат претоварване или премахнат разход, затова първо се предоговаря. Това са общи насоки за работа, а не правен съвет.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Расти само когато това прави бизнеса по-силен.",
+  closing:
+    "Преглеждам маржа, паричния поток и капацитета заедно с маркетинговите числа и препоръчвам мащабиране само когато всички те го позволяват.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж системата (PDF)",
+};
+
+export const profitSystem005 = { en: system005En, bg: system005Bg };
