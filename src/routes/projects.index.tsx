@@ -124,10 +124,20 @@ function Projects() {
             "Намерение при търсене",
             "Задържане на клиенти",
             "Търсене по име",
+            "Повече запитвания",
+            "Процес на продажба",
             "ROI и CLV",
           ]
-        : ["Local SEO", "Search intent", "Customer retention", "Branded search", "ROI & CLV"],
-      noun: isBg ? ["одит", "одита"] : ["audit", "audits"],
+        : [
+            "Local SEO",
+            "Search intent",
+            "Customer retention",
+            "Branded search",
+            "Lead conversion",
+            "Sales pipeline",
+            "ROI & CLV",
+          ],
+      noun: isBg ? ["казус", "казуса"] : ["case", "cases"],
     },
     {
       category: "Profit Systems",

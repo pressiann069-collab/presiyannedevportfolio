@@ -682,3 +682,677 @@ const audit003Bg: StudyPage = {
 };
 
 export const seoAudit003 = { en: audit003En, bg: audit003Bg };
+
+// Source: "Business Mastery 004 — From Enquiry to Paying Customer" (PDF). Practice case; the four problems
+// come from a Business Mastery daily exercise, the company, figures and rules are Presiyan's examples.
+
+const mastery004En: StudyPage = {
+  eyebrow: "Business Mastery 004 · Sales Pipeline · Practice Case",
+  subtitle:
+    "A service company gets 100 enquiries a week from Google Ads and has no clear way to handle them. Conversations are forgotten, proposals go unanswered, and nobody knows which ads bring in paying customers.",
+  status:
+    "Practice case. The four problems come from a Business Mastery daily exercise; the company, the figures and the proposed rules are my own examples. Nothing here has been implemented for a client.",
+  meta: [
+    ["Situation", "Service company · 100 enquiries a week, no clear process"],
+    ["Focus", "The path from enquiry to paying customer"],
+    ["Tools", "CRM, Google Ads conversion import"],
+    ["Series", "Business Mastery"],
+  ],
+  tags: ["Sales pipeline", "CRM", "Lead scoring", "Follow-up", "Google Ads", "Conversion tracking"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · The recommendation",
+      title: "Fix the process before buying more traffic",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            { title: "Enquiry", body: "Saved with its source" },
+            { title: "Qualify", body: "Intent and suitability" },
+            { title: "Proposal", body: "Sent and recorded" },
+            { title: "Follow-up", body: "Always has a date" },
+            { title: "Won or lost", body: "Reason recorded" },
+          ],
+        },
+        {
+          t: "table",
+          head: ["Problem", "Decision", "Why not the alternative"],
+          rows: [
+            [
+              "Conversations and follow-ups are forgotten",
+              "CRM with interactions and next actions",
+              "More marketing adds leads to a process that already loses them",
+            ],
+            [
+              "A prospect does not answer a proposal",
+              "Relevant follow-up, scheduled and recorded",
+              "An instant discount assumes price is the problem before asking",
+            ],
+            [
+              "Too many enquiries to call at once",
+              "Prioritise by buying intent and suitability",
+              "Alphabetical order or channel says little about who will buy",
+            ],
+            [
+              "Unknown which campaigns bring customers",
+              "Conversion tracking tied to sales outcomes",
+              "A bigger budget also pays for campaigns that do not work",
+            ],
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · Record and prioritise",
+      title: "Call the right people first",
+      blocks: [
+        {
+          t: "callout",
+          label: "The one rule",
+          text: "No open deal without a next action, a date and an owner.",
+        },
+        {
+          t: "p",
+          text: "If the team can call only 40 of 100 new enquiries on the same day, which 40? Intent is high when the person asks for a price, a date or a visit. Suitability is high when the company offers the service, covers the area and fits the budget.",
+        },
+        {
+          t: "table",
+          head: ["Group", "Intent and suitability", "Response", "Example week"],
+          rows: [
+            ["A", "Both high", "Call the same day", "30"],
+            ["B", "Only one is high", "Call within two working days", "45"],
+            ["C", "Both low", "Helpful email, no call yet", "25"],
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · Follow up",
+      title: "Follow up with a reason",
+      blocks: [
+        {
+          t: "keyValue",
+          title: "When a proposal gets no answer",
+          rows: [
+            { k: "Day 2", v: "Call: check that it arrived and ask what is unclear" },
+            { k: "Day 5", v: "Email that answers a concern from the earlier conversation" },
+            { k: "Day 10", v: "Ask directly: is it price, timing or another supplier?" },
+            {
+              k: "Day 20",
+              v: "Last message, then close as lost with a reason or set a later date",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "04 · Judge the ads",
+      title: "By customers, not enquiries",
+      blocks: [
+        {
+          t: "table",
+          head: [
+            "Example campaign (€1,000 each)",
+            "Enquiries",
+            "Customers",
+            "Cost per enquiry",
+            "Cost per customer",
+          ],
+          rows: [
+            ["General search", "50", "2", "€20", "€500"],
+            ["Service + city", "25", "5", "€40", "€200"],
+          ],
+        },
+        {
+          t: "p",
+          text: "General search looks twice as good on cost per enquiry, but costs 2.5 times more per customer. With so few customers this is an early signal, so collect more data before moving the whole budget.",
+        },
+        {
+          t: "keyValue",
+          title: "Proposed targets",
+          rows: [
+            { k: "Open deals with a dated next action", v: "100%" },
+            { k: "Group A leads called the same day", v: "At least 90%" },
+            { k: "Won deals with a known source", v: "At least 90%" },
+            {
+              k: "Proposal-to-customer rate, cost per customer",
+              v: "Record four weeks first, then set a target",
+            },
+          ],
+        },
+      ],
+    },
+  ],
+  closingTitle: "Plenty of enquiries, few customers?",
+  closing:
+    "I map the path from enquiry to won deal, give every step a date and an owner, and connect sales results back to the ads that produced them.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Case PDF",
+};
+
+const mastery004Bg: StudyPage = {
+  eyebrow: "Business Mastery 004 · Процес на продажба · Учебен казус",
+  subtitle:
+    "Фирма за услуги получава 100 запитвания седмично от Google Ads, но няма ясен начин да ги обработва. Разговори се забравят, оферти остават без отговор и никой не знае кои реклами водят плащащи клиенти.",
+  status:
+    "Учебен казус. Четирите проблема са от ежедневно упражнение на Business Mastery; фирмата, числата и предложените правила са мои примери. Нищо от това не е внедрявано при клиент.",
+  meta: [
+    ["Ситуация", "Фирма за услуги · 100 запитвания седмично без ясен процес"],
+    ["Фокус", "Пътят от запитване до плащащ клиент"],
+    ["Инструменти", "CRM, импорт на конверсии в Google Ads"],
+    ["Поредица", "Business Mastery"],
+  ],
+  tags: [
+    "Процес на продажба",
+    "CRM",
+    "Приоритизиране",
+    "Последващ контакт",
+    "Google Ads",
+    "Проследяване на конверсии",
+  ],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Препоръката",
+      title: "Оправи процеса, преди да купуваш още трафик",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            { title: "Запитване", body: "Записано с източника си" },
+            { title: "Квалифициране", body: "Намерение и съвместимост" },
+            { title: "Оферта", body: "Изпратена и записана" },
+            { title: "Последващ контакт", body: "Винаги с дата" },
+            { title: "Спечелена или загубена", body: "Със записана причина" },
+          ],
+        },
+        {
+          t: "table",
+          head: ["Проблем", "Решение", "Защо не другото"],
+          rows: [
+            [
+              "Разговори и последващи контакти се забравят",
+              "CRM с история на разговорите и следващи действия",
+              "Повече маркетинг добавя хора към процес, който вече ги губи",
+            ],
+            [
+              "Клиентът не отговаря на оферта",
+              "Последващ контакт по същество, с дата и запис",
+              "Веднага дадената отстъпка приема, че проблемът е цената, без да си питал",
+            ],
+            [
+              "Твърде много запитвания за едновременно обаждане",
+              "Подреждане по намерение за покупка и съвместимост",
+              "Азбучният ред или каналът не показват кой ще купи",
+            ],
+            [
+              "Не е ясно кои кампании водят клиенти",
+              "Проследяване на конверсии до реалната продажба",
+              "По-големият бюджет плаща и за кампаниите, които не работят",
+            ],
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · Запис и приоритет",
+      title: "Първо се обади на правилните хора",
+      blocks: [
+        {
+          t: "callout",
+          label: "Единственото правило",
+          text: "Няма отворена сделка без следващо действие, дата и отговорник.",
+        },
+        {
+          t: "p",
+          text: "Ако екипът може да се обади в същия ден само на 40 от 100 нови запитвания, кои 40? Намерението е високо, когато човекът пита за цена, дата или посещение. Съвместимостта е висока, когато фирмата предлага услугата, покрива района и се вписва в бюджета.",
+        },
+        {
+          t: "table",
+          head: ["Група", "Намерение и съвместимост", "Действие", "Примерна седмица"],
+          rows: [
+            ["A", "И двете са високи", "Обаждане в същия ден", "30"],
+            ["B", "Само едното е високо", "Обаждане до два работни дни", "45"],
+            ["C", "И двете са ниски", "Полезен имейл, засега без обаждане", "25"],
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · Последващ контакт",
+      title: "Пиши отново, когато имаш причина",
+      blocks: [
+        {
+          t: "keyValue",
+          title: "Когато офертата остане без отговор",
+          rows: [
+            { k: "Ден 2", v: "Обаждане: пристигнала ли е офертата и какво не е ясно" },
+            { k: "Ден 5", v: "Имейл, който отговаря на притеснение от предишния разговор" },
+            { k: "Ден 10", v: "Директен въпрос: цената, моментът или друг доставчик?" },
+            {
+              k: "Ден 20",
+              v: "Последно съобщение, после сделката се затваря с причина или получава по-късна дата",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "04 · Оценка на рекламите",
+      title: "По клиенти, а не по запитвания",
+      blocks: [
+        {
+          t: "table",
+          head: [
+            "Примерна кампания (по €1 000)",
+            "Запитвания",
+            "Клиенти",
+            "Цена на запитване",
+            "Цена на клиент",
+          ],
+          rows: [
+            ["Общо търсене", "50", "2", "€20", "€500"],
+            ["Услуга + град", "25", "5", "€40", "€200"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Общото търсене изглежда два пъти по-добре по цена на запитване, но клиентът от него струва 2,5 пъти повече. При толкова малко клиенти това е ранен сигнал, затова първо се събират още данни и чак тогава се мести целият бюджет.",
+        },
+        {
+          t: "keyValue",
+          title: "Предложени цели",
+          rows: [
+            { k: "Отворени сделки със следващо действие и дата", v: "100%" },
+            { k: "Обаждане до група A в същия ден", v: "Поне 90%" },
+            { k: "Спечелени сделки с известен източник", v: "Поне 90%" },
+            {
+              k: "Дял оферти, станали клиенти, и цена на клиент",
+              v: "Първо четири седмици данни, после цел",
+            },
+          ],
+        },
+      ],
+    },
+  ],
+  closingTitle: "Много запитвания, малко клиенти?",
+  closing:
+    "Описвам пътя от запитването до спечелената сделка, давам на всяка стъпка дата и отговорник и свързвам продажбите с рекламите, които са ги довели.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж казуса (PDF)",
+};
+
+export const businessMastery004 = { en: mastery004En, bg: mastery004Bg };
+
+// Source: "Business Mastery 005 — Lead Conversion" (PDF). Simulated case built on four quiz scenarios;
+// the audit framework and the illustrative calculations are Presiyan's.
+
+const mastery005En: StudyPage = {
+  eyebrow: "Business Mastery 005 · Lead Conversion · Simulated Case",
+  subtitle:
+    "An agency attracts interest but needs more qualified enquiries and stronger sales conversations. How to find where the funnel leaks before buying more traffic, and how to prove that the fix worked.",
+  status:
+    "Simulated case based on four quiz scenarios. The audit framework and the calculations are illustrative: conversion rates, fees, margin and costs are assumptions, not client results.",
+  meta: [
+    ["Situation", "Agency · enough interest, too few qualified enquiries"],
+    ["Focus", "Search intent, website message and the sales process"],
+    ["Tools", "Google Search Console, GA4, CRM"],
+    ["Series", "Business Mastery"],
+  ],
+  tags: ["Lead generation", "CRO", "Search intent", "Sales discovery", "GA4", "CRM", "A/B testing"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · The situation",
+      title: "More traffic. Not enough enquiries.",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            { title: "Relevant search", body: "Match landing pages to the buyer's intent" },
+            { title: "Clear value", body: "Show the audience, outcome and service" },
+            { title: "Sales discovery", body: "Explore needs, fit and objections" },
+          ],
+        },
+        {
+          t: "callout",
+          label: "The takeaway",
+          text: "Find the leak before buying more traffic. “Not enough qualified enquiries” can be a search problem, a page problem or a sales problem, and each has a different owner and a different fix.",
+        },
+      ],
+    },
+    {
+      label: "02 · Four decisions",
+      title: "Start with the prospect's problem",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Ask about current challenges",
+              body: "When a prospect is unsure they need an agency, start with goals, channels, bottlenecks and what they have already tried. Offer a solution afterwards.",
+              meta: "Discovery",
+            },
+            {
+              title: "Explore what the price is compared against",
+              body: "A price objection may mean a budget limit, unclear value or a competing offer. Clarify which before discussing scope or a discount.",
+              meta: "Objections",
+            },
+            {
+              title: "“Help ecommerce brands increase sales through better advertising”",
+              body: "Names an audience, an outcome and a method. It belongs on pages with commercial intent; an informational article should answer the question first.",
+              meta: "Headline",
+            },
+            {
+              title: "Lead with a verified observation",
+              body: "Point to an opportunity to improve enquiry conversion instead of sending a generic pitch. Never claim a problem without evidence.",
+              meta: "Outreach",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · The diagnosis",
+      title: "Where is the funnel losing qualified prospects?",
+      blocks: [
+        {
+          t: "table",
+          head: ["Leak", "Signals", "First fix", "Owner"],
+          rows: [
+            [
+              "Tracking",
+              "CRM enquiries and GA4 leads do not match",
+              "Repair the data before judging any channel",
+              "Analytics",
+            ],
+            [
+              "Search intent",
+              "Low engagement, off-topic queries, poor-fit leads",
+              "Re-map queries to pages; improve commercial pages",
+              "SEO",
+            ],
+            [
+              "Message or UX",
+              "Commercial queries, good engagement, few form starts",
+              "Test headline, proof and CTA",
+              "CRO",
+            ],
+            [
+              "Form",
+              "Many form starts, few submissions",
+              "Shorten and test the form on mobile",
+              "CRO / Dev",
+            ],
+            [
+              "Follow-up",
+              "Good-fit enquiries, but slow replies or no-shows",
+              "Set a reply SLA, booking link and reminders",
+              "Sales / CRM",
+            ],
+            [
+              "Offer or price",
+              "Calls happen, deals stall at the proposal",
+              "Log loss reasons; improve discovery and scope",
+              "Sales / Owner",
+            ],
+          ],
+        },
+        {
+          t: "p",
+          text: "If two stages leak, fix tracking first, then the stage closest to the sale: it improves the value of every lead the agency already has.",
+        },
+      ],
+    },
+    {
+      label: "04 · Pipeline economics",
+      title: "What are 10 more enquiries worth?",
+      blocks: [
+        {
+          t: "p",
+          text: "Illustrative model: with 2,000 organic sessions, moving the valid enquiry rate from 1.5% to 2.0% takes enquiries from 30 to 40.",
+        },
+        {
+          t: "table",
+          head: ["Scenario", "Enquiries", "Clients", "CAC", "Payback"],
+          rows: [
+            ["Baseline", "30", "3.0", "€1,000", "—"],
+            ["A · More, same quality", "40", "4.0", "€750", "4 months"],
+            ["B · More, lower quality", "40", "3.2", "€938", "Not recovered"],
+            ["C · Better sales process only", "30", "4.0", "€750", "4 months"],
+            ["D · A and C together", "40", "5.3", "€563", "3.4 months"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Assumptions: €1,000 monthly retainer for 6 months, 50% gross margin, €3,000 acquisition cost per period and €2,000 per one-off fix. CAC excludes the one-off fixes. Volume is not the win; qualified volume is.",
+        },
+      ],
+    },
+    {
+      label: "05 · Proof",
+      title: "Test the headline before you trust it",
+      blocks: [
+        {
+          t: "keyValue",
+          title: "Experiment plan",
+          rows: [
+            {
+              k: "Change",
+              v: "Only the headline; same page, same primary CTA, 50/50 split by user",
+            },
+            { k: "Primary metric", v: "Valid enquiries ÷ organic sessions" },
+            { k: "Guardrails", v: "SQL rate, form errors, page speed and organic clicks" },
+            { k: "Sample", v: "About 10,800 sessions per variant to detect 1.5% → 2.0%" },
+            { k: "Decision", v: "Roll out only if the primary metric wins and the SQL rate holds" },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Reality check",
+          text: "At 2,000 sessions a month, that test takes about 11 months. With low traffic, pool similar pages, test bigger changes and treat a before-and-after result as directional, not proof.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Understand the problem. Then sell the solution.",
+  closing:
+    "I trace the path from search query to signed client, find the stage that leaks and give the fix a clear owner. The PDF adds the discovery questions, objection scripts and tracking plan.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Audit PDF",
+};
+
+const mastery005Bg: StudyPage = {
+  eyebrow: "Business Mastery 005 · От интерес към запитване · Симулиран казус",
+  subtitle:
+    "Агенция привлича интерес, но ѝ трябват повече качествени запитвания и по-силни разговори за продажба. Как да се открие къде се губят клиентите, преди да се купува още трафик, и как да се докаже, че промяната работи.",
+  status:
+    "Симулиран казус по четири сценария от куиз. Рамката за одит и изчисленията са примерни: процентите, таксите, маржът и разходите са допускания, а не резултати на клиент.",
+  meta: [
+    ["Ситуация", "Агенция · има интерес, но малко качествени запитвания"],
+    ["Фокус", "Намерение при търсене, послание на сайта и процес на продажба"],
+    ["Инструменти", "Google Search Console, GA4, CRM"],
+    ["Поредица", "Business Mastery"],
+  ],
+  tags: [
+    "Генериране на запитвания",
+    "CRO",
+    "Намерение при търсене",
+    "Продажби",
+    "GA4",
+    "CRM",
+    "A/B тест",
+  ],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Ситуацията",
+      title: "Повече трафик. Малко запитвания.",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            { title: "Подходящо търсене", body: "Страницата отговаря на намерението на купувача" },
+            { title: "Ясна стойност", body: "Личи за кого е услугата и какъв резултат носи" },
+            {
+              title: "Разговор за продажба",
+              body: "Изясняват се нуждите, съвместимостта и възраженията",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Изводът",
+          text: "Открий къде губиш клиенти, преди да купуваш още трафик. „Нямаме достатъчно качествени запитвания“ може да е проблем в търсенето, в страницата или в продажбите, а всеки от тях има различен отговорник и различно решение.",
+        },
+      ],
+    },
+    {
+      label: "02 · Четири решения",
+      title: "Започни от проблема на клиента",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Питай за текущите трудности",
+              body: "Когато човек не е сигурен, че му трябва агенция, започваш с целите, каналите, пречките и какво вече е опитал. Решение предлагаш след това.",
+              meta: "Първи разговор",
+            },
+            {
+              title: "Разбери с какво сравняват цената",
+              body: "Възражението за цената може да значи ограничен бюджет, неясна стойност или друга оферта. Изясняваш кое е, преди да говориш за обхват или отстъпка.",
+              meta: "Възражения",
+            },
+            {
+              title: "„Помагаме на онлайн магазини да продават повече с по-добра реклама“",
+              body: "Назовава аудитория, резултат и метод. Мястото му е на страници с търговско намерение; информационната статия първо отговаря на въпроса.",
+              meta: "Заглавие",
+            },
+            {
+              title: "Започни с проверено наблюдение",
+              body: "Посочваш възможност за повече запитвания, вместо да пращаш обща оферта. Не твърдиш, че има проблем, без доказателство.",
+              meta: "Първи контакт",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "03 · Диагнозата",
+      title: "Къде фунията губи качествени клиенти?",
+      blocks: [
+        {
+          t: "table",
+          head: ["Къде се губят", "Сигнали", "Първа стъпка", "Отговорник"],
+          rows: [
+            [
+              "Проследяване",
+              "Запитванията в CRM и GA4 не съвпадат",
+              "Поправи данните, преди да оценяваш канал",
+              "Анализи",
+            ],
+            [
+              "Намерение при търсене",
+              "Слаб интерес, странични заявки, неподходящи запитвания",
+              "Преразпредели заявките по страници; подобри търговските страници",
+              "SEO",
+            ],
+            [
+              "Послание или UX",
+              "Търговски заявки и добър интерес, но малко започнати форми",
+              "Тествай заглавие, доказателства и CTA",
+              "CRO",
+            ],
+            [
+              "Форма",
+              "Много започнати, малко изпратени форми",
+              "Съкрати формата и я тествай на телефон",
+              "CRO / разработчик",
+            ],
+            [
+              "Последващ контакт",
+              "Подходящи запитвания, но бавен отговор или пропуснати срещи",
+              "Срок за отговор, линк за записване и напомняния",
+              "Продажби / CRM",
+            ],
+            [
+              "Оферта или цена",
+              "Има разговори, но сделките спират при офертата",
+              "Записвай причините за отказ; подобри първия разговор и обхвата",
+              "Продажби / собственик",
+            ],
+          ],
+        },
+        {
+          t: "p",
+          text: "Ако проблемът е на две места, първо се оправя проследяването, а после етапът, който е най-близо до продажбата: така расте стойността на всяко запитване, което агенцията вече има.",
+        },
+      ],
+    },
+    {
+      label: "04 · Сметката",
+      title: "Колко струват 10 запитвания повече?",
+      blocks: [
+        {
+          t: "p",
+          text: "Примерен модел: при 2 000 органични сесии ръст от 1,5% на 2,0% валидни запитвания означава 40 вместо 30.",
+        },
+        {
+          t: "table",
+          head: ["Сценарий", "Запитвания", "Клиенти", "CAC", "Възвръщане"],
+          rows: [
+            ["Начална точка", "30", "3,0", "€1 000", "—"],
+            ["A · Повече, със същото качество", "40", "4,0", "€750", "4 месеца"],
+            ["B · Повече, с по-ниско качество", "40", "3,2", "€938", "Няма"],
+            ["C · Само по-добър процес на продажба", "30", "4,0", "€750", "4 месеца"],
+            ["D · A и C заедно", "40", "5,3", "€563", "3,4 месеца"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Допускания: месечна такса €1 000 за 6 месеца, 50% брутен марж, €3 000 разход за привличане за периода и €2 000 за всяка еднократна промяна. CAC не включва еднократните промени. Печели не обемът, а качественият обем.",
+        },
+      ],
+    },
+    {
+      label: "05 · Доказателството",
+      title: "Тествай заглавието, преди да му се довериш",
+      blocks: [
+        {
+          t: "keyValue",
+          title: "План на експеримента",
+          rows: [
+            {
+              k: "Промяна",
+              v: "Само заглавието; същата страница и основен CTA, разделение 50/50 по потребител",
+            },
+            { k: "Основна метрика", v: "Валидни запитвания ÷ органични сесии" },
+            {
+              k: "Предпазни метрики",
+              v: "Дял SQL, грешки във формата, скорост и органични кликове",
+            },
+            { k: "Извадка", v: "Около 10 800 сесии на вариант, за да се засече 1,5% → 2,0%" },
+            {
+              k: "Решение",
+              v: "Пускаш промяната само ако основната метрика печели и делът SQL се запазва",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Реалистична проверка",
+          text: "При 2 000 сесии на месец такъв тест отнема около 11 месеца. При малък трафик обединяваш сходни страници, тестваш по-големи промени и приемаш сравнението „преди и след“ като ориентир, а не като доказателство.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Първо разбери проблема. После продавай решението.",
+  closing:
+    "Проследявам пътя от търсенето до подписания клиент, намирам етапа, който губи хора, и давам на решението ясен отговорник. В PDF-а са и въпросите за първия разговор, отговорите на възражения и планът за проследяване.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж одита (PDF)",
+};
+
+export const businessMastery005 = { en: mastery005En, bg: mastery005Bg };

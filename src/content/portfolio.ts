@@ -28,7 +28,13 @@ import {
   businessDecision007,
   businessDecision008,
 } from "./studies/businessDecisions";
-import { seoAudit001, seoAudit002, seoAudit003 } from "./studies/seoAudits";
+import {
+  businessMastery004,
+  businessMastery005,
+  seoAudit001,
+  seoAudit002,
+  seoAudit003,
+} from "./studies/seoAudits";
 import {
   profitSystem001,
   profitSystem002,
@@ -235,6 +241,56 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж системата (PDF)",
     },
     study: profitSystem001,
+  },
+  {
+    slug: "business-mastery-005-lead-conversion",
+    date: "2026-12",
+    category: "Business Mastery",
+    speculative: true,
+    badge: { en: "Simulated case", bg: "Симулиран казус" },
+    pdf: file("projects/business-mastery-005-lead-conversion.pdf"),
+    metaDescription:
+      "Business Mastery 005: an agency has traffic but too few qualified enquiries. Four decisions, a six-stage funnel diagnosis, illustrative pipeline economics and a headline test plan. A simulated case.",
+    en: {
+      title: "Business Mastery 005 — Lead Conversion: More Traffic, Not Enough Enquiries",
+      summary:
+        "Find the leak before buying more traffic. Four decisions for better enquiries, a diagnosis that separates search, page and sales problems, an illustrative model of what ten more enquiries are worth, and a realistic headline test.",
+      type: "Lead generation · Simulated case; audit framework and calculations are illustrative.",
+      cta: "View Audit PDF",
+    },
+    bg: {
+      title: "Business Mastery 005 — от интерес към запитване: повече трафик, малко запитвания",
+      summary:
+        "Открий къде губиш клиенти, преди да купуваш още трафик. Четири решения за по-качествени запитвания, диагноза, която разделя проблемите в търсенето, страницата и продажбите, примерна сметка колко струват десет запитвания повече и реалистичен тест на заглавието.",
+      type: "Генериране на запитвания · Симулиран казус; рамката и изчисленията са примерни.",
+      cta: "Виж одита (PDF)",
+    },
+    study: businessMastery005,
+  },
+  {
+    slug: "business-mastery-004-sales-pipeline",
+    date: "2026-12",
+    category: "Business Mastery",
+    speculative: true,
+    badge: { en: "Practice case", bg: "Учебен казус" },
+    pdf: file("projects/business-mastery-004-sales-pipeline.pdf"),
+    metaDescription:
+      "Business Mastery 004: a service company gets 100 enquiries a week and loses track of them. A CRM rule, lead priorities, a follow-up schedule and ads judged by cost per customer. A practice case.",
+    en: {
+      title: "Business Mastery 004 — Sales Pipeline: From Enquiry to Paying Customer",
+      summary:
+        "A service company gets 100 enquiries a week and loses track of them. One CRM rule, a way to choose who to call first, a follow-up schedule for unanswered proposals, and Google Ads judged by cost per customer instead of cost per enquiry.",
+      type: "Sales process · Practice case; company, figures and rules are my own examples.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Business Mastery 004 — процес на продажба: от запитване до плащащ клиент",
+      summary:
+        "Фирма за услуги получава 100 запитвания седмично и им губи следите. Едно правило за CRM, начин да избереш на кого да се обадиш първо, график за оферти без отговор и Google Ads, оценени по цена на клиент, а не по цена на запитване.",
+      type: "Процес на продажба · Учебен казус; фирмата, числата и правилата са мои примери.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessMastery004,
   },
   {
     slug: "seo-audit-003-referral-growth",
