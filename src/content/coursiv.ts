@@ -67,6 +67,13 @@ export const coursivFolders: CoursivFolder[] = [
     title: { en: "AI Tools Mastery", bg: "Овладяване на AI инструменти" },
     items: [
       {
+        name: "Master of Claude for Microsoft 365",
+        issued: "2026-12-19",
+        id: "OCMEAUS3",
+        pdf: pdf("master-of-claude-for-microsoft-365"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
         name: "Master of Stable Diffusion",
         issued: "2026-08-27",
         id: "XXUO6T5Q",
