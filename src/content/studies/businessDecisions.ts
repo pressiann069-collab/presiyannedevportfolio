@@ -1490,3 +1490,258 @@ const case008Bg: StudyPage = {
 };
 
 export const businessDecision008 = { en: case008En, bg: case008Bg };
+
+// Source: "Strategic Marketing — Case 009" (PDF). A simulated client situation, not a real client.
+// Case facts: 60%, 12%, 340 leads, three months. The unit economics are illustrative.
+
+const case009En: StudyPage = {
+  eyebrow: "Case 009 · Client Data & Lead Strategy · Simulation",
+  subtitle:
+    "Felix runs marketing for a private investigation firm. The owner says they close 60% of their leads and just need more volume, so Felix builds a broad-reach lead machine. Three months and 340 leads later, the CRM shows the real close rate: 12%.",
+  status:
+    "Simulation: a realistic client scenario used to show my reasoning. It is not a real client, and no results are claimed. The 60%, 12%, 340 leads and three months come from the scenario; the unit economics are illustrative and rest on my own assumptions.",
+  meta: [
+    ["Situation", "Investigation firm · a strategy built on a number nobody checked"],
+    ["Skill", "Data verification, lead qualification and unit economics"],
+    ["Format", "Two decisions, a unit economics model, a 90-day plan, a 5-point data check"],
+    ["Series", "Strategic Marketing · Marketing & Client Management"],
+  ],
+  tags: ["Client data", "Lead qualification", "Unit economics", "CRM", "Client communication"],
+  headline: [
+    { value: "60%", label: "Claimed close rate, stated on the sales call" },
+    { value: "12%", label: "Real close rate, found in the CRM after three months" },
+    { value: "340", label: "Leads delivered through high volume and broad reach" },
+  ],
+  sections: [
+    {
+      label: "01 · My decisions",
+      title: "The 60% that was really 12%",
+      blocks: [
+        {
+          t: "p",
+          text: "Felix solved a volume problem the client did not have. A 60% close rate says “send more leads”. A 12% rate says “find out why 88% do not buy”.",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Confront the owner about the number",
+              body: "Every decision for three months was built on it. Adjusting quietly protects the mood, but the next campaign would be judged against 60% too.",
+            },
+            {
+              title: "Get into the CRM before building anything",
+              body: "With the next client, access comes first. A 20-lead test gives only a rough answer, and a results disclaimer may protect the contract, but not the strategy.",
+            },
+          ],
+        },
+        {
+          t: "quote",
+          text: "“We planned around a 60% close rate. The CRM shows 12%. How was the 60% calculated? I should have checked that before I built the campaign. I didn't, and that's on me.”",
+        },
+      ],
+    },
+    {
+      label: "02 · Unit economics",
+      title: "When fewer, dearer leads win",
+      blocks: [
+        {
+          t: "p",
+          text: "At 60%, 340 leads would mean 204 expected clients. At 12%, they mean about 41. The model below is illustrative: €750 gross profit per client, €20 per broad lead, €40 per qualified-campaign lead and 30 minutes of sales time per lead at €30 an hour.",
+        },
+        {
+          t: "table",
+          head: ["Scenario", "Leads", "Close rate", "Acquisition cost", "Left after acquisition"],
+          rows: [
+            ["Broad today", "340", "12%", "€11,900", "€18,700"],
+            ["50% more volume", "510", "12%", "€17,850", "€28,050"],
+            ["Qualified, on target", "170", "30%", "€9,350", "€28,900"],
+            ["Qualified, weak filter or slow reply", "170", "20%", "€9,350", "€16,150"],
+          ],
+        },
+        {
+          t: "callout",
+          label: "The thresholds that decide it",
+          text: "Below a 22% close rate, the qualified plan earns less than today's broad campaign. Above 29.3%, it beats even the 510-lead plan. Between the two, it improves on today, but volume would earn more if the team could handle it.",
+        },
+      ],
+    },
+    {
+      label: "03 · The rebuild",
+      title: "30 days to rebuild, 90 days to prove it",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Days 1–5 · One number",
+              body: "Pause broad targeting and match CRM wins to invoices, by source and case type.",
+            },
+            {
+              title: "Days 6–15 · Requalify",
+              body: "Review won and lost enquiries, then rebuild the ads, page and form with screening questions.",
+            },
+            {
+              title: "Days 16–30 · Relaunch",
+              body: "Run a limited budget. Gate: 70% of leads qualify, with a first reply within one business hour.",
+            },
+            {
+              title: "Day 60 · Consultations",
+              body: "Gate: 50% of leads reach a consultation.",
+            },
+            {
+              title: "Day 90 · Verdict",
+              body: "Scale above 29.3%, improve between 22% and 29.3%, stop below 22%.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "The principle",
+          text: "Verify before you build. Treat a number from a sales call as a hypothesis until the CRM confirms it.",
+        },
+        {
+          t: "p",
+          text: "The PDF adds replies to the owner's objections, the stress test, screening questions, KPI definitions, rules for ending the contract, notes on handling the CRM export under GDPR, and a 5-point client data check. General guidance, not legal advice.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Have you verified your client's close rate yourself?",
+  closing:
+    "I check the numbers in the CRM before I build the campaign, and set volume only once the close rate is proven.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Case PDF",
+};
+
+const case009Bg: StudyPage = {
+  eyebrow: "Казус 009 · Данни от клиента и стратегия за запитвания · Симулация",
+  subtitle:
+    "Феликс води маркетинга на частна детективска агенция. Собственикът твърди, че 60% от запитванията стават клиенти и им трябва само повече обем, затова Феликс изгражда кампания с широк обхват. Три месеца и 340 запитвания по-късно CRM системата показва реалния процент: 12%.",
+  status:
+    "Симулация: реалистичен казус с клиент, който показва как разсъждавам. Не е реален клиент и не се твърдят резултати. Числата 60%, 12%, 340 запитвания и три месеца са от казуса; икономическият модел е примерен и се основава на моите допускания.",
+  meta: [
+    ["Ситуация", "Детективска агенция · стратегия върху число, което никой не е проверил"],
+    ["Умение", "Проверка на данни, квалифициране на запитвания и икономика на единица"],
+    ["Формат", "Две решения, икономически модел, 90-дневен план, проверка на данните в 5 точки"],
+    ["Поредица", "Strategic Marketing · маркетинг и работа с клиенти"],
+  ],
+  tags: [
+    "Данни от клиента",
+    "Квалифициране на запитвания",
+    "Икономика на единица",
+    "CRM",
+    "Комуникация с клиенти",
+  ],
+  headline: [
+    { value: "60%", label: "Твърдян процент сключени сделки, казан в разговора за продажба" },
+    { value: "12%", label: "Реален процент, открит в CRM след три месеца" },
+    { value: "340", label: "Доставени запитвания с голям обем и широк обхват" },
+  ],
+  sections: [
+    {
+      label: "01 · Моите решения",
+      title: "Онези 60%, които всъщност бяха 12%",
+      blocks: [
+        {
+          t: "p",
+          text: "Феликс реши проблем с обема, какъвто клиентът нямаше. 60% сключени сделки казват „прати още запитвания“. 12% казват „разбери защо 88% не купуват“.",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Повдигам въпроса за числото пред собственика",
+              body: "Всяко решение за три месеца стъпва на него. Тихата корекция пази настроението, но и следващата кампания ще се мери спрямо 60%.",
+            },
+            {
+              title: "Влизам в CRM, преди да изграждам каквото и да е",
+              body: "При следващия клиент достъпът е първата стъпка. Тест с 20 запитвания дава само груб отговор, а уговорка, че резултатите не са гарантирани, може да пази договора, но не и стратегията.",
+            },
+          ],
+        },
+        {
+          t: "quote",
+          text: "„Планирахме при 60% сключени сделки. CRM показва 12%. Как бяха изчислени тези 60%? Трябваше да го проверя, преди да изградя кампанията. Не го направих и това е моя грешка.“",
+        },
+      ],
+    },
+    {
+      label: "02 · Икономика на единица",
+      title: "Когато по-малко и по-скъпи запитвания печелят",
+      blocks: [
+        {
+          t: "p",
+          text: "При 60% от 340 запитвания се очакват 204 клиенти. При 12% са около 41. Моделът по-долу е примерен: €750 брутна печалба на клиент, €20 за запитване от широката кампания, €40 за запитване от квалифицираната и 30 минути работа по продажбата на запитване при €30 на час.",
+        },
+        {
+          t: "table",
+          head: [
+            "Сценарий",
+            "Запитвания",
+            "Сключени сделки",
+            "Разход за привличане",
+            "Остава след привличане",
+          ],
+          rows: [
+            ["Широка кампания днес", "340", "12%", "€11 900", "€18 700"],
+            ["50% повече обем", "510", "12%", "€17 850", "€28 050"],
+            ["Квалифицирана, по план", "170", "30%", "€9 350", "€28 900"],
+            ["Квалифицирана, слаб филтър или бавен отговор", "170", "20%", "€9 350", "€16 150"],
+          ],
+        },
+        {
+          t: "callout",
+          label: "Праговете, които решават",
+          text: "Под 22% сключени сделки квалифицираният план печели по-малко от днешната широка кампания. Над 29,3% изпреварва дори плана с 510 запитвания. Между двете е по-добър от днешното положение, но обемът би донесъл повече, ако екипът може да го поеме.",
+        },
+      ],
+    },
+    {
+      label: "03 · Новият план",
+      title: "30 дни за промяната, 90 дни за доказателството",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Дни 1–5 · Едно число",
+              body: "Спирам широкото таргетиране и сверявам спечелените сделки в CRM с фактурите, по източник и вид случай.",
+            },
+            {
+              title: "Дни 6–15 · Нов филтър",
+              body: "Преглеждам спечелените и загубените запитвания и преработвам рекламите, страницата и формата с въпроси за подбор.",
+            },
+            {
+              title: "Дни 16–30 · Нов старт",
+              body: "Пускам с ограничен бюджет. Праг: 70% от запитванията са квалифицирани, а първият отговор идва до един работен час.",
+            },
+            {
+              title: "Ден 60 · Консултации",
+              body: "Праг: 50% от запитванията стигат до консултация.",
+            },
+            {
+              title: "Ден 90 · Решение",
+              body: "Над 29,3% увеличавам бюджета, между 22% и 29,3% подобрявам, под 22% спирам.",
+            },
+          ],
+        },
+        {
+          t: "callout",
+          label: "Принципът",
+          text: "Провери, преди да градиш. Число от разговор за продажба е хипотеза, докато CRM не го потвърди.",
+        },
+        {
+          t: "p",
+          text: "PDF-ът добавя отговори на възраженията на собственика, стрес тест, въпроси за подбор, дефиниции на показателите, правила за прекратяване на договора, бележки за работа с данните от CRM според GDPR и проверка на данните в 5 точки. Това са общи насоки, а не правен съвет.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Проверихте ли сами какъв процент от запитванията стават клиенти?",
+  closing:
+    "Проверявам числата в CRM, преди да изградя кампанията, и определям обема чак когато процентът сключени сделки е доказан.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж казуса (PDF)",
+};
+
+export const businessDecision009 = { en: case009En, bg: case009Bg };

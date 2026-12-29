@@ -103,6 +103,7 @@ function Projects() {
             "Задържане на клиенти",
             "Бранд на клиента",
             "Стратегия за аудиторията",
+            "Проверка на данните",
           ]
         : [
             "Client communication",
@@ -112,6 +113,7 @@ function Projects() {
             "Client retention",
             "Client brand strategy",
             "Audience strategy",
+            "Data verification",
           ],
       noun: isBg ? ["казус", "казуса"] : ["case", "cases"],
     },
