@@ -27,6 +27,7 @@ import {
   businessDecision006,
   businessDecision007,
   businessDecision008,
+  businessDecision009,
 } from "./studies/businessDecisions";
 import {
   businessMastery004,
@@ -392,6 +393,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж одита (PDF)",
     },
     study: seoAudit001,
+  },
+  {
+    slug: "strategic-marketing-009-client-data",
+    date: "2026-12",
+    category: "Strategic Marketing",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/strategic-marketing-009-client-data.pdf"),
+    metaDescription:
+      "Strategic Marketing, Case 009: a client claims a 60% close rate, the CRM shows 12%. Why I verify the data before building, and when fewer, better leads earn more. A simulation.",
+    en: {
+      title: "Case 009 — The 60% That Was Really 12%",
+      summary:
+        "An owner claims a 60% close rate and asks for more volume. After 340 leads, the CRM shows 12%. My decision: raise it openly, verify the data before building, and rebuild around qualified leads with a 90-day verdict.",
+      type: "Client data & lead strategy · Marketing & client management · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 009 — онези 60%, които всъщност бяха 12%",
+      summary:
+        "Собственик твърди, че 60% от запитванията стават клиенти, и иска повече обем. След 340 запитвания CRM показва 12%. Моето решение: говоря открито за числото, проверявам данните, преди да градя, и преработвам кампанията около квалифицирани запитвания с оценка на 90-ия ден.",
+      type: "Данни от клиента и стратегия за запитвания · Маркетинг и работа с клиенти · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision009,
   },
   {
     slug: "business-decision-008-testimonial-targeting",
