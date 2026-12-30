@@ -28,6 +28,13 @@ export const coursivFolders: CoursivFolder[] = [
     title: { en: "Programs", bg: "Програми" },
     items: [
       {
+        name: "28-Day AI Certificate Program",
+        issued: "2026-09-11",
+        id: "L6UHAFTR",
+        pdf: pdf("28-day-ai-certificate-program"),
+        length: { en: "28 days", bg: "28 дни" },
+      },
+      {
         name: "AI Content and Social Media Program",
         issued: "2026-08-25",
         id: "627MPIUJ",
@@ -54,6 +61,18 @@ export const coursivFolders: CoursivFolder[] = [
         ],
       },
       {
+        name: "AI Marketing and Growth Program",
+        issued: "2026-08-23",
+        id: "IUKOQX2Y",
+        pdf: pdf("ai-marketing-and-growth-program"),
+      },
+      {
+        name: "AI Business Accelerator Program",
+        issued: "2026-08-22",
+        id: "OGHNS2J4",
+        pdf: pdf("ai-business-accelerator-program"),
+      },
+      {
         name: "AI Mastery Certificate Program",
         issued: "2026-05-24",
         id: "XW5R4YSC",
@@ -72,6 +91,13 @@ export const coursivFolders: CoursivFolder[] = [
         id: "OCMEAUS3",
         pdf: pdf("master-of-claude-for-microsoft-365"),
         length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
+        name: "Master of Claude: Deep Dive",
+        issued: "2026-08-28",
+        id: "OXGCLU6F",
+        pdf: pdf("master-of-claude-deep-dive"),
+        length: { en: "5 hours", bg: "5 часа" },
       },
       {
         name: "Master of Stable Diffusion",
@@ -143,6 +169,13 @@ export const coursivFolders: CoursivFolder[] = [
         length: { en: "3 hours", bg: "3 часа" },
       },
       {
+        name: "No-Code Websites and Apps",
+        issued: "2026-08-09",
+        id: "LMIAWOZR",
+        pdf: pdf("no-code-websites-and-apps"),
+        length: { en: "2 hours", bg: "2 часа" },
+      },
+      {
         name: "Master of Communicating with AI",
         issued: "2026-08-06",
         id: "JWZNMKKW",
@@ -184,6 +217,13 @@ export const coursivFolders: CoursivFolder[] = [
     title: { en: "Challenges", bg: "Предизвикателства" },
     items: [
       {
+        name: "28-Day Claude Mastery Plan",
+        issued: "2026-09-02",
+        id: "J5L5Y4AN",
+        pdf: pdf("28-day-claude-mastery-plan"),
+        length: { en: "28 days", bg: "28 дни" },
+      },
+      {
         name: "2025 28-Day AI Challenge",
         issued: "2026-08-23",
         id: "VMJUCEZP",
@@ -199,7 +239,26 @@ export const coursivFolders: CoursivFolder[] = [
       },
     ],
   },
-  { key: "business", title: { en: "Business Certificates", bg: "Бизнес сертификати" }, items: [] },
+  {
+    key: "business",
+    title: { en: "Business Certificates", bg: "Бизнес сертификати" },
+    items: [
+      {
+        name: "AI-Powered Real Estate",
+        issued: "2026-08-28",
+        id: "JEG2CL3Q",
+        pdf: pdf("ai-powered-real-estate"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
+        name: "AI Side Hustle",
+        issued: "2026-08-10",
+        id: "YUCZDJRJ",
+        pdf: pdf("ai-side-hustle"),
+        length: { en: "2 hours", bg: "2 часа" },
+      },
+    ],
+  },
   {
     key: "social",
     title: { en: "Social Media Certificates", bg: "Сертификати за социални мрежи" },
@@ -208,6 +267,21 @@ export const coursivFolders: CoursivFolder[] = [
   {
     key: "marketing",
     title: { en: "Marketing Certificates", bg: "Маркетинг сертификати" },
-    items: [],
+    items: [
+      {
+        name: "AI Copywriting",
+        issued: "2026-08-25",
+        id: "MIVHAFAS",
+        pdf: pdf("ai-copywriting"),
+        length: { en: "4 hours", bg: "4 часа" },
+      },
+      {
+        name: "Marketing Your Business with AI",
+        issued: "2026-08-22",
+        id: "UUFIALBW",
+        pdf: pdf("marketing-your-business-with-ai"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+    ],
   },
 ];
