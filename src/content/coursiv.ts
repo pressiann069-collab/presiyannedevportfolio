@@ -28,11 +28,35 @@ export const coursivFolders: CoursivFolder[] = [
     title: { en: "Programs", bg: "Програми" },
     items: [
       {
+        name: "Claude for CFOs",
+        issued: "2026-12-28",
+        id: "EWOXEM45",
+        pdf: pdf("claude-for-cfos"),
+      },
+      {
         name: "28-Day AI Certificate Program",
         issued: "2026-09-11",
         id: "L6UHAFTR",
         pdf: pdf("28-day-ai-certificate-program"),
         length: { en: "28 days", bg: "28 дни" },
+      },
+      {
+        name: "AI Video Creator Program",
+        issued: "2026-08-27",
+        id: "TPZH7JCJ",
+        pdf: pdf("ai-video-creator-program"),
+      },
+      {
+        name: "AI for Creatives Program",
+        issued: "2026-08-27",
+        id: "WPNOHDCH",
+        pdf: pdf("ai-for-creatives-program"),
+      },
+      {
+        name: "AI Visuals Program",
+        issued: "2026-08-27",
+        id: "TYWUPC2S",
+        pdf: pdf("ai-visuals-program"),
       },
       {
         name: "AI Content and Social Media Program",
@@ -73,6 +97,42 @@ export const coursivFolders: CoursivFolder[] = [
         pdf: pdf("ai-business-accelerator-program"),
       },
       {
+        name: "AI for Business and Finance",
+        issued: "2026-08-19",
+        id: "W7TUGIKE",
+        pdf: pdf("ai-for-business-and-finance"),
+      },
+      {
+        name: "AI for Managers and Leaders Program",
+        issued: "2026-08-16",
+        id: "NRLTZSQQ",
+        pdf: pdf("ai-for-managers-and-leaders-program"),
+      },
+      {
+        name: "AI for Tech and Product Program",
+        issued: "2026-08-16",
+        id: "BO2BGVBV",
+        pdf: pdf("ai-for-tech-and-product-program"),
+      },
+      {
+        name: "AI for Data Analysis and Research Program",
+        issued: "2026-08-16",
+        id: "MYFQLEEL",
+        pdf: pdf("ai-for-data-analysis-and-research-program"),
+      },
+      {
+        name: "Claude-Powered Accounting Program",
+        issued: "2026-08-13",
+        id: "U6ED73X2",
+        pdf: pdf("claude-powered-accounting-program"),
+      },
+      {
+        name: "AI-Powered Career and Income Program",
+        issued: "2026-08-11",
+        id: "MH4ZMTT2",
+        pdf: pdf("ai-powered-career-and-income-program"),
+      },
+      {
         name: "AI Mastery Certificate Program",
         issued: "2026-05-24",
         id: "XW5R4YSC",
@@ -107,6 +167,34 @@ export const coursivFolders: CoursivFolder[] = [
         length: { en: "4 hours", bg: "4 часа" },
       },
       {
+        name: "Master of Kling",
+        issued: "2026-08-27",
+        id: "2OAEL33Z",
+        pdf: pdf("master-of-kling"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
+        name: "Master of Canva AI",
+        issued: "2026-08-26",
+        id: "Q36OBIYF",
+        pdf: pdf("master-of-canva-ai"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
+        name: "Master of Omni",
+        issued: "2026-08-26",
+        id: "LUNBOH3O",
+        pdf: pdf("master-of-omni"),
+        length: { en: "4 hours", bg: "4 часа" },
+      },
+      {
+        name: "Master of Perplexity",
+        issued: "2026-08-19",
+        id: "N3UCNQVQ",
+        pdf: pdf("master-of-perplexity"),
+        length: { en: "5 hours", bg: "5 часа" },
+      },
+      {
         name: "Master of DeepSeek",
         issued: "2026-08-16",
         id: "TKE3O4AQ",
@@ -126,6 +214,13 @@ export const coursivFolders: CoursivFolder[] = [
         id: "ZBUXNO3Q",
         pdf: pdf("master-of-claude-code"),
         length: { en: "2 hours", bg: "2 часа" },
+      },
+      {
+        name: "Master of Claude for Excel",
+        issued: "2026-08-06",
+        id: "CIH4FLHA",
+        pdf: pdf("master-of-claude-for-excel"),
+        length: { en: "3 hours", bg: "3 часа" },
       },
       {
         name: "Master of Jasper AI",
@@ -217,11 +312,32 @@ export const coursivFolders: CoursivFolder[] = [
     title: { en: "Challenges", bg: "Предизвикателства" },
     items: [
       {
+        name: "Junior AI Challenge",
+        issued: "2026-09-11",
+        id: "HJJYRA7L",
+        pdf: pdf("junior-ai-challenge"),
+        length: { en: "28 days", bg: "28 дни" },
+      },
+      {
         name: "28-Day Claude Mastery Plan",
         issued: "2026-09-02",
         id: "J5L5Y4AN",
         pdf: pdf("28-day-claude-mastery-plan"),
         length: { en: "28 days", bg: "28 дни" },
+      },
+      {
+        name: "No Code Challenge",
+        issued: "2026-09-02",
+        id: "YIQJJYLV",
+        pdf: pdf("no-code-challenge"),
+        length: { en: "14 days", bg: "14 дни" },
+      },
+      {
+        name: "14-Day AI Side Gigs Challenge",
+        issued: "2026-09-02",
+        id: "TZENWV5Q",
+        pdf: pdf("14-day-ai-side-gigs-challenge"),
+        length: { en: "14 days", bg: "14 дни" },
       },
       {
         name: "2025 28-Day AI Challenge",
@@ -244,10 +360,59 @@ export const coursivFolders: CoursivFolder[] = [
     title: { en: "Business Certificates", bg: "Бизнес сертификати" },
     items: [
       {
+        name: "AI for CFOs",
+        issued: "2026-12-28",
+        id: "ZV5DA7EB",
+        pdf: pdf("ai-for-cfos"),
+        length: { en: "2 hours", bg: "2 часа" },
+      },
+      {
         name: "AI-Powered Real Estate",
         issued: "2026-08-28",
         id: "JEG2CL3Q",
         pdf: pdf("ai-powered-real-estate"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
+        name: "AI-Powered Creative Income",
+        issued: "2026-08-27",
+        id: "DDYSLVR3",
+        pdf: pdf("ai-powered-creative-income"),
+        length: { en: "2 hours", bg: "2 часа" },
+      },
+      {
+        name: "Boost Your Sales with AI",
+        issued: "2026-08-21",
+        id: "FYYMLVEI",
+        pdf: pdf("boost-your-sales-with-ai"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
+        name: "AI for Product Development",
+        issued: "2026-08-16",
+        id: "N6ZML6IU",
+        pdf: pdf("ai-for-product-development"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
+        name: "AI for Business Operations",
+        issued: "2026-08-13",
+        id: "NZWLDEQE",
+        pdf: pdf("ai-for-business-operations"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
+        name: "AI Essentials for Project Managers",
+        issued: "2026-08-13",
+        id: "5UCQQK3S",
+        pdf: pdf("ai-essentials-for-project-managers"),
+        length: { en: "3 hours", bg: "3 часа" },
+      },
+      {
+        name: "AI for Accountants",
+        issued: "2026-08-12",
+        id: "CMQE3QTG",
+        pdf: pdf("ai-for-accountants"),
         length: { en: "3 hours", bg: "3 часа" },
       },
       {
@@ -262,7 +427,22 @@ export const coursivFolders: CoursivFolder[] = [
   {
     key: "social",
     title: { en: "Social Media Certificates", bg: "Сертификати за социални мрежи" },
-    items: [],
+    items: [
+      {
+        name: "AI in SMM",
+        issued: "2026-08-25",
+        id: "2CIFEFUN",
+        pdf: pdf("ai-in-smm"),
+        length: { en: "4 hours", bg: "4 часа" },
+      },
+      {
+        name: "AI Social Influence & Blogging",
+        issued: "2026-08-25",
+        id: "B2K33HDL",
+        pdf: pdf("ai-social-influence-blogging"),
+        length: { en: "4 hours", bg: "4 часа" },
+      },
+    ],
   },
   {
     key: "marketing",
@@ -273,6 +453,20 @@ export const coursivFolders: CoursivFolder[] = [
         issued: "2026-08-25",
         id: "MIVHAFAS",
         pdf: pdf("ai-copywriting"),
+        length: { en: "4 hours", bg: "4 часа" },
+      },
+      {
+        name: "AI Performance Marketing",
+        issued: "2026-08-23",
+        id: "KU2I4XOY",
+        pdf: pdf("ai-performance-marketing"),
+        length: { en: "5 hours", bg: "5 часа" },
+      },
+      {
+        name: "AI for SEO",
+        issued: "2026-08-23",
+        id: "SZRCWLPU",
+        pdf: pdf("ai-for-seo"),
         length: { en: "4 hours", bg: "4 часа" },
       },
       {
