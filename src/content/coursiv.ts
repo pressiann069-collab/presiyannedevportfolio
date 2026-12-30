@@ -186,6 +186,19 @@ export const coursivFolders: CoursivFolder[] = [
         ],
       },
       {
+        name: "Claude-Powered Project Management Program",
+        issued: "2026-08-16",
+        id: "NOPSC3A4",
+        pdf: pdf("claude-powered-project-management-program"),
+        courses: [
+          "Claude",
+          "AI Essentials for Project Managers",
+          "AI for Business Operations",
+          "Turbocharge Your Productivity with AI",
+          "AI for Product Development",
+        ],
+      },
+      {
         name: "Claude-Powered Accounting Program",
         issued: "2026-08-13",
         id: "U6ED73X2",
