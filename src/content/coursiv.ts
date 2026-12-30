@@ -28,6 +28,12 @@ export const coursivFolders: CoursivFolder[] = [
     title: { en: "Programs", bg: "Програми" },
     items: [
       {
+        name: "Claude for HR",
+        issued: "2026-12-30",
+        id: "KHEB6B7V",
+        pdf: pdf("claude-for-hr"),
+      },
+      {
         name: "Claude for CFOs",
         issued: "2026-12-28",
         id: "EWOXEM45",
@@ -125,6 +131,12 @@ export const coursivFolders: CoursivFolder[] = [
         issued: "2026-08-13",
         id: "U6ED73X2",
         pdf: pdf("claude-powered-accounting-program"),
+      },
+      {
+        name: "AI Workflow Automation Program",
+        issued: "2026-08-13",
+        id: "OG3FCYOT",
+        pdf: pdf("ai-workflow-automation-program"),
       },
       {
         name: "AI-Powered Career and Income Program",
@@ -359,6 +371,13 @@ export const coursivFolders: CoursivFolder[] = [
     key: "business",
     title: { en: "Business Certificates", bg: "Бизнес сертификати" },
     items: [
+      {
+        name: "AI for HR",
+        issued: "2026-12-30",
+        id: "D454C6WR",
+        pdf: pdf("ai-for-hr"),
+        length: { en: "1 hour", bg: "1 час" },
+      },
       {
         name: "AI for CFOs",
         issued: "2026-12-28",
