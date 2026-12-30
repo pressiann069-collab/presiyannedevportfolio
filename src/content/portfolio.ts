@@ -28,6 +28,7 @@ import {
   businessDecision007,
   businessDecision008,
   businessDecision009,
+  businessDecision010,
 } from "./studies/businessDecisions";
 import {
   businessMastery004,
@@ -42,6 +43,7 @@ import {
   profitSystem003,
   profitSystem004,
   profitSystem005,
+  profitSystem006,
 } from "./studies/profitSystems";
 import { canvaComicShelfStudy } from "./studies/canvaComicShelf";
 import { implementingAiStudy } from "./studies/implementingAi";
@@ -143,6 +145,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж презентацията (PDF)",
     },
     study: canvaComicShelfStudy,
+  },
+  {
+    slug: "profit-systems-006-evidence-based-profit",
+    date: "2026-12",
+    category: "Profit Systems",
+    speculative: true,
+    badge: { en: "Framework", bg: "Рамка" },
+    pdf: file("projects/profit-systems-006-evidence-based-profit.pdf"),
+    metaDescription:
+      "Profit Systems 006, The Evidence-Based Profit Engine: controlled tests, contribution and capacity checks for deciding each week what to stop, hold or scale. Illustrative figures.",
+    en: {
+      title: "Profit Systems 006 — The Evidence-Based Profit Engine",
+      summary:
+        "A better metric is not proof of a better business: six cases where the headline number misleads, five rules for a fair test, the real break-even of a discount and a weekly board for deciding what to stop, hold or scale.",
+      type: "Testing and decision framework · Illustrative figures, not client results.",
+      cta: "View System PDF",
+    },
+    bg: {
+      title: "Profit Systems 006 — система за печалба, основана на доказателства",
+      summary:
+        "По-добър показател не доказва по-добър бизнес: шест случая, в които числото подвежда, пет правила за честен тест, реалната цена на една отстъпка и седмично табло за решения какво да спреш, задържиш или увеличиш.",
+      type: "Рамка за тестове и решения · Примерни числа, а не резултати на клиент.",
+      cta: "Виж системата (PDF)",
+    },
+    study: profitSystem006,
   },
   {
     slug: "profit-systems-005-profitable-growth",
@@ -393,6 +420,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж одита (PDF)",
     },
     study: seoAudit001,
+  },
+  {
+    slug: "strategic-marketing-010-check-whos-angry",
+    date: "2026-12",
+    category: "Strategic Marketing",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/strategic-marketing-010-check-whos-angry.pdf"),
+    metaDescription:
+      "Strategic Marketing, Case 010: a playful food ad draws 4,000 angry comments while orders rise 180%. Why I would keep it live, clarify and hold the budget. A simulation.",
+    en: {
+      title: "Case 010 — Check Who's Angry",
+      summary:
+        "A ghost kitchen's playful ad draws 4,000 angry comments while weekly orders rise 180%. My decision: keep it live, clarify instead of apologizing, freeze the budget and set clear limits for harm and profit.",
+      type: "Reputation & audience intelligence · Marketing & client management · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 010 — провери кой е ядосан",
+      summary:
+        "Закачлива реклама на кухня за доставки събира 4 000 гневни коментара, а седмичните поръчки растат със 180%. Моето решение: рекламата остава, пояснявам, без да се извинявам, замразявам бюджета и поставям ясни прагове за вреда и печалба.",
+      type: "Репутация и анализ на аудиторията · Маркетинг и работа с клиенти · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision010,
   },
   {
     slug: "strategic-marketing-009-client-data",
@@ -2166,4 +2218,21 @@ export function filterPortfolio(category: PortfolioCategory | "All") {
   return category === "All"
     ? portfolioProjects
     : portfolioProjects.filter((p) => p.category === category);
+}
+
+/** A case series gets a folder for every full set of this many cases. */
+export const CASES_PER_FOLDER = 10;
+
+/** Splits a series (newest first) into full folders of ten, counted from case 001,
+ *  and the newer cases that do not fill a folder yet. Both are newest first. */
+export function splitIntoCaseFolders<T>(items: T[]) {
+  const full = Math.floor(items.length / CASES_PER_FOLDER);
+  const oldestFirst = [...items].reverse();
+  const folders = Array.from({ length: full }, (_, i) => ({
+    index: i,
+    from: i * CASES_PER_FOLDER + 1,
+    to: (i + 1) * CASES_PER_FOLDER,
+    items: oldestFirst.slice(i * CASES_PER_FOLDER, (i + 1) * CASES_PER_FOLDER).reverse(),
+  })).reverse();
+  return { loose: items.slice(0, items.length - full * CASES_PER_FOLDER), folders };
 }

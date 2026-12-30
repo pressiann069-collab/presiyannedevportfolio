@@ -1442,3 +1442,357 @@ const system005Bg: StudyPage = {
 };
 
 export const profitSystem005 = { en: system005En, bg: system005Bg };
+
+// Source: "Profit Systems 006 — The Evidence-Based Profit Engine" (PDF). A decision framework;
+// every figure is illustrative, not a client result.
+
+const system006En: StudyPage = {
+  eyebrow: "Profit Systems 006 · Evidence & Testing · Framework",
+  subtitle:
+    "A weekly operating system for deciding what to stop, hold or scale, using controlled tests and contribution instead of headline metrics: observe, diagnose, test, decide.",
+  status:
+    "A decision framework. All figures are illustrative, no client results are claimed, and the thresholds are starting defaults to recalibrate on your own data.",
+  meta: [
+    ["Thesis", "A better metric is not proof of a better business"],
+    ["System", "Observe → Diagnose → Test → Decide"],
+    ["Example", "A €600 salon package against a €500 discount and a value-add"],
+    ["Series", "Profit Systems"],
+  ],
+  tags: ["Controlled tests", "Causality", "Unit economics", "Retention", "Pricing"],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Look behind the metric",
+      title: "Better numbers, uncertain causes",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Two changes, one outcome",
+              body: "Unit sales rise 30% after a new website and a price cut shipped together. Neither gets the credit, and contribution falls 11%.",
+              meta: "Run all four combinations at once",
+            },
+            {
+              title: "More replies, same sales",
+              body: "The reply rate doubles while sales stay flat. The constraint has moved to lead fit, the sales call or the offer.",
+              meta: "Manage qualified replies and sales per 1,000 messages",
+            },
+            {
+              title: "A habit is not a cause",
+              body: "Five successful founders credit waking up at 5 AM. Nobody asked the early risers who failed.",
+              meta: "Treat the story as a hypothesis",
+            },
+            {
+              title: "An average hides dependency",
+              body: "Average sales are €10,000 per person, but one seller brings in 70% and the median is €4,000.",
+              meta: "Report top-seller share and median",
+            },
+            {
+              title: "Happy does not mean loyal",
+              body: "CSAT rises from 80% to 90% while retention falls from 85% to 75%. Nine of the ten extra losses are failed payments and lapsed contracts.",
+              meta: "Split voluntary from involuntary losses",
+            },
+            {
+              title: "A flat test is not a “no”",
+              body: "At €600 and €500, 10 of 100 prospects buy. The data still fit anything from −9 to +9 points, and €500 needs +7 to break even.",
+              meta: "Hold; do not record it as disproved",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · Test it fairly",
+      title: "Five rules set before launch",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Randomize cleanly",
+              body: "Assign before first contact and analyze everyone as assigned.",
+            },
+            {
+              title: "Contain leakage",
+              body: "Salons in one town talk, so assign by town, not by lead, and enlarge the sample.",
+            },
+            {
+              title: "Count cannibalization",
+              body: "Subtract downgrades and sales pulled forward. Score net new contribution only.",
+            },
+            {
+              title: "Fix the window",
+              body: "At least 4 full weeks plus one sales cycle after the last prospect enters. No early winners.",
+            },
+            {
+              title: "Read a null honestly",
+              body: "If the 95% interval for contribution crosses €0, the result is inconclusive: hold and redesign.",
+            },
+          ],
+        },
+        {
+          t: "p",
+          text: "Sample size decides what a test can show. From a 10% baseline, detecting 20% needs 199 prospects per arm, 17% needs 373 and 14% needs 1,035 (80% power, 5% significance, two-sided).",
+        },
+      ],
+    },
+    {
+      label: "03 · Price the capacity",
+      title: "What a discount really has to earn",
+      blocks: [
+        {
+          t: "table",
+          head: ["Per 100 prospects a month", "€600 control", "€600 + value-add", "€500 discount"],
+          rows: [
+            ["Contribution per sale, first 12 sales", "€350", "€320", "€250"],
+            ["Contribution per sale, after 12", "€200", "€170", "€100"],
+            ["Total contribution at 10 sales", "€3,500", "€3,200", "€2,500"],
+            ["Sales needed to earn €3,500", "10", "11", "17"],
+          ],
+        },
+        {
+          t: "callout",
+          label: "14 → 17",
+          text: "With unlimited capacity, 14 sales at €500 would match the control. Only 12 fit in-house, so the real figure is 17. The value-add needs 11, so test it before the discount.",
+        },
+      ],
+    },
+    {
+      label: "04 · Decide every week",
+      title: "A weekly decision control loop",
+      blocks: [
+        {
+          t: "p",
+          text: "Data is frozen on Monday, diagnosed on Tuesday, decided on Wednesday, acted on by Thursday and logged on Friday. Every signal has one owner, three possible statuses and a named escalation.",
+        },
+        {
+          t: "table",
+          head: ["Signal", "Stop", "Hold", "Scale"],
+          rows: [
+            [
+              "Sales lift",
+              "Contribution interval below €0",
+              "Interval crosses €0, or two changes shipped together",
+              "Interval above €0",
+            ],
+            [
+              "Top-seller share",
+              "Above 50%: route new accounts to others",
+              "30% to 50%: add a second contact",
+              "Below 30%: add volume",
+            ],
+            [
+              "Price",
+              "Lift interval below break-even",
+              "Interval includes break-even",
+              "Interval above break-even",
+            ],
+            [
+              "Capacity guardrail",
+              "100% booked: no new promotions",
+              "85% to 99%: fill open hours only",
+              "Below 85%: clear to scale",
+            ],
+          ],
+        },
+        {
+          t: "callout",
+          label: "The capacity rule",
+          text: "No signal scales while the capacity guardrail says stop. No decision by the deadline means hold, and nobody signs off their own test.",
+        },
+        {
+          t: "p",
+          text: "The PDF has the full board, including reply growth, success stories and retention, with owners, escalations and response times.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "A better metric is not proof of a better business.",
+  closing:
+    "I look for the cause, the contribution and the capacity behind a number before I recommend scaling it.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View System PDF",
+};
+
+const system006Bg: StudyPage = {
+  eyebrow: "Profit Systems 006 · Доказателства и тестове · Рамка",
+  subtitle:
+    "Седмична система за решения какво да спреш, задържиш или увеличиш, с контролирани тестове и принос вместо лъскави показатели: наблюдавай, диагностицирай, тествай, решавай.",
+  status:
+    "Рамка за вземане на решения. Всички числа са примерни, не се твърдят резултати на клиенти, а праговете са начални стойности, които се настройват по собствените ти данни.",
+  meta: [
+    ["Теза", "По-добър показател не доказва по-добър бизнес"],
+    ["Система", "Наблюдавай → Диагностицирай → Тествай → Решавай"],
+    ["Пример", "Пакет за салони за €600 срещу отстъпка до €500 и добавена стойност"],
+    ["Поредица", "Profit Systems"],
+  ],
+  tags: [
+    "Контролирани тестове",
+    "Причинност",
+    "Икономика на единица",
+    "Задържане на клиенти",
+    "Ценообразуване",
+  ],
+  headline: [],
+  sections: [
+    {
+      label: "01 · Виж какво стои зад показателя",
+      title: "По-добри числа, неясни причини",
+      blocks: [
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Две промени, един резултат",
+              body: "Продажбите растат с 30% след нов сайт и по-ниска цена, пуснати заедно. Заслугата не е ясна, а приносът пада с 11%.",
+              meta: "Тествай и четирите комбинации едновременно",
+            },
+            {
+              title: "Повече отговори, същите продажби",
+              body: "Процентът отговори се удвоява, а продажбите не мърдат. Тясното място вече е в подбора, разговора или офертата.",
+              meta: "Следи качествените отговори и продажбите на 1 000 съобщения",
+            },
+            {
+              title: "Навикът не е причина",
+              body: "Петима успешни предприемачи се хвалят със ставане в 5 сутринта. Никой не е питал ранобудните, които са се провалили.",
+              meta: "Приеми историята за хипотеза",
+            },
+            {
+              title: "Средното крие зависимост",
+              body: "Средните продажби са €10 000 на човек, но един търговец носи 70%, а медианата е €4 000.",
+              meta: "Показвай дела на най-силния търговец и медианата",
+            },
+            {
+              title: "Доволен не значи лоялен",
+              body: "CSAT расте от 80% на 90%, а задържането пада от 85% на 75%. Девет от десетте допълнителни загуби са неуспешни плащания и изтекли договори.",
+              meta: "Отдели доброволните от неволните загуби",
+            },
+            {
+              title: "Тест без разлика не е „не“",
+              body: "При €600 и €500 купуват по 10 от 100 души. Данните допускат всичко от −9 до +9 пункта, а цената от €500 се изплаща при +7.",
+              meta: "Задръж; не го записвай като опровергано",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · Тествай честно",
+      title: "Пет правила преди старта",
+      blocks: [
+        {
+          t: "flow",
+          items: [
+            {
+              title: "Разпредели случайно",
+              body: "Определи групата преди първия контакт и анализирай всеки според нея.",
+            },
+            {
+              title: "Ограничи изтичането",
+              body: "Салоните в един град си говорят, затова разпределяй по градове, а не по запитвания, и увеличи извадката.",
+            },
+            {
+              title: "Отчети канибализацията",
+              body: "Извади преминалите на по-евтин пакет и изтеглените напред продажби. Брой само новия нетен принос.",
+            },
+            {
+              title: "Фиксирай срока",
+              body: "Поне 4 пълни седмици плюс един цикъл на продажба след последния включен. Без ранни победители.",
+            },
+            {
+              title: "Чети нулата честно",
+              body: "Ако 95% интервалът за приноса пресича €0, резултатът е неясен: задръж и преработи теста.",
+            },
+          ],
+        },
+        {
+          t: "p",
+          text: "Размерът на извадката определя какво може да покаже тестът. При база 10% са нужни 199 души на група, за да се улови ръст до 20%, 373 за 17% и 1 035 за 14% (80% мощност, 5% значимост, двустранен тест).",
+        },
+      ],
+    },
+    {
+      label: "03 · Остойности капацитета",
+      title: "Колко трябва да донесе една отстъпка",
+      blocks: [
+        {
+          t: "table",
+          head: [
+            "На 100 потенциални клиенти месечно",
+            "€600 контрола",
+            "€600 + добавена стойност",
+            "€500 с отстъпка",
+          ],
+          rows: [
+            ["Принос на продажба, първите 12", "€350", "€320", "€250"],
+            ["Принос на продажба, след 12-ата", "€200", "€170", "€100"],
+            ["Общ принос при 10 продажби", "€3 500", "€3 200", "€2 500"],
+            ["Продажби, нужни за €3 500", "10", "11", "17"],
+          ],
+        },
+        {
+          t: "callout",
+          label: "14 → 17",
+          text: "При неограничен капацитет 14 продажби по €500 биха изравнили контролата. Екипът поема само 12, затова реалното число е 17. На добавената стойност ѝ трябват 11, затова тествай първо нея, а после отстъпката.",
+        },
+      ],
+    },
+    {
+      label: "04 · Решавай всяка седмица",
+      title: "Седмичен цикъл за решения",
+      blocks: [
+        {
+          t: "p",
+          text: "В понеделник данните се замразяват, във вторник се търси причината, в сряда се решава, в четвъртък се действа, а в петък се записва. Всеки сигнал има един отговорник, три възможни статуса и ясно към кого се отнася.",
+        },
+        {
+          t: "table",
+          head: ["Сигнал", "Спри", "Задръж", "Увеличи"],
+          rows: [
+            [
+              "Ръст на продажбите",
+              "Интервалът за приноса е под €0",
+              "Интервалът пресича €0 или две промени са пуснати заедно",
+              "Интервалът е над €0",
+            ],
+            [
+              "Дял на най-силния търговец",
+              "Над 50%: новите клиенти отиват при други",
+              "30% до 50%: добави втори контакт",
+              "Под 30%: добави обем",
+            ],
+            [
+              "Цена",
+              "Интервалът е под точката на изплащане",
+              "Интервалът включва точката на изплащане",
+              "Интервалът е над точката на изплащане",
+            ],
+            [
+              "Праг за капацитета",
+              "100% заетост: без нови промоции",
+              "85% до 99%: запълвай само свободните часове",
+              "Под 85%: може да се увеличава",
+            ],
+          ],
+        },
+        {
+          t: "callout",
+          label: "Правилото за капацитета",
+          text: "Нищо не се увеличава, докато прагът за капацитета казва „спри“. Липсата на решение в срок значи „задръж“, а никой не одобрява собствения си тест.",
+        },
+        {
+          t: "p",
+          text: "В PDF-а е цялото табло, включително ръстът на отговорите, историите за успех и задържането, с отговорници, ескалация и срокове за реакция.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "По-добър показател не доказва по-добър бизнес.",
+  closing:
+    "Търся причината, приноса и капацитета зад едно число, преди да препоръчам да се увеличава.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж системата (PDF)",
+};
+
+export const profitSystem006 = { en: system006En, bg: system006Bg };

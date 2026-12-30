@@ -1745,3 +1745,272 @@ const case009Bg: StudyPage = {
 };
 
 export const businessDecision009 = { en: case009En, bg: case009Bg };
+
+// Source: "Strategic Marketing — Case 010" (PDF). A simulated client situation, not a real client.
+// Case facts: 200K followers, 4,000 comments, +180% weekly orders. The unit economics are assumed figures.
+
+const case010En: StudyPage = {
+  eyebrow: "Case 010 · Reputation & Audience Intelligence · Simulation",
+  subtitle:
+    "Hugo runs ads for a ghost kitchen selling loaded mac and cheese bowls. A playful ad using guilt and diet-related language draws criticism from a wellness influencer, while weekly orders climb. Should the owner pull the ad or apologize?",
+  status:
+    "Simulation: a realistic client scenario used to show my reasoning. It is not a real client, and no results are claimed. The follower, comment and order figures come from the scenario; the unit economics are assumed and the thresholds are proposed starting points, not benchmarks.",
+  meta: [
+    ["Situation", "Ghost kitchen · a playful ad under public criticism"],
+    ["Skill", "Reputation management, audience analysis and unit economics"],
+    ["Format", "Two decisions, a pinned reply, a scale/hold/stop table, an A/B test plan"],
+    ["Series", "Strategic Marketing · Marketing & Client Management"],
+  ],
+  tags: ["Reputation", "Audience analysis", "Crisis response", "Unit economics", "A/B testing"],
+  headline: [
+    { value: "200K", label: "Influencer followers: the maximum audience, not the reach" },
+    { value: "4,000", label: "Angry comments, which are not 4,000 unique people" },
+    { value: "+180%", label: "Weekly orders vs. baseline; the ad's share is unproven" },
+  ],
+  sections: [
+    {
+      label: "01 · My decisions",
+      title: "Keep the ad live. Clarify, don't apologize. Don't scale yet.",
+      blocks: [
+        {
+          t: "p",
+          text: "The anger comes from people who have not ordered, while orders and reviews are up. That supports keeping the ad on at its current budget. It does not prove the ad is profitable or harmless.",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Pull the campaign? Not yet",
+              body: "Freeze the budget, pin a clarification, and sort commenters into customers, prospects and outsiders. Log every credible harm concern.",
+            },
+            {
+              title: "Apologize? Not now, but no silence either",
+              body: "An apology would admit a harm not yet established. Food-guilt language can still hurt people with a history of disordered eating, so if the harm limit is hit, the ad is paused and the line retired the same day, and an apology for the wording follows within one working day.",
+            },
+          ],
+        },
+        {
+          t: "quote",
+          text: "“This ad is about loving mac and cheese, not about anyone's body or diet. We're reading your feedback on the wording. If food guilt is a hard subject for you, message us. A person will reply.”",
+        },
+      ],
+    },
+    {
+      label: "02 · Unit economics",
+      title: "More orders can still lose money",
+      blocks: [
+        {
+          t: "table",
+          head: ["Per order, assumed figures", "Amount"],
+          rows: [
+            ["Net order value ($20.00 menu price − $4.00 promo)", "$16.00"],
+            ["App commission (25% of net order value)", "−$4.00"],
+            ["Food and packaging", "−$6.00"],
+            ["Refund allowance", "−$0.50"],
+            ["Margin before ad cost", "$5.50"],
+            ["Ad cost per new order (CAC)", "−$7.00"],
+            ["Contribution per order", "−$1.50"],
+          ],
+        },
+        {
+          t: "p",
+          text: "In this example the ad must win an order for less than $5.50. At $7.00, every extra order adds to the loss unless customers come back at full price.",
+        },
+      ],
+    },
+    {
+      label: "03 · Guardrails",
+      title: "Scale, hold or stop",
+      blocks: [
+        {
+          t: "table",
+          head: ["Signal", "Scale: all must be true", "Hold: any one", "Stop: any one"],
+          rows: [
+            [
+              "Contribution per order",
+              "10% or more of net order value",
+              "Below 10%",
+              "Below zero 3 days in a row",
+            ],
+            ["Refund rate, 7-day", "Up to 1.2× baseline", "Above 1.2×", "Above 2×"],
+            [
+              "App rating, verified orders",
+              "Down less than 0.1",
+              "Down 0.1 or more, or a wave of reviews with no order",
+              "Down more than 0.3",
+            ],
+            [
+              "Repeat rate vs. pre-ad customers",
+              "90% or more at D14, rechecked at D30",
+              "Below 90% at D14 or D30",
+              "Below 75% at D30",
+            ],
+            [
+              "Credible harm concerns",
+              "None open",
+              "1–2 people in 7 days",
+              "3 or more people in 7 days, or one eating-disorder specialist",
+            ],
+            [
+              "Ad platform status",
+              "No flags",
+              "Under review or delivery limited",
+              "Ad rejected, or account warned or restricted",
+            ],
+          ],
+        },
+        {
+          t: "p",
+          text: "Stop beats Hold; Hold beats Scale. The next step is an A/B test of the guilt line against an equally playful flavor line, then a two-week zone holdout to see whether the ad really lifts orders. The PDF has the full setup and sample-size limits.",
+        },
+        {
+          t: "callout",
+          label: "The principle",
+          text: "Separate public outrage from customer evidence, but take credible harm seriously. If the harm limit is hit, retire the line, even if it sells.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Do you know who is behind the angry comments?",
+  closing:
+    "I check whether the critics are customers, whether the business is hurt and whether anyone is harmed before I recommend pulling, keeping or scaling an ad.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Case PDF",
+};
+
+const case010Bg: StudyPage = {
+  eyebrow: "Казус 010 · Репутация и анализ на аудиторията · Симулация",
+  subtitle:
+    "Хюго води рекламите на кухня само за доставки, която продава купи с мак енд чийз. Закачлива реклама с намеци за вина и диети предизвиква критика от уелнес инфлуенсър, а седмичните поръчки растат. Да спре ли собственикът рекламата, или да се извини?",
+  status:
+    "Симулация: реалистичен казус с клиент, който показва как разсъждавам. Не е реален клиент и не се твърдят резултати. Числата за последователите, коментарите и поръчките са от казуса; икономическият модел е с допуснати стойности, а праговете са предложени начални стойности, а не пазарни норми.",
+  meta: [
+    ["Ситуация", "Кухня само за доставки · закачлива реклама под публична критика"],
+    ["Умение", "Управление на репутацията, анализ на аудиторията и икономика на единица"],
+    ["Формат", "Две решения, закачен отговор, таблица за мащабиране или спиране, план за A/B тест"],
+    ["Поредица", "Strategic Marketing · маркетинг и работа с клиенти"],
+  ],
+  tags: [
+    "Репутация",
+    "Анализ на аудиторията",
+    "Реакция при криза",
+    "Икономика на единица",
+    "A/B тестове",
+  ],
+  headline: [
+    { value: "200K", label: "Последователи на инфлуенсъра: максимална аудитория, а не обхват" },
+    { value: "4 000", label: "Гневни коментара, което не значи 4 000 различни души" },
+    { value: "+180%", label: "Седмични поръчки спрямо базата; делът на рекламата не е доказан" },
+  ],
+  sections: [
+    {
+      label: "01 · Моите решения",
+      title: "Рекламата остава. Пояснявам, без да се извинявам. Още не увеличавам бюджета.",
+      blocks: [
+        {
+          t: "p",
+          text: "Гневът идва от хора, които не са поръчвали, а поръчките и добрите отзиви растат. Това е довод рекламата да продължи със сегашния бюджет. Не доказва, че е печеливша или безвредна.",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Да спрем кампанията? Още не",
+              body: "Замразявам бюджета, закачам пояснение и разделям коментиращите на клиенти, потенциални клиенти и външни хора. Записвам всеки основателен сигнал за вреда.",
+            },
+            {
+              title: "Да се извиним? Не сега, но и без мълчание",
+              body: "Извинението би признало вреда, която още не е установена. Езикът за вина от храната все пак може да нарани хора с хранителни разстройства в миналото. Затова при достигнат праг за вреда рекламата спира и репликата отпада още същия ден, а до един работен ден следва извинение за формулировката.",
+            },
+          ],
+        },
+        {
+          t: "quote",
+          text: "„Тази реклама е за любовта към мак енд чийз, а не за нечие тяло или диета. Четем мненията ви за формулировката. Ако вината от храната е трудна тема за вас, пишете ни. Ще ви отговори човек.“",
+        },
+      ],
+    },
+    {
+      label: "02 · Икономика на единица",
+      title: "Повече поръчки пак могат да носят загуба",
+      blocks: [
+        {
+          t: "table",
+          head: ["На поръчка, допуснати стойности", "Сума"],
+          rows: [
+            ["Нетна стойност ($20,00 по меню − $4,00 промоция)", "$16,00"],
+            ["Комисиона на приложението (25% от нетната стойност)", "−$4,00"],
+            ["Храна и опаковка", "−$6,00"],
+            ["Резерв за възстановени суми", "−$0,50"],
+            ["Марж преди рекламата", "$5,50"],
+            ["Разход за реклама на нова поръчка (CAC)", "−$7,00"],
+            ["Принос на поръчка", "−$1,50"],
+          ],
+        },
+        {
+          t: "p",
+          text: "В този пример рекламата трябва да печели поръчка за под $5,50. При $7,00 всяка допълнителна поръчка увеличава загубата, освен ако клиентите не се върнат на пълна цена.",
+        },
+      ],
+    },
+    {
+      label: "03 · Предпазни прагове",
+      title: "Увеличи, задръж или спри",
+      blocks: [
+        {
+          t: "table",
+          head: ["Сигнал", "Увеличи: всички условия", "Задръж: поне едно", "Спри: поне едно"],
+          rows: [
+            [
+              "Принос на поръчка",
+              "10% или повече от нетната стойност",
+              "Под 10%",
+              "Под нулата 3 поредни дни",
+            ],
+            ["Възстановени суми, 7 дни", "До 1,2× базата", "Над 1,2×", "Над 2×"],
+            [
+              "Оценка в приложението, реални поръчки",
+              "Спад под 0,1",
+              "Спад 0,1 или повече, или вълна от отзиви без поръчка",
+              "Спад над 0,3",
+            ],
+            [
+              "Повторни поръчки спрямо клиентите преди рекламата",
+              "90% или повече на ден 14, с проверка на ден 30",
+              "Под 90% на ден 14 или 30",
+              "Под 75% на ден 30",
+            ],
+            [
+              "Основателни сигнали за вреда",
+              "Няма отворени",
+              "1–2 души за 7 дни",
+              "3 или повече души за 7 дни или един специалист по хранителни разстройства",
+            ],
+            [
+              "Статус в рекламната платформа",
+              "Без забележки",
+              "В преглед или с ограничено показване",
+              "Отхвърлена реклама, предупреден или ограничен акаунт",
+            ],
+          ],
+        },
+        {
+          t: "p",
+          text: "„Спри“ има предимство пред „Задръж“, а „Задръж“ пред „Увеличи“. Следва A/B тест на репликата за вината срещу също толкова закачлива реплика за вкуса, а после двуседмична пауза на рекламата в една зона, за да се види дали тя наистина вдига поръчките. В PDF-а са пълната настройка и ограниченията на извадката.",
+        },
+        {
+          t: "callout",
+          label: "Принципът",
+          text: "Отдели публичното възмущение от данните за клиентите, но приемай сериозно основателните сигнали за вреда. Ако прагът за вреда е достигнат, махни репликата, дори да продава.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Знаете ли кой стои зад гневните коментари?",
+  closing:
+    "Проверявам дали критиците са клиенти, дали бизнесът губи и дали някой е наранен, преди да препоръчам спиране, запазване или увеличаване на рекламата.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж казуса (PDF)",
+};
+
+export const businessDecision010 = { en: case010En, bg: case010Bg };

@@ -1,5 +1,10 @@
 import { describe, expect, test } from "vitest";
-import { portfolioProjects, filterPortfolio, portfolioCategories } from "./portfolio";
+import {
+  portfolioProjects,
+  filterPortfolio,
+  portfolioCategories,
+  splitIntoCaseFolders,
+} from "./portfolio";
 import { programs } from "./education";
 import { en } from "./en";
 import { bg } from "./bg";
@@ -63,6 +68,23 @@ describe("Portfolio integrity", () => {
       "excel-data-analysis-part-4",
       "excel-data-analysis-part-3",
     ]);
+  });
+  test("every ten cases of a series form a folder, newer ones stay loose", () => {
+    const cases = (n) => Array.from({ length: n }, (_, i) => n - i); // newest first
+    expect(splitIntoCaseFolders(cases(9))).toEqual({ loose: cases(9), folders: [] });
+    const { loose, folders } = splitIntoCaseFolders(cases(23));
+    expect(loose).toEqual([23, 22, 21]);
+    expect(folders.map((f) => [f.from, f.to, f.items[0], f.items.at(-1)])).toEqual([
+      [11, 20, 20, 11],
+      [1, 10, 10, 1],
+    ]);
+  });
+  test("the first ten Strategic Marketing cases fill one folder", () => {
+    const { loose, folders } = splitIntoCaseFolders(filterPortfolio("Strategic Marketing"));
+    expect(loose).toEqual([]);
+    expect(folders).toHaveLength(1);
+    expect(folders[0].items[0].slug).toBe("strategic-marketing-010-check-whos-angry");
+    expect(folders[0].items.at(-1).slug).toBe("business-decision-001-january-sales");
   });
   test("current German proficiency is A2 in both languages", () => {
     expect(en.cv.languages.find((l) => l.name === "German")?.level.split(" · ")[0]).toBe("A2");
