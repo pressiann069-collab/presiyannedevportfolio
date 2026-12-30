@@ -21,6 +21,7 @@ import {
   isMarketingFundamentals,
   isSeriesPart,
   portfolioProjects,
+  splitIntoCaseFolders,
   type PortfolioProject,
 } from "@/content/portfolio";
 import { ModuleFolder } from "@/components/ModuleFolder";
@@ -89,31 +90,39 @@ function Projects() {
         data: "Data Analysis",
       };
 
-  /** Case-practice series: each becomes a folder in the "Case Practice" section, newest case first. */
+  /** Case-practice series: each becomes a folder in the "Case Practice" section, newest case first.
+   *  Every ten cases get their own folder inside it. `chips` holds one skill list per ten cases:
+   *  the first for 001–010, the second for 011–020, and so on. */
   const practiceSeries = [
     {
       category: "Strategic Marketing",
       title: "Strategic Marketing",
       chips: isBg
         ? [
-            "Комуникация с клиенти",
-            "Ценообразуване",
-            "Квалифициране на клиенти",
-            "Конфликт на интереси",
-            "Задържане на клиенти",
-            "Бранд на клиента",
-            "Стратегия за аудиторията",
-            "Проверка на данните",
+            [
+              "Комуникация с клиенти",
+              "Ценообразуване",
+              "Квалифициране на клиенти",
+              "Конфликт на интереси",
+              "Задържане на клиенти",
+              "Бранд на клиента",
+              "Стратегия за аудиторията",
+              "Проверка на данните",
+              "Управление на репутацията",
+            ],
           ]
         : [
-            "Client communication",
-            "Pricing",
-            "Sales qualification",
-            "Conflicts of interest",
-            "Client retention",
-            "Client brand strategy",
-            "Audience strategy",
-            "Data verification",
+            [
+              "Client communication",
+              "Pricing",
+              "Sales qualification",
+              "Conflicts of interest",
+              "Client retention",
+              "Client brand strategy",
+              "Audience strategy",
+              "Data verification",
+              "Reputation management",
+            ],
           ],
       noun: isBg ? ["казус", "казуса"] : ["case", "cases"],
     },
@@ -122,22 +131,26 @@ function Projects() {
       title: "Business Mastery",
       chips: isBg
         ? [
-            "Локално SEO",
-            "Намерение при търсене",
-            "Задържане на клиенти",
-            "Търсене по име",
-            "Повече запитвания",
-            "Процес на продажба",
-            "ROI и CLV",
+            [
+              "Локално SEO",
+              "Намерение при търсене",
+              "Задържане на клиенти",
+              "Търсене по име",
+              "Повече запитвания",
+              "Процес на продажба",
+              "ROI и CLV",
+            ],
           ]
         : [
-            "Local SEO",
-            "Search intent",
-            "Customer retention",
-            "Branded search",
-            "Lead conversion",
-            "Sales pipeline",
-            "ROI & CLV",
+            [
+              "Local SEO",
+              "Search intent",
+              "Customer retention",
+              "Branded search",
+              "Lead conversion",
+              "Sales pipeline",
+              "ROI & CLV",
+            ],
           ],
       noun: isBg ? ["казус", "казуса"] : ["case", "cases"],
     },
@@ -146,22 +159,28 @@ function Projects() {
       title: "Profit Systems",
       chips: isBg
         ? [
-            "Контент стратегия",
-            "Проучване на аудиторията",
-            "Обхват и влияние",
-            "Създаване на оферта",
-            "Работа с възражения",
-            "Печеливш растеж",
-            "Икономика на единица",
+            [
+              "Контент стратегия",
+              "Проучване на аудиторията",
+              "Обхват и влияние",
+              "Създаване на оферта",
+              "Работа с възражения",
+              "Печеливш растеж",
+              "Контролирани тестове",
+              "Икономика на единица",
+            ],
           ]
         : [
-            "Content strategy",
-            "Audience research",
-            "Reach vs influence",
-            "Offer design",
-            "Objection handling",
-            "Profitable growth",
-            "Unit economics",
+            [
+              "Content strategy",
+              "Audience research",
+              "Reach vs influence",
+              "Offer design",
+              "Objection handling",
+              "Profitable growth",
+              "Controlled testing",
+              "Unit economics",
+            ],
           ],
       noun: isBg ? ["система", "системи"] : ["system", "systems"],
     },
@@ -368,15 +387,31 @@ function Projects() {
           .sort((x, y) => y.date.localeCompare(x.date));
         const latest = items[0];
         if (!latest) return null;
+        const { loose, folders } = splitIntoCaseFolders(items);
+        const pad = (n: number) => String(n).padStart(3, "0");
         return (
           <ModuleFolder
             key={sr.category}
             title={sr.title}
             subtitle={`${isBg ? "Последен" : "Latest"}: ${latest[lang].title}`}
-            chips={sr.chips}
+            chips={[...new Set(sr.chips.flat())]}
+            hideChipsWhenOpen={folders.length > 0}
             count={`${items.length} ${items.length === 1 ? sr.noun[0] : sr.noun[1]}`}
           >
-            <div className="grid gap-4 md:grid-cols-2">{items.map(projectCard)}</div>
+            {loose.length ? (
+              <div className="grid gap-4 md:grid-cols-2">{loose.map(projectCard)}</div>
+            ) : null}
+            {folders.map((f) => (
+              <ModuleFolder
+                key={f.from}
+                nested
+                title={`${sr.title} ${pad(f.from)}\u2060–\u2060${pad(f.to)}`} // word joiners: no break in the range
+                chips={sr.chips[f.index] ?? []}
+                count={`${f.items.length} ${sr.noun[1]}`}
+              >
+                <div className="grid gap-4 md:grid-cols-2">{f.items.map(projectCard)}</div>
+              </ModuleFolder>
+            ))}
           </ModuleFolder>
         );
       })}
