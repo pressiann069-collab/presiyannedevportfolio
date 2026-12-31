@@ -29,6 +29,7 @@ import {
   businessDecision008,
   businessDecision009,
   businessDecision010,
+  businessDecision011,
 } from "./studies/businessDecisions";
 import {
   businessMastery004,
@@ -420,6 +421,31 @@ export const portfolioProjects: PortfolioProject[] = [
       cta: "Виж одита (PDF)",
     },
     study: seoAudit001,
+  },
+  {
+    slug: "strategic-marketing-011-rented-land",
+    date: "2026-12",
+    category: "Strategic Marketing",
+    speculative: true,
+    badge: { en: "Simulation", bg: "Симулация" },
+    pdf: file("projects/strategic-marketing-011-rented-land.pdf"),
+    metaDescription:
+      "Strategic Marketing, Case 011: Meta permanently disables a fencing academy's only ad account. A 60-day plan to rescue trials and rebuild on more channels. A simulation.",
+    en: {
+      title: "Case 011 — Don't Build on Rented Land",
+      summary:
+        "Meta permanently disables a fencing academy's only ad account and two appeals fail. My decision: rescue the pipeline from people who already know the academy, then rebuild on several channels, with a clear cost limit and a tested backup.",
+      type: "Platform dependency & resilience · Channel strategy · Simulation, not a real client.",
+      cta: "View Case PDF",
+    },
+    bg: {
+      title: "Казус 011 — не строй върху чужда земя",
+      summary:
+        "Meta закрива окончателно единствения рекламен акаунт на академия по фехтовка, а две обжалвания са отхвърлени. Моето решение: първо спасявам записванията чрез хората, които вече я познават, после изграждам няколко канала с ясен таван на разхода и проверен резервен канал.",
+      type: "Зависимост от платформа и устойчивост · Стратегия за каналите · Симулация, не е реален клиент.",
+      cta: "Виж казуса (PDF)",
+    },
+    study: businessDecision011,
   },
   {
     slug: "strategic-marketing-010-check-whos-angry",

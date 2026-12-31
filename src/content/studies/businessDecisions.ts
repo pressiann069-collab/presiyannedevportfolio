@@ -2014,3 +2014,320 @@ const case010Bg: StudyPage = {
 };
 
 export const businessDecision010 = { en: case010En, bg: case010Bg };
+
+// Source: "Strategic Marketing — Case 011" (PDF). A simulated client situation, not a real client.
+// Case facts: 8 months on Meta, 2,000 visitors, $9 per trial, 4x retargeting. All other figures are assumed or proposed.
+
+const case011En: StudyPage = {
+  eyebrow: "Case 011 · Platform Dependency & Resilience · Simulation",
+  subtitle:
+    "Wade has run Meta ads for a fencing academy for eight months, with no second acquisition channel. Meta flags the fencing sword imagery as weapons promotion and permanently disables the account. Two appeals fail. What comes first, and what has to change?",
+  status:
+    "Simulation: a realistic client scenario used to show my reasoning. It is not a real client, and no results are claimed. The visitor, trial cost and retargeting figures come from the scenario; the rest of the unit economics is assumed, and the gates and thresholds are proposed targets, not benchmarks.",
+  meta: [
+    ["Situation", "Fencing academy · only ad account permanently disabled"],
+    ["Skill", "Channel strategy, risk planning and unit economics"],
+    ["Format", "Two decisions, a 60-day recovery playbook, a scale/hold/stop table"],
+    ["Series", "Strategic Marketing · Case-based learning"],
+  ],
+  tags: ["Platform risk", "Channel mix", "Google Search", "CRM", "Unit economics"],
+  headline: [
+    { value: "2,000", label: "Website visitors: anonymous, so not a contact list" },
+    { value: "$9", label: "Per trial class, from lookalike campaigns" },
+    { value: "4x", label: "Retargeting conversion; baseline not given, so not proof of lift" },
+  ],
+  sections: [
+    {
+      label: "01 · My decisions",
+      title: "Rescue the pipeline first. Then rebuild it on more than one channel.",
+      blocks: [
+        {
+          t: "p",
+          text: "Search and partnerships need time to ramp, and the academy is losing enrollments now. I would start with the people who already know it, and I would not open another Meta account to get around the ban.",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Root cause: a single point of failure",
+              body: "All acquisition depended on Meta, with no backup. The flagged imagery was the trigger, not the underlying weakness.",
+            },
+            {
+              title: "Recovery: diversify and preserve data",
+              body: "Launch Google Search and email, and keep permitted exports in a CRM the academy owns.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · Recovery playbook",
+      title: "Fastest source first",
+      blocks: [
+        {
+          t: "table",
+          head: ["When", "What Wade does", "Gate"],
+          rows: [
+            [
+              "0–72 hours: rescue",
+              "Contact upcoming trials, recent no-shows, attendees who never joined, then unanswered enquiries. Ask parents for a referral and two schools or clubs for a joint trial day.",
+              "First qualified trial booked without Meta",
+            ],
+            [
+              "Days 4–14: restart",
+              "Google Search on high-intent local terms, with garden-fence searches blocked from day one. Track each booking by source through to membership.",
+              "50% of normal weekly qualified trials",
+            ],
+            [
+              "Days 15–60: rebuild",
+              "Local SEO pages, a steady flow of parent reviews and repeat school days. Test one visual channel with adapted creative.",
+              "100% of normal, with no channel above 60%",
+            ],
+          ],
+        },
+        {
+          t: "p",
+          text: "Normal is the average number of weekly qualified trials in the 8 weeks before the lock. Call first; email or text only where consent covers it.",
+        },
+      ],
+    },
+    {
+      label: "03 · Unit economics",
+      title: "A $9 trial is not a $9 member",
+      blocks: [
+        {
+          t: "table",
+          head: ["Per 100 booked trials, illustrative", "Meta", "Search"],
+          rows: [
+            ["Cost per booked trial", "$9", "$35"],
+            ["Show-up rate", "50%", "75%"],
+            ["Attendees who join", "20%", "35%"],
+            ["New members", "10.0", "26.3"],
+            ["Ads + coaching cost", "$1,650", "$4,625"],
+            ["Full cost per member (CAC)", "$165", "$176"],
+            ["Net contribution", "$4,110", "$10,495"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Search costs almost four times more per booking here, yet a new member costs about the same, and both fit under the $192 limit. The cushion is thin: if only 25% of Search attendees join, a member costs $247. Only the $9 comes from the case; the rest should be replaced with academy data.",
+        },
+      ],
+    },
+    {
+      label: "04 · Guardrails",
+      title: "Scale, hold or stop",
+      blocks: [
+        {
+          t: "table",
+          head: [
+            "Signal, per channel",
+            "Scale: all must be true",
+            "Hold: any one",
+            "Stop: any one",
+          ],
+          rows: [
+            ["Full CAC", "Up to $192", "$193–$288", "Above $288"],
+            [
+              "Trial-to-member rate",
+              "At or above plan",
+              "Up to 30% below plan",
+              "More than 30% below plan",
+            ],
+            [
+              "Share of qualified trials",
+              "Up to 60%",
+              "Above 60%: freeze budget",
+              "Never stop on share alone",
+            ],
+            ["Account status", "No flags", "One ad rejected", "Account warned or restricted"],
+          ],
+        },
+        {
+          t: "list",
+          items: [
+            "Keep 15% of the budget on a second paid channel, so it is proven before it is needed.",
+            "Raise the backup to half of the budget within 24 hours of an account warning, or of a 50% drop in trials over 7 days.",
+            "Each quarter, pause the lead channel for 7 days. The drill passes at 50% of normal trials.",
+          ],
+        },
+        {
+          t: "p",
+          text: "The PDF also covers what survives an account lock, how to adapt the creative for each platform and the ad policies behind it.",
+        },
+        {
+          t: "callout",
+          label: "The principle",
+          text: "Own the customer relationship. Diversify the traffic sources.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "If your main ad account were disabled tomorrow, where would leads come from?",
+  closing:
+    "I look for the single point of failure in your marketing, put a tested second channel beside it and keep the customer data in a system you own.",
+  ctaLabel: "Get in Touch",
+  pdfLabel: "View Case PDF",
+};
+
+const case011Bg: StudyPage = {
+  eyebrow: "Казус 011 · Зависимост от платформа и устойчивост · Симулация",
+  subtitle:
+    "Уейд води рекламите в Meta на академия по фехтовка от осем месеца, без втори канал за нови клиенти. Meta приема кадрите с шпаги за реклама на оръжие и закрива акаунта окончателно. Две обжалвания са отхвърлени. Какво се прави първо и какво трябва да се промени?",
+  status:
+    "Симулация: реалистичен казус с клиент, който показва как разсъждавам. Не е реален клиент и не се твърдят резултати. Числата за посетителите, цената на пробен час и ретаргетинга са от казуса; останалите стойности в икономическия модел са допуснати, а целите и праговете са предложени, а не пазарни норми.",
+  meta: [
+    ["Ситуация", "Академия по фехтовка · единственият рекламен акаунт е закрит окончателно"],
+    ["Умение", "Стратегия за каналите, планиране на риска и икономика на единица"],
+    ["Формат", "Две решения, 60-дневен план за възстановяване, таблица за мащабиране или спиране"],
+    ["Поредица", "Strategic Marketing · учене чрез казуси"],
+  ],
+  tags: ["Риск от платформата", "Микс от канали", "Google Search", "CRM", "Икономика на единица"],
+  headline: [
+    { value: "2 000", label: "Посетители на сайта: анонимни, така че не са списък с контакти" },
+    { value: "$9", label: "За пробен час, от кампании с подобни аудитории (lookalike)" },
+    {
+      value: "4x",
+      label: "Конверсия от ретаргетинг; базата не е дадена, така че не доказва ефект",
+    },
+  ],
+  sections: [
+    {
+      label: "01 · Моите решения",
+      title: "Първо спасявам записванията. После ги изграждам върху повече от един канал.",
+      blocks: [
+        {
+          t: "p",
+          text: "Търсенето и партньорствата искат време, а академията губи записвания сега. Бих започнал с хората, които вече я познават, и не бих отварял нов акаунт в Meta, за да заобиколя забраната.",
+        },
+        {
+          t: "cards",
+          items: [
+            {
+              title: "Причината: една-единствена точка на отказ",
+              body: "Всички нови клиенти идват от Meta, без резервен канал. Кадрите с шпаги са поводът, а не същинската слабост.",
+            },
+            {
+              title: "Възстановяването: повече канали и запазени данни",
+              body: "Пускам Google Search и имейл и пазя позволените експорти в CRM, който е собственост на академията.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      label: "02 · План за възстановяване",
+      title: "Първо най-бързият източник",
+      blocks: [
+        {
+          t: "table",
+          head: ["Кога", "Какво прави Уейд", "Цел"],
+          rows: [
+            [
+              "0–72 часа: спасяване",
+              "Свързва се със записаните за пробен час, с неявилите се наскоро, с пробвалите, които не са се записали, и накрая с неотговорените запитвания. Моли родителите за препоръка и две училища или клуба за общ пробен ден.",
+              "Първи квалифициран пробен час без Meta",
+            ],
+            [
+              "Дни 4–14: рестарт",
+              "Google Search по местни търсения с ясно намерение, като търсенията за градински огради (също „fencing“ на английски) са изключени от първия ден. Проследява всяко записване по източник до членство.",
+              "50% от нормалните седмични квалифицирани пробни часове",
+            ],
+            [
+              "Дни 15–60: изграждане",
+              "Страници за локално SEO, постоянен поток от отзиви на родители и нови училищни дни. Тества един визуален канал с адаптирани реклами.",
+              "100% от нормалното, като нито един канал не е над 60%",
+            ],
+          ],
+        },
+        {
+          t: "p",
+          text: "„Нормално“ е средният брой квалифицирани пробни часове на седмица за 8-те седмици преди закриването. Първо се звъни; имейл или SMS се праща само при дадено съгласие.",
+        },
+      ],
+    },
+    {
+      label: "03 · Икономика на единица",
+      title: "Пробен час за $9 не е член за $9",
+      blocks: [
+        {
+          t: "table",
+          head: ["На 100 записани пробни часа, примерно", "Meta", "Search"],
+          rows: [
+            ["Цена на записан пробен час", "$9", "$35"],
+            ["Явили се", "50%", "75%"],
+            ["Записали се от явилите се", "20%", "35%"],
+            ["Нови членове", "10,0", "26,3"],
+            ["Разход за реклама и треньори", "$1 650", "$4 625"],
+            ["Пълна цена на нов член (CAC)", "$165", "$176"],
+            ["Нетен принос", "$4 110", "$10 495"],
+          ],
+        },
+        {
+          t: "p",
+          text: "Тук Search струва почти четири пъти повече на записан час, но новият член излиза почти на същата цена и двата канала са под тавана от $192. Резервът е малък: ако се запишат само 25% от явилите се през Search, един член струва $247. Само тези $9 са от казуса; останалото трябва да се замени с данни на академията.",
+        },
+      ],
+    },
+    {
+      label: "04 · Предпазни прагове",
+      title: "Увеличи, задръж или спри",
+      blocks: [
+        {
+          t: "table",
+          head: [
+            "Сигнал, по канал",
+            "Увеличи: всички условия",
+            "Задръж: поне едно",
+            "Спри: поне едно",
+          ],
+          rows: [
+            ["Пълен CAC", "До $192", "$193–$288", "Над $288"],
+            [
+              "От пробен час до членство",
+              "По план или над него",
+              "До 30% под плана",
+              "Над 30% под плана",
+            ],
+            [
+              "Дял от квалифицираните пробни часове",
+              "До 60%",
+              "Над 60%: замрази бюджета",
+              "Не се спира само заради дела",
+            ],
+            [
+              "Статус на акаунта",
+              "Без забележки",
+              "Една отхвърлена реклама",
+              "Предупреден или ограничен акаунт",
+            ],
+          ],
+        },
+        {
+          t: "list",
+          items: [
+            "15% от бюджета остават във втори платен канал, за да е доказан, преди да потрябва.",
+            "До 24 часа след предупреждение към акаунта или спад от 50% в пробните часове за 7 дни резервният канал получава половината бюджет.",
+            "Всяко тримесечие основният канал спира за 7 дни. Проверката е успешна при 50% от нормалните пробни часове.",
+          ],
+        },
+        {
+          t: "p",
+          text: "В PDF-а са и какво остава след закрит акаунт, как се адаптират рекламите за всяка платформа и рекламните политики зад това.",
+        },
+        {
+          t: "callout",
+          label: "Принципът",
+          text: "Притежавай връзката с клиента. Разнообразявай източниците на трафик.",
+        },
+      ],
+    },
+  ],
+  closingTitle: "Ако утре закрият основния ви рекламен акаунт, откъде ще идват клиентите?",
+  closing:
+    "Откривам единствената точка на отказ в маркетинга ви, поставям до нея проверен втори канал и пазя данните за клиентите в система, която е ваша.",
+  ctaLabel: "Свържете се с мен",
+  pdfLabel: "Виж казуса (PDF)",
+};
+
+export const businessDecision011 = { en: case011En, bg: case011Bg };
