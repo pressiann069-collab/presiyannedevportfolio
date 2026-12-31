@@ -81,7 +81,7 @@ describe("Portfolio integrity", () => {
   });
   test("the first ten Strategic Marketing cases fill one folder", () => {
     const { loose, folders } = splitIntoCaseFolders(filterPortfolio("Strategic Marketing"));
-    expect(loose).toEqual([]);
+    expect(loose.map((p) => p.slug)).toEqual(["strategic-marketing-011-rented-land"]);
     expect(folders).toHaveLength(1);
     expect(folders[0].items[0].slug).toBe("strategic-marketing-010-check-whos-angry");
     expect(folders[0].items.at(-1).slug).toBe("business-decision-001-january-sales");

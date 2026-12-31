@@ -110,6 +110,7 @@ function Projects() {
               "Проверка на данните",
               "Управление на репутацията",
             ],
+            ["Риск от платформата", "Микс от канали"],
           ]
         : [
             [
@@ -123,6 +124,7 @@ function Projects() {
               "Data verification",
               "Reputation management",
             ],
+            ["Platform risk", "Channel mix"],
           ],
       noun: isBg ? ["казус", "казуса"] : ["case", "cases"],
     },
